@@ -1,7 +1,7 @@
 [
   {
     "termino": "Actos Jurídicos Documentados (AJD)",
-    "definicion": "Impuesto que grava ciertos documentos notariales, como las escrituras de compraventa de vivienda nueva o de hipoteca. En las hipotecas sobre vivienda lo paga el banco desde 2018; en la compra de obra nueva lo paga el comprador."
+    "definicion": "Impuesto que grava ciertos documentos notariales, como las escrituras de compraventa de vivienda nueva o de hipoteca. El de la escritura de hipoteca lo paga el banco desde el RDL 17/2018; el de la compra de obra nueva lo paga el comprador, a un tipo que fija cada comunidad (del 0,5 % al 1,5 %)."
   },
   {
     "termino": "Amortización anticipada",
@@ -88,6 +88,10 @@
     "definicion": "En el IRPF, las pérdidas patrimoniales que no puedas compensar en un año se pueden arrastrar y compensar con ganancias de los cuatro ejercicios siguientes. Hay que declararlas para no perder ese derecho."
   },
   {
+    "termino": "Convalidación (de un real decreto-ley)",
+    "definicion": "Votación con la que el Congreso, o su Diputación Permanente si las Cortes están disueltas, confirma un real decreto-ley del Gobierno. Debe hacerse en los 30 días siguientes a su publicación (art. 86 de la Constitución); si no se convalida, el decreto queda derogado. A 21 de diciembre de 2026 estaban pendientes, entre otros, el RDL 43/2026, el RDL 44/2026 y el RDL 46/2026."
+  },
+  {
     "termino": "Cuenta de valores",
     "definicion": "Cuenta en un banco o bróker donde se custodian acciones, ETF o bonos. Suele tener comisiones de custodia y de compraventa."
   },
@@ -97,7 +101,7 @@
   },
   {
     "termino": "Cuota de autónomos",
-    "definicion": "Pago mensual a la Seguridad Social que realiza un trabajador por cuenta propia dado de alta en el RETA. Desde 2023 depende de los rendimientos netos previstos, dentro de un sistema de tramos."
+    "definicion": "Pago mensual a la Seguridad Social que realiza un trabajador por cuenta propia dado de alta en el RETA. Desde 2023 depende de los rendimientos netos previstos, en 15 tramos: en 2026, de unos 206 € a 607 € al mes por la base mínima (tipo del 31,50 %). Para 2027 se prorroga la tabla con un tipo del 31,60 % (RDL 46/2026, pendiente de convalidación)."
   },
   {
     "termino": "Cuota hipotecaria",
@@ -225,7 +229,11 @@
   },
   {
     "termino": "IPREM",
-    "definicion": "Indicador Público de Renta de Efectos Múltiples: cifra oficial que se usa como referencia para conceder ayudas, subsidios y becas. Se fija en los Presupuestos o normas equivalentes y no coincide con el SMI."
+    "definicion": "Indicador Público de Renta de Efectos Múltiples: cifra oficial que se usa como referencia para conceder ayudas, subsidios y becas y para fijar los topes del paro. En 2026 sigue en 600 €/mes (7.200 € al año en 12 pagas), sin cambios desde 2023. No coincide con el SMI."
+  },
+  {
+    "termino": "IRAV",
+    "definicion": "Índice de Referencia para la Actualización Anual de los contratos de Arrendamiento de vivienda, publicado por el INE. Desde 2025 sustituye al IPC en los contratos firmados desde el 26 de mayo de 2023 que no pactan otro índice. Además, el RDL 29/2026 limita la subida anual al 2 % hasta el 31 de diciembre de 2027."
   },
   {
     "termino": "ITP (Impuesto sobre Transmisiones Patrimoniales)",
@@ -261,7 +269,7 @@
   },
   {
     "termino": "MEI (Mecanismo de Equidad Intergeneracional)",
-    "definicion": "Cotización adicional a la Seguridad Social, creada en 2023, que se destina al fondo de reserva de las pensiones. Su porcentaje aumenta cada año según un calendario fijado por ley y se reparte entre empresa y trabajador."
+    "definicion": "Cotización adicional a la Seguridad Social, creada en 2023, que se destina al fondo de reserva de las pensiones y no da derecho a más pensión. Sube cada año según el calendario del RDL 2/2023: 0,90 % en 2026 (0,15 % a cargo del trabajador) y 1,00 % en 2027 (0,17 % del trabajador), hasta el 1,2 % en 2029."
   },
   {
     "termino": "Mínimo personal y familiar",
@@ -277,7 +285,7 @@
   },
   {
     "termino": "Modelo 130",
-    "definicion": "Pago fraccionado trimestral del IRPF para autónomos en estimación directa. Se ingresa normalmente el 20 % del rendimiento neto acumulado del año, descontando pagos y retenciones anteriores."
+    "definicion": "Pago fraccionado trimestral del IRPF para autónomos en estimación directa. Se ingresa el 20 % del rendimiento neto acumulado del año, descontando pagos y retenciones anteriores. No es obligatorio si al menos el 70 % de tus ingresos profesionales del año anterior llevó retención. El RDL 43/2026, pendiente de convalidación, lo bajaría al 19 % desde 2027 para cifras de negocio inferiores a 250.000 €."
   },
   {
     "termino": "Modelo 145",
@@ -333,7 +341,7 @@
   },
   {
     "termino": "Plan de pensiones",
-    "definicion": "Producto de ahorro para la jubilación cuyas aportaciones reducen la base imponible del IRPF, con un límite anual de 1.500 € en los planes individuales. El dinero solo puede rescatarse en supuestos tasados y tributa como rendimiento del trabajo al recuperarlo."
+    "definicion": "Producto de ahorro para la jubilación cuyas aportaciones reducen la base imponible del IRPF: hasta 1.500 € al año en los planes individuales, hasta 10.000 € en total si se suma un plan de empleo y 5.750 € para autónomos con un plan simplificado. El dinero solo puede rescatarse en supuestos tasados (o tras 10 años de antigüedad) y tributa como rendimiento del trabajo al recuperarlo."
   },
   {
     "termino": "Plusvalía municipal (IIVTNU)",
@@ -401,7 +409,7 @@
   },
   {
     "termino": "Revalorización de pensiones",
-    "definicion": "Actualización anual de las pensiones públicas. Por ley, las contributivas suben cada enero según la inflación media de los doce meses previos a diciembre."
+    "definicion": "Actualización anual de las pensiones públicas. Por ley (Ley 21/2021), las contributivas suben cada 1 de enero según el IPC medio de diciembre del año anterior a noviembre: un 2,7 % en 2026 y un 3,5 % en 2027 (RDL 46/2026, pendiente de convalidación a 21 de diciembre de 2026)."
   },
   {
     "termino": "Revolving",
@@ -421,7 +429,7 @@
   },
   {
     "termino": "SMI (Salario Mínimo Interprofesional)",
-    "definicion": "Retribución mínima que por ley debe cobrar un trabajador a jornada completa en España. Lo fija el Gobierno cada año por real decreto."
+    "definicion": "Retribución mínima que por ley debe cobrar un trabajador a jornada completa en España. La fija el Gobierno cada año por real decreto: 1.221 €/mes en 14 pagas en 2026 (17.094 €/año, RD 126/2026) y 1.286 €/mes en 2027 (18.004 €/año, RD 1013/2026). Una deducción específica del IRPF hace que no tribute."
   },
   {
     "termino": "Smishing",
@@ -437,7 +445,7 @@
   },
   {
     "termino": "Tarifa plana de autónomos",
-    "definicion": "Cuota reducida a la Seguridad Social para quien se da de alta como autónomo por primera vez o tras un periodo sin estarlo, durante los primeros meses de actividad. Su importe y requisitos los fija la normativa de cotización vigente."
+    "definicion": "Cuota reducida a la Seguridad Social para quien se da de alta como autónomo por primera vez o tras 2 años sin estarlo (3 si ya la disfrutó): 80 €/mes durante 12 meses (88,64 € reales en 2026 con el MEI), prorrogable otros 12 si los rendimientos netos quedan por debajo del SMI. En 2027 se mantiene en 80 € según el RDL 46/2026, pendiente de convalidación."
   },
   {
     "termino": "Tasación",
@@ -457,7 +465,7 @@
   },
   {
     "termino": "Tipo medio",
-    "definicion": "Porcentaje que representa el IRPF total pagado sobre tus ingresos. Siempre es menor que el tipo marginal."
+    "definicion": "Porcentaje que representa el IRPF total pagado sobre tus ingresos. Nunca supera el tipo marginal y, en cuanto se pasa del primer tramo, es menor que él."
   },
   {
     "termino": "Traspaso de fondos",
@@ -466,6 +474,10 @@
   {
     "termino": "Valor catastral",
     "definicion": "Valor administrativo que asigna el Catastro a cada inmueble. Se usa para calcular el IBI, la imputación de rentas en el IRPF y otros impuestos."
+  },
+  {
+    "termino": "Verifactu",
+    "definicion": "Sistema de requisitos para los programas de facturación (RD 1007/2023), que obliga a registrar cada factura de forma que no pueda alterarse y, opcionalmente, enviarla a la Agencia Tributaria. El RDL 43/2026, pendiente de convalidación, lo aplaza al 6 de octubre de 2028; si no se convalida, vuelven las fechas de 2027."
   },
   {
     "termino": "Vinculación",

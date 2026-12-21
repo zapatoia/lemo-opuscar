@@ -1,4 +1,4 @@
-# Capítulo 2. Invertir a largo plazo desde España
+# Invertir a largo plazo desde España
 
 *Guía práctica de finanzas personales en España, edición 2027. Datos revisados el 21 de diciembre de 2026. Las comisiones y la normativa cambian: comprueba siempre la cifra vigente en la web oficial del producto o en el BOE antes de decidir. Este capítulo es divulgativo y no constituye asesoramiento financiero ni fiscal personalizado.*
 
@@ -263,7 +263,7 @@ No hay una cifra correcta. Algunas reglas orientativas:
 - **"110 − edad"** en renta variable: con 30 años, ≈ 80 % en acciones; con 60, ≈ 50 %.
 - **Más joven, con horizonte largo y estómago fuerte:** 80–100 % en acciones globales.
 - **A 5–10 años de necesitar el dinero:** ir pasando a bonos o renta fija de calidad, para no depender del momento del mercado.
-- **El colchón de emergencia va aparte** (3–6 meses de gastos, véase el capítulo correspondiente) y nunca en bolsa.
+- **El colchón de emergencia va aparte** (3–6 meses de gastos, véase el capítulo «Presupuesto y ahorro») y nunca en bolsa.
 
 Lo más importante es que el reparto te permita **dormir tranquilo en una caída del 50 %**. Si no puedes, reduce la parte de bolsa.
 

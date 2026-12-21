@@ -1,4 +1,4 @@
-# Capítulo 4. Vivienda: comprar, hipotecar o alquilar
+# Vivienda: comprar, hipotecar o alquilar
 
 *Guía práctica de finanzas personales en España, edición 2027. Datos revisados a 21 de diciembre de 2026. Las cifras de mercado cambian cada mes: cada dato lleva su fecha y su fuente. Cuando un dato procede de prensa especializada o de agregadores, y no de la fuente oficial, se indica con «según…» o «aprox.»: confírmalo en la fuente oficial antes de decidir.*
 
@@ -9,7 +9,7 @@
 > - **Regla de la cuota**: que todas tus deudas no pasen del **30–35 % de tus ingresos netos**.
 > - **Desde la Ley 5/2019 el banco paga** notaría de la hipoteca, registro, gestoría y AJD de la hipoteca; **tú pagas la tasación** y todos los impuestos y gastos de la **compraventa**.
 > - **Amortizar anticipadamente**: comisión máxima legal en variable 0,25 % (3 primeros años) o 0,15 % (5 primeros años) y 0 después; en fijo, 2 % (10 primeros años) y 1,5 % después. **Reducir plazo ahorra más intereses; reducir cuota da más margen mensual.**
-> - **Alquiler**: contratos de 5 años (7 si el casero es empresa), fianza de 1 mes, gastos de agencia a cargo del propietario, y la subida anual de renta limitada al **2 % hasta el 31/12/2027** salvo pacto (RDL 29/2026).
+> - **Alquiler**: contratos de 5 años (7 si el casero es empresa), fianza de 1 mes, gastos de agencia a cargo del propietario, y la subida anual de renta limitada al **2 % hasta el 31/12/2027** salvo pacto (RDL 29/2026, convalidado el 12/11/2026).
 > - **Comprar no siempre gana**: compara el coste anual de ser propietario (intereses, IBI, comunidad, seguros, mantenimiento y el rendimiento que dejas de ganar con tu entrada) con el alquiler, no la cuota con el alquiler.
 
 ---
@@ -204,7 +204,7 @@ Hipoteca fija de 200.000 € al 3,07 % a 30 años (cuota de 851 €). Al cabo de
 | **Reducir cuota** | Mismo plazo; la cuota baja de 851 € a **755 €** | ~8.700 € |
 | **Reducir plazo** | Misma cuota; terminas **4 años antes** (252 meses en lugar de 300) | ~20.500 € |
 
-Reducir plazo ahorra más del doble de intereses. Reducir cuota tiene sentido si necesitas margen mensual o temes perder ingresos. Antes de amortizar, comprueba que tienes un fondo de emergencia (capítulo de ahorro). Ten en cuenta también qué rentabilidad sacarías a ese dinero: si es mayor que el tipo de tu hipoteca después de impuestos, amortizar puede no ser lo mejor.
+Reducir plazo ahorra más del doble de intereses. Reducir cuota tiene sentido si necesitas margen mensual o temes perder ingresos. Antes de amortizar, comprueba que tienes un fondo de emergencia (capítulo «Presupuesto y ahorro»). Ten en cuenta también qué rentabilidad sacarías a ese dinero: si es mayor que el tipo de tu hipoteca después de impuestos, amortizar puede no ser lo mejor.
 
 ### Subrogación y novación
 

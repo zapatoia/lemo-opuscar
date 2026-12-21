@@ -1,4 +1,4 @@
-# Capítulo 7. Deudas, crédito, seguros y protección frente a estafas
+# Deudas, crédito, seguros y protección frente a estafas
 
 *Guía práctica de finanzas personales en España, edición 2027. Datos revisados a 21 de diciembre de 2026.*
 

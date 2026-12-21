@@ -1,6 +1,6 @@
-# 5. Jubilación: pensión pública y ahorro privado
+# Jubilación: pensión pública y ahorro privado
 
-*Datos revisados a 21 de diciembre de 2026. Las cifras de 2027 proceden del Real Decreto-ley 46/2026, de 15 de diciembre (BOE del 16 de diciembre), que estaba pendiente de convalidación cuando se cerró este capítulo (el Congreso tiene 30 días para hacerlo y, según la prensa, se votaría en la Diputación Permanente). Si no se convalidara, las cifras de 2027 podrían cambiar.*
+*Datos revisados a 21 de diciembre de 2026. Las cifras de 2027 proceden del Real Decreto-ley 46/2026, de 15 de diciembre (BOE del 16 de diciembre), que estaba pendiente de convalidación cuando se cerró este capítulo (el Congreso tiene 30 días para hacerlo y, según la prensa, la Diputación Permanente lo votaría el 22 de diciembre). Si no se convalidara, las cifras de 2027 podrían cambiar.*
 
 ## Lo esencial en 30 segundos
 
@@ -8,14 +8,14 @@
 - **Edad ordinaria**: en 2026, 65 años si tienes 38 años y 3 meses cotizados; si no, 66 años y 10 meses. **En 2027 llega al final del calendario**: 65 años con 38 años y 6 meses cotizados; si no, **67 años**.
 - **Porcentaje**: 15 años cotizados dan el 50 %. **Desde 2027 hacen falta 37 años para el 100 %** (en 2023-2026 eran 36 años y 6 meses).
 - **Base reguladora**: desde 2026 conviven dos fórmulas. La de siempre (últimos 25 años) y la nueva (últimos 29 años, descartando los 24 peores meses, cuando acabe la transición en 2037). La Seguridad Social aplica la que más te convenga.
-- **Pensión máxima**: 3.359,60 €/mes en 14 pagas en 2026 (47.034,40 €/año). En 2027, 3.481,00 €/mes (48.734 €/año), con una **revalorización general del 3,5 %**.
-- **Pensión mínima de jubilación (65 años o más)**: en 2026, 936,20 €/mes si no tienes cónyuge y 1.256,60 € con cónyuge a cargo. En 2027, 1.019 € y 1.434,90 €.
+- **Pensión máxima**: 3.359,60 €/mes en 14 pagas en 2026 (47.034,40 €/año). En 2027, 3.481,00 €/mes (48.734 €/año), con una **revalorización general del 3,5 %** (RDL 46/2026, pendiente de convalidación).
+- **Pensión mínima de jubilación (65 años o más)**: en 2026, 936,20 €/mes si no tienes cónyuge y 1.256,60 € con cónyuge a cargo. En 2027, 1.019 € y 1.434,90 € (RDL 46/2026, pendiente de convalidación).
 - **Plan de pensiones**: puedes aportar con desgravación hasta 1.500 €/año al plan individual y hasta 10.000 € si sumas un plan de empleo (5.750 € para un autónomo con un plan simplificado). Lo que ahorras al aportar lo pagas al rescatar, porque el dinero tributa como salario. **Compensa si al jubilarte tu tipo marginal es más bajo que hoy y si no lo sacas todo de golpe.**
 - **Consulta tu informe de vida laboral y simula tu pensión** en Tu Seguridad Social (con Cl@ve, certificado o DNIe), al menos una vez al año.
 
 ---
 
-## 5.1 Cómo se calcula la pensión contributiva de jubilación
+## 1. Cómo se calcula la pensión contributiva de jubilación
 
 La pensión es un cálculo de tres pasos:
 
@@ -23,7 +23,7 @@ La pensión es un cálculo de tres pasos:
 
 Para cobrarla necesitas al menos **15 años cotizados**, de los que **2 tienen que estar dentro de los últimos 15 años** antes de jubilarte.
 
-### 5.1.1 Base reguladora: el sistema dual (reforma de 2023)
+### 1.1 Base reguladora: el sistema dual (reforma de 2023)
 
 El Real Decreto-ley 2/2023 cambió el periodo que se tiene en cuenta para calcular la base reguladora. Ahora hay dos fórmulas:
 
@@ -48,7 +48,7 @@ La nueva fórmula se introduce poco a poco desde el 1 de enero de 2026:
 
 **Lagunas de cotización.** A los asalariados, los meses sin cotizar dentro del periodo se rellenan: los primeros 48 con el 100 % de la base mínima vigente y los siguientes con el 50 %. La reforma de 2023 mejoró esta integración para las mujeres (los meses 49 a 60 al 100 % y del 61 al 84 al 80 %) y, de forma transitoria y en algunos casos, también para los hombres. Los autónomos no tienen integración de lagunas.
 
-### 5.1.2 Porcentaje por años cotizados
+### 1.2 Porcentaje por años cotizados
 
 Los primeros 15 años dan el **50 %** de la base reguladora. Cada mes adicional suma un porcentaje, con esta escala (disposición transitoria 9.ª de la LGSS, Ley 27/2011):
 
@@ -62,7 +62,7 @@ Comprobación: 248 × 0,19 % + 16 × 0,18 % = 47,12 % + 2,88 % = 50 %. Así se l
 
 *Ejemplo*: con 20 años cotizados, en 2026 tienes el 62,38 % (50 + 49 × 0,21 + 11 × 0,19) y en 2027 el 61,40 % (50 + 60 × 0,19). Lo publican, entre otros, El Debate y BBVA Mi Jubilación.
 
-### 5.1.3 Edad ordinaria de jubilación
+### 1.3 Edad ordinaria de jubilación
 
 | Año | Edad si cotizaste al menos… | Edad si cotizaste menos |
 |---|---|---|
@@ -74,7 +74,7 @@ Desde 2027 el calendario de la Ley 27/2011 está completo. A partir de ahí los 
 
 Ojo con la confusión típica: **tener 37 años cotizados te da el 100 % de la base reguladora, pero no te da derecho a jubilarte a los 65**. Para eso necesitas 38 años y 6 meses. Si te jubilas a los 65 con 37 años cotizados en 2027, es una jubilación anticipada, con reducción.
 
-### 5.1.4 Jubilación anticipada
+### 1.4 Jubilación anticipada
 
 **Voluntaria**: puedes adelantarla hasta **2 años** (24 meses) antes de tu edad ordinaria. Necesitas **35 años cotizados**, de los que 2 tienen que estar en los últimos 15, y que la pensión resultante supere la mínima que te correspondería a los 65.
 
@@ -93,7 +93,7 @@ Dos matices importantes:
 1. **La reducción es para siempre.** No desaparece al cumplir la edad ordinaria.
 2. **Si tu pensión teórica supera la máxima**, la reforma aplica la reducción poco a poco sobre la pensión máxima, en lugar de sobre tu base, así que quien cotizó por encima del tope también pierde al anticiparse.
 
-### 5.1.5 Jubilación demorada
+### 1.5 Jubilación demorada
 
 Por cada **año completo** que retrases la jubilación más allá de la edad ordinaria, con al menos 15 años cotizados, ganas un complemento a elegir:
 
@@ -105,7 +105,7 @@ Desde la reforma de abril de 2025, a partir del segundo año de demora se puede 
 
 **¿Cuándo sale a cuenta?** Retrasar un año supone renunciar a 14 pagas a cambio de un 4 % más de por vida. Si solo cuentas el dinero, tardas unos 25 años en recuperar lo que dejaste de cobrar (100 / 4). Normalmente compensa más si además ese año sigues cotizando y eso te sube la base reguladora o te lleva al 100 %. El cheque puede interesar a quien prefiera tener liquidez ya.
 
-### 5.1.6 Jubilación activa y flexible (trabajar y cobrar a la vez)
+### 1.6 Jubilación activa y flexible (trabajar y cobrar a la vez)
 
 - **Jubilación activa** (régimen del Real Decreto-ley 11/2024, en vigor desde el **1 de abril de 2025**). Ya no hace falta tener el 100 % de la pensión. Ahora se exige haber **retrasado al menos un año** la jubilación desde la edad ordinaria. Cobras un porcentaje de la pensión que depende de los años completos que hayas demorado la jubilación: **45 %** con un año, 55 % con dos, 65 % con tres, 80 % con cuatro y **100 % con cinco o más**. Además, según el Ministerio de Inclusión, cada año completo en jubilación activa sube ese porcentaje **5 puntos**. Antes de la reforma era un 50 % fijo, o el 100 % para los autónomos con al menos un asalariado. Desde 2025 la activa se puede combinar con el complemento por demora.
 - **Jubilación flexible**: si ya estás jubilado, puedes volver a trabajar a tiempo parcial y la pensión se reduce en proporción a tu jornada. Con el **Real Decreto 416/2026** (BOE del 28 de mayo, en vigor el 28 de agosto de 2026, que deroga el RD 1132/2002 y no es retroactivo), la flexible se abre también a la actividad por cuenta propia y se crea un **incentivo adicional** para quien entre en la flexible al menos seis meses después de jubilarse. *La horquilla de jornada (la prensa habla del 33 % al 80 %) y la cuantía del incentivo ("hasta un 25 % más") no las hemos podido comprobar en el BOE.*
@@ -113,7 +113,7 @@ Desde la reforma de abril de 2025, a partir del segundo año de demora se puede 
 
 ---
 
-## 5.2 Cuantías: máxima, mínimas y revalorización
+## 2. Cuantías: máxima, mínimas y revalorización
 
 ### Pensión máxima
 
@@ -127,7 +127,7 @@ La reforma de 2023 hace que la pensión máxima suba cada año el IPC **más 0,1
 
 ### Pensiones mínimas de jubilación (titular de 65 años o más, 14 pagas)
 
-| Situación | 2026 | 2027 (RDL 46/2026) |
+| Situación | 2026 | 2027 (RDL 46/2026, pendiente de convalidación) |
 |---|---|---|
 | Con cónyuge a cargo | 1.256,60 €/mes | 1.434,90 €/mes (20.088,60 €/año) |
 | Sin cónyuge (unidad unipersonal) | 936,20 €/mes | 1.019 €/mes (14.266 €/año) |
@@ -139,16 +139,16 @@ La reforma de 2023 hace que la pensión máxima suba cada año el IPC **más 0,1
 
 ### Revalorización
 
-Las pensiones contributivas suben cada 1 de enero según el **IPC medio de diciembre a noviembre** (ley 21/2021): un **2,7 % en 2026** y un **3,5 % en 2027** (RDL 46/2026, BOE de 16 de diciembre de 2026). Si la inflación media sale más alta, no hay "paguilla": la ley ya usa el dato definitivo.
+Las pensiones contributivas suben cada 1 de enero según el **IPC medio de diciembre a noviembre** (ley 21/2021): un **2,7 % en 2026** y un **3,5 % en 2027** (RDL 46/2026, BOE de 16 de diciembre de 2026, pendiente de convalidación). Si la inflación media sale más alta, no hay "paguilla": la ley ya usa el dato definitivo.
 
 ---
 
-## 5.3 Cotizaciones: bases y MEI
+## 3. Cotizaciones: bases y MEI
 
 | Concepto | 2026 | 2027 |
 |---|---|---|
-| Base máxima de cotización | **5.101,20 €/mes** (61.214,40 €/año) | **≈5.340,90 €/mes** (64.090,80 €/año), previsión de prensa a falta de la orden de cotización |
-| Base mínima (régimen general, grupos 4-11) | **1.424,40 €/mes** (Orden de cotización de 2026; ligada al SMI de 1.221 € × 14 / 12, RD 126/2026) | depende del SMI de 2027, sin publicar |
+| Base máxima de cotización | **5.101,20 €/mes** (61.214,40 €/año) | **≈5.341 €/mes** (unos 64.090 €/año), previsión de prensa a falta de la orden de cotización y de la convalidación del RDL 46/2026 |
+| Base mínima (régimen general, grupos 4 a 7; los grupos 8 a 11 cotizan por días) | **1.424,40 €/mes** (Orden de cotización de 2026; ligada al SMI de 1.221 € × 14 / 12, RD 126/2026) | unos **1.500,33 €/mes**, ligada al SMI de 2027 (1.286 € × 14 / 12, RD 1013/2026), a falta de la orden de cotización |
 | MEI (Mecanismo de Equidad Intergeneracional) | **0,90 %**: 0,75 % la empresa, 0,15 % el trabajador | **1,00 %**: 0,83 % la empresa, 0,17 % el trabajador |
 | Cuota de solidaridad (sobre el salario que supera la base máxima) | 1,15 % / 1,25 % / 1,46 % según tramo | 1,38 % / 1,50 % / 1,75 % |
 
@@ -156,7 +156,7 @@ El **MEI** es una cotización adicional que no da más pensión: se destina al F
 
 ---
 
-## 5.4 Tasa de reposición: ¿cuánto de tu sueldo cubrirá la pensión?
+## 4. Tasa de reposición: ¿cuánto de tu sueldo cubrirá la pensión?
 
 Según la OCDE (*Pensions at a Glance 2025*), España tiene una de las tasas de sustitución más altas de la OCDE. Para un trabajador con salario medio y carrera completa, la pensión obligatoria cubre alrededor del **80 % del salario bruto** y del **86 % del neto**, frente a una media de la OCDE del **63 % neto**. *(Las cifras de España las tomo de fuentes secundarias que citan la tabla 4.4; la media de la OCDE sale de su nota de prensa.)*
 
@@ -167,7 +167,7 @@ Hay tres matices que conviene no olvidar:
 
 ---
 
-## 5.5 Cómo consultar tu vida laboral y simular tu pensión
+## 5. Cómo consultar tu vida laboral y simular tu pensión
 
 1. Entra en **Tu Seguridad Social** (portal.seg-social.gob.es) o en la **Sede electrónica** (sede.seg-social.gob.es) con **Cl@ve**, certificado digital o DNIe.
 2. Descarga el **Informe de vida laboral** y, si quieres más detalle, el **Informe de bases de cotización**. Revisa que estén todos tus empleos, las fechas, si eran a jornada parcial y que no falten periodos de paro o de becas. Desde la reforma de 2023 los becarios cotizan, y existe un convenio especial para recuperar hasta 5 años de prácticas antiguas.
@@ -176,7 +176,7 @@ Hay tres matices que conviene no olvidar:
 
 ---
 
-## 5.6 Ejemplo 1: persona de 35 años con un salario de 35.000 €
+## 6. Ejemplo 1: persona de 35 años con un salario de 35.000 €
 
 **Supuestos**: nació en 1991, cotiza sin interrupción desde los 25 años (2016) y su sueldo crece igual que la inflación. Todas las cifras están **en euros de hoy**. Aplicamos las reglas de 2027 en adelante, sin futuras reformas.
 
@@ -198,7 +198,7 @@ Hay tres matices que conviene no olvidar:
 
 ---
 
-## 5.7 Ahorro privado: planes de pensiones
+## 7. Ahorro privado: planes de pensiones
 
 ### Tipos y límites (2026, sin cambios anunciados para 2027)
 
@@ -237,7 +237,7 @@ Son **topes legales, no lo que pagas de verdad**. Los **planes indexados** que h
 
 ---
 
-## 5.8 Ejemplo 2: plan de pensiones o fondo indexado, a 30 años
+## 8. Ejemplo 2: plan de pensiones o fondo indexado, a 30 años
 
 **Supuestos.** Aportas 1.500 € al año al plan durante 30 años, con un **marginal del 37 %** al aportar. Para que la comparación sea justa, el **esfuerzo neto tiene que ser el mismo**: el plan te cuesta 1.500 − 555 = **945 €/año**, así que en el fondo indexado metes **945 €/año**. Mismo índice, misma bolsa y un **5 % anual** de rentabilidad bruta.
 
@@ -262,20 +262,20 @@ Son **topes legales, no lo que pagas de verdad**. Los **planes indexados** que h
 
 ---
 
-## 5.9 Otros instrumentos
+## 9. Otros instrumentos
 
 - **PIAS (Plan Individual de Ahorro Sistemático)**: es un seguro de vida-ahorro. Puedes aportar hasta **8.000 €/año** y **240.000 €** en total. Si tiene al menos 5 años y lo conviertes en una **renta vitalicia**, la ganancia acumulada queda **exenta**. No desgrava al aportar. Interesa a quien ya tiene cubierto el plan de pensiones y quiere una renta de por vida.
 - **SIALP (Seguro Individual de Ahorro a Largo Plazo) y CIALP (Cuenta Individual de Ahorro a Largo Plazo)**: hasta **5.000 €/año**. Si mantienes el dinero **5 años**, los rendimientos están **exentos**. Al vencimiento tienen que garantizar al menos el 85 % de lo aportado, y por eso suelen ser conservadores. El RDL 29/2026 crea además un **SIALP Financia Europa** (SIALPFE), con un límite propio que algunas fuentes sitúan en 10.000 €/año; tampoco se puede contratar todavía.
-- **Cuenta de Ahorro e Inversión "Financia Europa" (CAIFE)**: es la gran novedad de 2026. Se creó primero con el RDL 26/2026, que el Congreso **no convalidó** el 2 de octubre de 2026, y se recuperó con el **RDL 29/2026**, en vigor desde el 7 de octubre de 2026 y convalidado por la **Diputación Permanente** por 35 votos a 34. Según los análisis publicados (Cuatrecasas, Rankia, Economipedia, BBVA):
+- **Cuenta de Ahorro e Inversión "Financia Europa" (CAIFE)**: es la gran novedad de 2026. Se creó primero con el RDL 26/2026, que el Congreso **no convalidó** el 2 de octubre de 2026, y se recuperó con el **RDL 29/2026**, de 6 de octubre, en vigor desde el 8 de octubre de 2026 y convalidado por la **Diputación Permanente** el 12 de noviembre de 2026 (BOE del 13 de noviembre). Según los análisis publicados (Cuatrecasas, Rankia, Economipedia, BBVA):
   - un límite **acumulado** de **150.000 €** aportados, que no es anual;
-  - se invierte en **acciones cotizadas europeas** y en **fondos y ETF que cumplan ciertos requisitos** y figuren en un registro de la CNMV (los fondos de solo renta fija quedarían fuera, según esas fuentes);
-  - tiene una **exención parcial de la ganancia (las fuentes hablan de un tope de unos 10.000 €)** para las aportaciones que mantengas más de **5 años**, y solo puedes tener una cuenta por persona;
-  - **a 21 de diciembre de 2026 todavía no se puede contratar**: falta la orden ministerial de información tributaria y el registro de fondos elegibles de la CNMV.
+  - se invierte en **acciones cotizadas europeas** y en **fondos y ETF que cumplan ciertos requisitos** (los fondos de solo renta fija quedarían fuera, según esas fuentes);
+  - tiene una **exención de la ganancia con un tope de 10.000 € por contribuyente en total** (no por año) para las aportaciones que mantengas más de **5 años**, y solo puedes tener una cuenta por persona;
+  - **a 21 de diciembre de 2026 todavía no se puede contratar**: faltan las órdenes ministeriales que la desarrollan y no hay fecha (detalle en el capítulo «Invertir a largo plazo»).
   *No hemos podido leer el RDL 29/2026 en el BOE y las fuentes no coinciden en cómo se calcula la exención: revisa el texto antes de contar con ella.*
 
 ---
 
-## 5.10 Errores típicos
+## 10. Errores típicos
 
 1. **Confundir "37 años para el 100 %" con "jubilarse a los 65".** Desde 2027, para jubilarte a los 65 sin reducción necesitas 38 años y 6 meses cotizados.
 2. **No revisar nunca la vida laboral.** Un contrato que no aparece o una jornada parcial mal registrada pueden costarte cientos de euros al año de por vida.

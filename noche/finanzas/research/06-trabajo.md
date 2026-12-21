@@ -1,4 +1,4 @@
-# Capítulo 6. Trabajo e ingresos: entender tu nómina, el paro y ser autónomo
+# Trabajo e ingresos: entender tu nómina, el paro y ser autónomo
 
 *Datos revisados a 21 de diciembre de 2026. Varias cifras de 2027 salen de reales decretos-leyes pendientes de convalidación (se indica): si el Congreso no los convalida, decaen. Antes de decidir algo importante, comprueba la cifra en la fuente oficial.*
 
@@ -7,7 +7,7 @@
 > - **SMI 2026: 1.221 €/mes en 14 pagas** (17.094 €/año). **SMI 2027: 1.286 €/mes** (18.004 €/año), según el RD 1013/2026.
 > - **Despido improcedente:** 33 días por año trabajado (máximo 24 mensualidades). **Despido objetivo:** 20 días por año (máximo 12). El **finiquito** se cobra siempre, haya o no indemnización.
 > - **Paro:** hacen falta 360 días cotizados en los últimos 6 años. Cobras el **70 %** de la base reguladora los primeros 180 días y el **60 %** después, entre **560 €** y **1.225 €** al mes sin hijos (2026). Dura de 120 a 720 días.
-> - **Autónomos:** cotizan según su rendimiento neto, en 15 tramos (en 2026, de unos **206 €** a **607 €** al mes por la base mínima). La **tarifa plana de 80 €** sigue en 2027.
+> - **Autónomos:** cotizan según su rendimiento neto, en 15 tramos (en 2026, de unos **206 €** a **607 €** al mes por la base mínima). La **tarifa plana de 80 €** sigue en 2027 (RDL 46/2026, pendiente de convalidación).
 > - **Verifactu se aplaza a octubre de 2028** (RDL 43/2026, pendiente de convalidación). La factura electrónica entre empresas llega antes a las grandes que a los autónomos.
 
 ---
@@ -43,7 +43,7 @@ El MEI es un recargo que va al fondo de reserva de las pensiones y sube cada añ
 - **Base mínima:** depende del grupo profesional. La más baja (grupos 4 a 7; los grupos 8 a 11 cotizan por días) es de **1.424,40 €/mes**, ligada al SMI. Los grupos superiores tienen mínimos más altos.
 - **Cuota de solidaridad:** desde 2025 se cotiza también por el salario que supera la base máxima (en 2026, un 1,15 % en el primer tramo y algo más en los siguientes). La paga casi toda la empresa.
 
-**Para 2027:** la base máxima sube con la revalorización de las pensiones (3,5 %) más 1,2 puntos, hasta unos **5.341 €/mes** según la prensa especializada. Es aproximada hasta que se publique la orden de cotización de 2027. La cuota de solidaridad sube al 1,38 %, 1,50 % y 1,75 %.
+**Para 2027:** la base máxima sube con la revalorización de las pensiones (3,5 %, fijada por el RDL 46/2026, pendiente de convalidación) más 1,2 puntos, hasta unos **5.341 €/mes** según la prensa especializada. Es aproximada hasta que se publique la orden de cotización de 2027. La base mínima seguirá al SMI de 2027: unos 1.500,33 €/mes (1.286 € × 14 / 12). La cuota de solidaridad sube al 1,38 %, 1,50 % y 1,75 %.
 
 ### La retención de IRPF: cómo se calcula
 
@@ -199,7 +199,7 @@ Desde 2023 la cuota del RETA depende de tus **rendimientos netos**. Eliges tramo
 
 **Ejemplo:** una diseñadora gráfica factura 36.000 € al año y tiene 8.000 € de gastos, cuotas incluidas: 28.000 € de rendimiento. Le sumas las cuotas (≈ 5.130 €): 33.130 €. Restas el 7 %: ≈ 30.810 €, es decir, **≈ 2.567 €/mes**. Cae en el tramo **G7**: cuota mínima de **≈ 427 €/mes**.
 
-**La tarifa plana:** **80 €/mes durante 12 meses** si te das de alta por primera vez o no has estado de alta en los 2 años anteriores (3 si ya la disfrutaste). Con el MEI, el cargo real en 2026 es de **88,64 €**. Se prorroga otros 12 meses si tus rendimientos netos quedan por debajo del SMI, y hay condiciones más largas para personas con discapacidad de al menos el 33 % y víctimas de violencia de género o de terrorismo. **En 2027 se mantiene en 80 €** (RDL 46/2026).
+**La tarifa plana:** **80 €/mes durante 12 meses** si te das de alta por primera vez o no has estado de alta en los 2 años anteriores (3 si ya la disfrutaste). Con el MEI, el cargo real en 2026 es de **88,64 €**. Se prorroga otros 12 meses si tus rendimientos netos quedan por debajo del SMI, y hay condiciones más largas para personas con discapacidad de al menos el 33 % y víctimas de violencia de género o de terrorismo. **En 2027 se mantiene en 80 €** (RDL 46/2026, pendiente de convalidación).
 
 ### IVA: modelo 303
 

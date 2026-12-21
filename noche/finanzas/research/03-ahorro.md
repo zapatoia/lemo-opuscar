@@ -1,4 +1,4 @@
-# Capítulo 3. Presupuesto, ahorro y dónde guardar el dinero
+# Presupuesto, ahorro y dónde guardar el dinero
 
 *Guía práctica de finanzas personales en España, edición 2027. Datos revisados a 21 de diciembre de 2026.*
 
@@ -234,7 +234,7 @@ Hipótesis simplificadas: los tipos se mantienen constantes, se reinvierte todo 
 - Dejar 10.000 € parados con un 2,5 % de inflación cuesta **unos 1.160 € de poder adquisitivo** en 5 años.
 - Una cuenta al 2 % reduce la pérdida a algo más de un tercio, pero sigue perdiendo.
 - Las Letras al 3 %, más o menos, **empatan** con una inflación del 2,5 % después de impuestos. En las Letras el impuesto se paga al vencimiento, no cada año, lo que mejora un poco el resultado.
-- Con una inflación del 4 % como la actual, todas las opciones pierden poder adquisitivo. Por eso el dinero que **no** necesitas a corto plazo (más allá del fondo de emergencia y de objetivos a menos de 3–5 años) conviene destinarlo a la inversión a largo plazo (capítulo de inversión).
+- Con una inflación del 4 % como la actual, todas las opciones pierden poder adquisitivo. Por eso el dinero que **no** necesitas a corto plazo (más allá del fondo de emergencia y de objetivos a menos de 3–5 años) conviene destinarlo a la inversión a largo plazo (capítulo «Invertir a largo plazo»).
 
 ## 11. Cómo tributan los intereses
 

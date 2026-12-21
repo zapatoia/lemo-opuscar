@@ -1,4 +1,4 @@
-# Capítulo 1. El IRPF y la declaración de la renta
+# El IRPF y la declaración de la renta
 
 > **Lo esencial en 30 segundos**
 >
@@ -244,7 +244,7 @@ Supuestos de los tres ejemplos: soltero o soltera, menor de 65 años, sin hijos,
 1. Seguridad Social (6,5 %): 1.111,11 €. Rendimiento neto previo: 15.982,89 €.
 2. Reducción del trabajo (tramo 2): 7.302 − 1,75 × (15.982,89 − 14.852) = **5.322,94 €**.
 3. Base liquidable: 15.982,89 − 2.000 − 5.322,94 = **8.659,95 €**.
-4. Cuota estatal: (8.659,95 − 5.550) × 9,5 % = 295,45 €. Cuota autonómica en Cataluña o Andalucía, cuyo primer tramo es también del 9,5 %: otros 295,45 €. **Total: 590,89 €.** En Cataluña sale lo mismo. En comunidades con tipos o mínimos más favorables sale menos: unos 525 € en Madrid y unos 569 € en la Comunitat Valenciana.
+4. Cuota estatal: (8.659,95 − 5.550) × 9,5 % = 295,45 €. Cuota autonómica en Cataluña o Andalucía, cuyo primer tramo es también del 9,5 %: otros 295,45 €. **Total: 590,89 €.** En comunidades con tipos o mínimos más favorables sale menos: unos 525 € en Madrid y unos 569 € en la Comunitat Valenciana.
 5. Deducción SMI 2026: hasta 590,89 €, sin superar la cuota. **IRPF final: 0 €** en cualquier comunidad de régimen común.
 
 ### Ejemplo 2. 25.000 € brutos

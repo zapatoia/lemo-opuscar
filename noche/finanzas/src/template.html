@@ -3,47 +3,162 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guía de finanzas personales en España 2027</title>
-<meta name="claude:search" content="Guía práctica e independiente de finanzas personales para quien vive en España, edición 2027: IRPF y renta, nómina, paro y autónomos, ahorro, inversión con fondos indexados, hipotecas y alquiler, pensiones, deudas, seguros y estafas. Incluye diez calculadoras (sueldo neto, hipoteca, interés compuesto, alquilar o comprar, pensión, plan de pensiones, deudas, autónomo), un plan de acción con casillas, un calendario fiscal y un glosario. Estilo editorial de semanario, con texto en serif y paneles gris azulado.">
+<title>{{BRAND}} · Guía de finanzas personales en España 2027</title>
+<meta name="claude:search" content="Cuentas Claras, guía práctica e independiente de finanzas personales para quien vive en España, edición 2027: IRPF y renta, nómina, paro y autónomos, ahorro, inversión con fondos indexados, hipotecas y alquiler, pensiones, deudas, seguros y estafas. Se lee capítulo a capítulo como un libro digital y trae diez calculadoras (sueldo neto, hipoteca, interés compuesto, alquilar o comprar, pensión, plan de pensiones, deudas, autónomo), un plan de 12 pasos con casillas, un calendario fiscal y un glosario. Estilo editorial de semanario, con portada interactiva que muestra adónde va tu sueldo.">
+<meta name="description" content="Cuentas Claras: la guía práctica de finanzas personales en España, edición 2027. Impuestos, nómina, ahorro, inversión, vivienda, jubilación y deudas, con cifras oficiales verificadas y 10 calculadoras.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<meta name="description" content="Guía independiente y práctica de finanzas personales en España: IRPF, nómina, ahorro, inversión, vivienda, jubilación, deudas y estafas, con calculadoras.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 <style>{{CSS}}</style>
 </head>
 <body>
 <header class="topbar">
-  <button id="menuBtn" aria-label="Abrir índice">Índice</button>
-  <a class="brand" href="#top">Finanzas <span>España</span> 2027</a>
-  <div class="spacer"></div>
-  <a class="btn calc-link" href="#calculadoras" style="text-decoration:none">Calculadoras</a>
-  <div class="progress"></div>
+  <div class="topbar-in">
+    <a class="brand" href="#inicio" aria-label="{{BRAND}}, inicio">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--red)"/><rect x="8" y="11" width="16" height="3.2" rx="1.6" fill="#fff"/><rect x="8" y="17.8" width="16" height="3.2" rx="1.6" fill="#fff"/></svg>
+      <span>{{BRAND}}</span>
+    </a>
+    <nav class="mainnav" aria-label="Secciones">
+      <a href="#plan" data-nav="plan">Plan</a>
+      <button class="chapters-btn" id="chaptersBtn" aria-expanded="false" aria-controls="drawer">Capítulos</button>
+      <a href="#calculadoras" data-nav="calculadoras">Calculadoras</a>
+      <a href="#calendario" data-nav="calendario">Calendario</a>
+      <a href="#glosario" data-nav="glosario">Glosario</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">Índice</button>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-in">
+      <div><h4>Capítulos</h4><ol>{{NAV_CH}}</ol></div>
+      <div><h4>Herramientas</h4><ul>
+        <li><a href="#plan">Plan de acción en 12 pasos</a></li>
+        <li><a href="#calculadoras">Las {{N_CALCS}} calculadoras</a></li>
+        <li><a href="#calendario">Calendario financiero 2027</a></li>
+        <li><a href="#glosario">Glosario</a></li>
+        <li><a href="#inicio">Volver a la portada</a></li>
+      </ul></div>
+    </div>
+  </div>
 </header>
-<div class="layout">
-<nav class="toc" aria-label="Índice">
-  <h4>Capítulos</h4>
-  <ol>{{TOC}}</ol>
-  <h4>Herramientas</h4>
-  <ul>{{TOC_EXTRA}}</ul>
-  <h4>Calculadoras</h4>
-  <ul>{{TOC_CALCS}}</ul>
-</nav>
-<main id="top">
-<div class="hero">
-  <div class="kicker">Edición 2027 · actualizada a diciembre de 2026</div>
-  <h1>Guía práctica de finanzas personales en España</h1>
-  <p class="lede">Todo lo que nadie te explicó sobre tu dinero: cómo se calcula tu nómina, cómo pagar lo justo a Hacienda, dónde ahorrar, cómo invertir sin complicarte, si te conviene comprar casa, qué pensión te espera y cómo no caer en deudas ni estafas. Con cifras reales, fuentes oficiales y diez calculadoras.</p>
-  <p class="disclaimer">Guía divulgativa e independiente, sin productos que vender. No es asesoramiento financiero ni fiscal personalizado. Las cifras proceden de fuentes oficiales y prensa especializada consultadas en diciembre de 2026; las normas cambian, así que comprueba lo importante en la fuente antes de decidir.</p>
-  {{FIGS}}
-  <div class="cards">{{CARDS}}</div>
-</div>
-{{PLAN}}
+
+<main>
+<!-- ============ PORTADA ============ -->
+<section class="view home" id="inicio" data-title="Inicio">
+  <div class="hero">
+    <div class="hero-in">
+      <div class="hero-text">
+        <div class="print-brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e3120b"/><rect x="8" y="11" width="16" height="3.2" rx="1.6" fill="#fff"/><rect x="8" y="17.8" width="16" height="3.2" rx="1.6" fill="#fff"/></svg>{{BRAND}}</div>
+        <div class="kicker">{{EDITION}} · actualizada el {{UPDATED}}</div>
+        <h1>Tu dinero, con las cuentas claras.</h1>
+        <p class="lede">La guía práctica de finanzas personales para quien vive en España. Impuestos, nómina, ahorro, inversión, vivienda, jubilación y deudas, explicado como lo haría un amigo que sabe mucho y no te quiere vender nada.</p>
+        <div class="ctas">
+          <a class="btn-primary" href="#plan">Empieza por el plan de 12 pasos</a>
+          <a class="btn-ghost" href="#capitulos">Ver los capítulos</a>
+        </div>
+        <ul class="proof">
+          <li><b>{{N_CH}}</b> capítulos</li>
+          <li><b>{{N_WORDS}}</b> palabras</li>
+          <li><b>{{N_CALCS}}</b> calculadoras</li>
+          <li><b>{{N_TERMS}}</b> términos</li>
+        </ul>
+      </div>
+      <div class="hero-card" id="flow">
+        <div class="flow-head">
+          <div><b>¿Adónde va tu sueldo?</b><span>Muévelo y mira el reparto real en 2026.</span></div>
+        </div>
+        <div class="flow-ctrls">
+          <label class="flow-sal"><span>Bruto anual</span><output id="flowOut">30.000 €</output>
+            <input type="range" id="flowSal" min="15000" max="100000" step="500" value="30000" aria-label="Sueldo bruto anual"></label>
+          <label class="flow-cc"><span>Comunidad</span><select id="flowCcaa" aria-label="Comunidad autónoma"></select></label>
+        </div>
+        <svg class="flow-svg" id="flowSvg" role="img" aria-label="Reparto del sueldo bruto entre Seguridad Social, IRPF y neto, y del neto entre necesidades, deseos y ahorro"></svg>
+        <p class="flow-foot">Asalariado sin hijos, 14 pagas. El reparto del neto sigue la regla 50/30/20. <a href="#c-neto">Haz tu cálculo completo</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="band figs-band">
+    <div class="wrap">
+      <h2 class="band-title">Las cifras que mandan en 2027</h2>
+      <div class="figs">{{FIGS}}</div>
+    </div>
+  </div>
+
+  <div class="band" id="capitulos">
+    <div class="wrap">
+      <div class="band-head"><h2 class="band-title">Qué hay dentro</h2><p>Ocho capítulos que se leen en orden o sueltos, según lo que te toque decidir.</p></div>
+      <div class="ch-grid">{{CH_CARDS}}</div>
+    </div>
+  </div>
+
+  <div class="band tint">
+    <div class="wrap split">
+      <div>
+        <h2 class="band-title">Diez calculadoras para tu caso</h2>
+        <p class="band-p">Pon tus números y compara escenarios. Todo se calcula en tu navegador: nada de lo que escribes sale de la página.</p>
+        <a class="btn-primary" href="#calculadoras">Abrir las calculadoras</a>
+      </div>
+      <div class="calc-grid-mini">{{CALC_CARDS}}</div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2 class="band-title">Por qué puedes fiarte</h2>
+      <div class="trust">
+        <div><b>Fuentes oficiales</b><p>Cada cifra sale del BOE, la Agencia Tributaria, la Seguridad Social, el Banco de España o el INE, y lleva su fecha. Al final de cada capítulo tienes la lista de fuentes.</p></div>
+        <div><b>Verificado dos veces</b><p>Cada capítulo ha pasado una segunda revisión independiente: se ha comprobado cada dato importante contra su fuente y se ha rehecho cada ejemplo con números. Lo que no se ha podido confirmar va marcado como pendiente <span class="pend">⚠</span>.</p></div>
+        <div><b>Nada que venderte</b><p>Sin enlaces de afiliados, sin productos propios, sin publicidad. Cuando nombramos un banco o una plataforma es como ejemplo, con sus comisiones a la vista.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band cta-band">
+    <div class="wrap cta-in">
+      <div><h2>¿Por dónde empiezo?</h2><p>Por el plan de acción: 12 pasos en orden de prioridad, con casillas para ir marcando. En una tarde tienes hechos los tres primeros.</p></div>
+      <a class="btn-light" href="#plan">Ver el plan de 12 pasos</a>
+    </div>
+  </div>
+</section>
+
+<section class="print-toc" aria-hidden="true">
+  <h2>Contenido</h2>
+  <ol class="ptoc"><li><a href="#plan"><span class="num">·</span>Plan de acción en 12 pasos</a></li>{{NAV_CH}}<li><a href="#calendario"><span class="num">·</span>Calendario financiero 2027</a></li><li><a href="#glosario"><span class="num">·</span>Glosario</a></li></ol>
+  <p class="ptoc-note">Las 10 calculadoras interactivas están en la versión web de la guía.</p>
+</section>
+
+<!-- ============ PLAN ============ -->
+<section class="view page" id="plan" data-title="Plan de acción">
+  <header class="page-head"><div class="page-head-in"><div><div class="ch-num">Empieza aquí</div><h1>Plan de acción en 12 pasos</h1><p class="ch-sub">Si solo vas a leer una parte de esta guía, que sea esta. Cada paso se apoya en el anterior. Márcalos según los hagas: se guardan en este dispositivo.</p></div>{{ICON_PLAN}}</div></header>
+  <div class="page-body">{{PLAN}}</div>
+</section>
+
+<!-- ============ CAPÍTULOS ============ -->
 {{CHAPTERS}}
-{{CALCS}}
+
+<!-- ============ CALCULADORAS ============ -->
+<section class="view page" id="calculadoras" data-title="Calculadoras">
+  <header class="page-head"><div class="page-head-in"><div><div class="ch-num">Herramientas</div><h1>Calculadoras</h1><p class="ch-sub">Estimaciones para decidir mejor, con las reglas de 2026–2027. No sustituyen a la declaración de la renta, a la oferta vinculante de un banco ni a un asesor.</p></div>{{ICON_CALC}}</div></header>
+  <div class="page-body">
+    <nav class="calc-index">{{CALC_CARDS}}</nav>
+    {{CALCS}}
+  </div>
+</section>
+
 {{CALENDAR}}
 {{GLOSSARY}}
-<footer>Guía práctica de finanzas personales en España · Edición 2027. Elaborada en diciembre de 2026. Sin cookies, sin seguimiento: las calculadoras funcionan en tu navegador y el plan de acción se guarda solo en este dispositivo.</footer>
 </main>
-</div>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <a class="brand light" href="#inicio"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--red)"/><rect x="8" y="11" width="16" height="3.2" rx="1.6" fill="#fff"/><rect x="8" y="17.8" width="16" height="3.2" rx="1.6" fill="#fff"/></svg><span>{{BRAND}}</span></a>
+      <p>Guía práctica de finanzas personales en España. {{EDITION}}, actualizada el {{UPDATED}}.</p>
+    </div>
+    <p class="legal">Contenido divulgativo e independiente. No es asesoramiento financiero, fiscal ni jurídico personalizado: las normas cambian y cada caso tiene matices, así que comprueba lo importante en la fuente oficial o con un profesional antes de decidir. Sin cookies ni seguimiento: las calculadoras funcionan en tu navegador y el plan se guarda solo en este dispositivo.</p>
+  </div>
+</footer>
+
 <script>window.GUIA_DATA = {{DATA}};</script>
 <script>{{JS}}</script>
 </body>

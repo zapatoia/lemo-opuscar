@@ -1,5 +1,5 @@
 {
- "_estado": "PROVISIONAL: se sustituye por cifras verificadas",
+ "_estado": "Cifras verificadas el 21-12-2026 contra fuentes oficiales (ver research/factcheck-*.md).",
  "irpf": {
   "year": 2026,
   "estatal": [
@@ -342,7 +342,17 @@
    "valenciana": {
     "nombre": "Comunitat Valenciana",
     "pct": 9,
-    "nota": "Tipo del 9 % desde el 1-6-2026 según prensa especializada; jóvenes 6 % (hasta 180.000 €)."
+    "nota": "9 % desde junio de 2026 (antes 10 %) y 11 % por la parte que supere 1 millón de euros; jóvenes 6 % (vivienda de hasta 180.000 €).",
+    "escala": [
+     [
+      1000000,
+      9
+     ],
+     [
+      null,
+      11
+     ]
+    ]
    },
    "extremadura": {
     "nombre": "Extremadura",

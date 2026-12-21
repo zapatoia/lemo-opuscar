@@ -5,8 +5,8 @@
   const D = window.GUIA_DATA;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-  const nf0 = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 });
-  const nf2 = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const nf0 = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0, useGrouping: "always" });
+  const nf2 = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: "always" });
   const eur = (v) => (isFinite(v) ? nf0.format(Math.round(v)) + " €" : "—");
   const eur2 = (v) => (isFinite(v) ? nf2.format(v) + " €" : "—");
   const pct = (v, d = 1) => (isFinite(v) ? v.toLocaleString("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d }) + " %" : "—");
@@ -29,7 +29,8 @@
   /* ---------------- chart: líneas con cruz y tooltip ---------------- */
   function lineChart(el, cfg) {
     // cfg: { xs:[], xLabel: fn, series:[{name, color:'--s1', values:[], dash}], yFmt }
-    const W = 640, H = 300, m = { t: 14, r: 120, b: 30, l: 64 };
+    const W = Math.round(Math.max(360, Math.min(1000, el.clientWidth || 900))), H = W < 560 ? 260 : 320, m = { t: 14, r: W < 560 ? 96 : 120, b: 30, l: 64 };
+    el.dataset.w = W;
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     const all = cfg.series.flatMap((s) => s.values).filter(isFinite);
     let yMin = Math.min(0, ...all), yMax = Math.max(...all, 1);
@@ -43,7 +44,8 @@
       g += `<line x1="${m.l}" x2="${m.l + iw}" y1="${y(v)}" y2="${y(v)}" stroke="var(${v === 0 ? "--axis" : "--grid"})" stroke-width="1"/>`;
       g += `<text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${(cfg.yFmt || compact)(v)}</text>`;
     }
-    const tstep = [1, 2, 5, 10, 20, 25, 50, 100].find((st) => (n - 1) / st <= 7) || Math.ceil((n - 1) / 7);
+    const maxT = Math.max(3, Math.floor(iw / 70));
+    const tstep = [1, 2, 5, 10, 20, 25, 50, 100].find((st) => (n - 1) / st <= maxT) || Math.ceil((n - 1) / maxT);
     for (let i = 0; i < n; i += tstep) {
       g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${cfg.xLabel ? cfg.xLabel(cfg.xs[i]) : cfg.xs[i]}</text>`;
     }
@@ -524,6 +526,8 @@
     const upd = () => {
       const done = steps.filter((s) => $("input", s).checked).length;
       $(".plan-progress").textContent = `${done} de ${steps.length} pasos hechos`;
+      const m = $(".plan-meter i"); if (m) m.style.width = (done / steps.length) * 100 + "%";
+      $$(".plan-count").forEach((e) => (e.textContent = `${done}/${steps.length}`));
     };
     steps.forEach((s, i) => {
       const cb = $("input", s);
@@ -533,39 +537,11 @@
     upd();
   }
 
-  /* ---------------- navegación ---------------- */
-  function initNav() {
-    const links = $$("nav.toc a[href^='#']");
-    const targets = links.map((a) => document.getElementById(a.getAttribute("href").slice(1))).filter(Boolean);
-    const bar = $(".progress");
-    function onScroll() {
-      const y = window.scrollY + 90;
-      let cur = targets[0];
-      for (const t of targets) if (t.offsetTop <= y) cur = t;
-      links.forEach((a) => a.classList.toggle("active", cur && a.getAttribute("href") === "#" + cur.id));
-      const h = document.documentElement.scrollHeight - innerHeight;
-      if (bar) bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + "%";
-    }
-    addEventListener("scroll", onScroll, { passive: true }); onScroll();
-    const menu = $("#menuBtn"), toc = $("nav.toc");
-    if (menu) menu.onclick = () => toc.classList.toggle("open");
-    links.forEach((a) => a.addEventListener("click", () => toc.classList.remove("open")));
-    const gs = $("#glosSearch");
-    if (gs) gs.addEventListener("input", () => {
-      const q = gs.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-      $$("dl.glossary dt").forEach((dt) => {
-        const dd = dt.nextElementSibling;
-        const t = (dt.textContent + " " + dd.textContent).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-        const show = !q || t.includes(q);
-        dt.style.display = dd.style.display = show ? "" : "none";
-      });
-    });
-  }
   window.GUIA_test = { irpfTrabajo, escala, cuotaFrancesa, simDeudas, interp }; // para las pruebas automáticas
   window.GUIA_irpf = irpfTrabajo;
   const inits = [initNeto, initInteres, initHipoteca, initAmort, initAlquiler, initPlan, initPension, initDeudas, initPresupuesto, initAutonomo];
   document.addEventListener("DOMContentLoaded", () => {
     inits.forEach((f) => { try { f(); } catch (e) { console.error(f.name, e); } });
-    initPlanAccion(); initNav();
+    initPlanAccion();
   });
 })();
