@@ -1,0 +1,102 @@
+{
+  "year": 2026,
+  "year_note": "Ejercicio 2026 (declaración presentada en abril-junio 2027). Donde se indica, cifras 2025 sin cambios conocidos para 2026.",
+  "estatal": [[12450, 9.5], [20200, 12], [35200, 15], [60000, 18.5], [300000, 22.5], [null, 24.5]],
+  "autonomicas": {
+    "madrid": [[13362.22, 8.5], [19004.63, 10.7], [35425.68, 12.8], [57320.40, 17.4], [null, 20.5]],
+    "cataluna": [[12500, 9.5], [22000, 12.5], [33000, 16], [53000, 19], [90000, 21.5], [120000, 23.5], [175000, 24.5], [null, 25.5]],
+    "andalucia": [[13000, 9.5], [21100, 12], [35200, 15], [60000, 18.5], [null, 22.5]],
+    "valenciana": [[12000, 8.8], [22000, 11.7], [32000, 14.6], [42000, 17], [52000, 19.4], [62000, 21.9], [72000, 24.4], [100000, 26.1], [150000, 27.35], [200000, 28.35], [null, 29.35]],
+    "galicia": [[12985.35, 9], [21068.60, 11.65], [35200, 14.9], [60000, 18.4], [null, 22.5]]
+  },
+  "autonomicas_estado": {
+    "madrid": "Escala 2025 (AEAT manual Renta 2025); sin cambios conocidos para 2026. Rebaja de 0,5 pt por tramo anunciada para 2027, no verificada como aprobada.",
+    "cataluna": "Escala desde 2025 (Decreto-ley catalán 5/2025, BOE-A-2025-10270); verificada por cuota acumulada 36.415 € a 175.000 €. Sin cambios conocidos para 2026.",
+    "andalucia": "Escala 2025 (AEAT). Anteproyecto de presupuestos 2027 propone -0,25 pt en los 4 primeros tramos con efectos 1-1-2026: NO confirmado aprobado.",
+    "valenciana": "Escala 2026 según Ley valenciana 5/2026 (art. 18), tipos tomados de prensa/despachos (rango 8,8–29,35 confirmado por Garrigues); no leída directamente en DOGV. 2025: 9,12,15,17.5,20,22.5,25,26.5,27.5,28.5,29.5. 2027 (aprobada, BOE-A-2026-19331): 8.7,11.6,14.5,16.9,19.3,21.8,24.3,26,27.25,28.25,29.25.",
+    "galicia": "Escala 2025 (AEAT manual Renta 2025); sin cambios conocidos para 2026."
+  },
+  "valenciana_2027": [[12000, 8.7], [22000, 11.6], [32000, 14.5], [42000, 16.9], [52000, 19.3], [62000, 21.8], [72000, 24.3], [100000, 26], [150000, 27.25], [200000, 28.25], [null, 29.25]],
+  "ahorro": [[6000, 19], [50000, 21], [200000, 23], [300000, 27], [null, 30]],
+  "minimo_personal": 5550,
+  "minimo_mayor_65": 1150,
+  "minimo_mayor_75": 1400,
+  "minimo_descendientes": [2400, 2700, 4000, 4500],
+  "minimo_desc_menor_3": 2800,
+  "minimo_ascendiente": {"mayor_65_o_discapacitado": 1150, "adicional_mayor_75": 1400},
+  "minimo_discapacidad_contribuyente": {"33_a_65": 3000, "65_o_mas": 9000, "gastos_asistencia": 3000},
+  "minimos_autonomicos": {
+    "madrid": {"minimo_personal": 5956.65, "note": "Dato AEAT manual Renta 2025; resto de mínimos de Madrid también superiores al estatal, no recogidos aquí."},
+    "cataluna": {"minimo_personal": 6105, "note": "Solo para contribuyentes con base imponible total <= 12.450 €; cifra de memoria normativa, no verificada en esta edición."},
+    "otras": "Baleares, La Rioja y otras modifican mínimos autonómicos; no verificados."
+  },
+  "reduccion_trabajo": {
+    "base_calculo": "Rendimiento neto del trabajo = rendimientos íntegros - gastos deducibles art. 19.2 a)-e) (SS, cuotas sindicales, colegios...), es decir ANTES de los 2.000 € de otros gastos.",
+    "requisito": "No tener rentas distintas de las del trabajo, excluidas las exentas, superiores a 6.500 €.",
+    "tramos": [
+      {"rnt_hasta": 14852, "reduccion": "7302"},
+      {"rnt_desde": 14852, "rnt_hasta": 17673.52, "reduccion": "7302 - 1.75 * (RNT - 14852)"},
+      {"rnt_desde": 17673.52, "rnt_hasta": 19747.5, "reduccion": "2364.34 - 1.14 * (RNT - 17673.52)"},
+      {"rnt_desde": 19747.5, "reduccion": "0"}
+    ],
+    "vigencia": "Desde ejercicio 2024 (RDL 4/2024); vigente 2026.",
+    "limite": "Gastos f) + reducción no pueden dar rendimiento neto negativo."
+  },
+  "otros_gastos_trabajo": 2000,
+  "otros_gastos_trabajo_ampliaciones": {"movilidad_geografica": 2000, "discapacidad": 3500, "discapacidad_movilidad_reducida_o_65": 7750},
+  "cotizacion_trabajador_pct": 6.5,
+  "cotizacion_trabajador_desglose_2026": {"contingencias_comunes": 4.70, "desempleo_indefinido": 1.55, "desempleo_temporal": 1.60, "formacion_profesional": 0.10, "mei": 0.15},
+  "base_max_cotizacion_mensual": 5101.20,
+  "base_max_cotizacion_anual": 61214.40,
+  "deduccion_smi": {
+    "2026": {"smi_anual": 17094, "max": 590.89, "plena_hasta": 17094, "cero_desde": 20048.45, "formula_tramo": "590.89 - 0.2 * (RIT - 17094)", "base": "rendimientos íntegros del trabajo (RIT) por relación laboral o estatutaria", "requisito_otras_rentas_max": 6500, "norma": "DA 61ª LIRPF, redacción RDL 5/2026 (convalidado)", "limite": "No puede superar la cuota correspondiente a los rendimientos del trabajo"},
+    "2027": {"smi_anual": 18004, "max": 1033.58, "plena_hasta": 18004, "cero_desde": 23171.89, "formula_tramo": "1033.58 - 0.2 * (RIT - 18004) (pendiente aproximada; verificar coeficiente exacto en BOE)", "norma": "RDL 38/2026 (convalidado 26-11-2026); SMI 2027 RD 1013/2026"}
+  },
+  "obligacion_declarar": {
+    "trabajo_un_pagador": 22000,
+    "trabajo_varios_pagadores": 15876,
+    "segundo_pagador_umbral": 1500,
+    "capital_y_ganancias_con_retencion": 1600,
+    "rentas_inmobiliarias_imputadas_letras_subvenciones_vpo": 1000,
+    "exento_total_rentas_hasta": 1000,
+    "perdidas_patrimoniales_menos_de": 500,
+    "note": "Límites vigentes Renta 2025; sin cambios conocidos para 2026. Siempre declaran autónomos y perceptores del IMV."
+  },
+  "deducciones_estatales": {
+    "vivienda_transitoria": {"pct": 15, "base_max": 9040, "requisito": "adquisición antes de 1-1-2013"},
+    "alquiler_transitoria": {"pct": 10.05, "base_max": 9040, "requisito": "contrato antes de 1-1-2015; BI < 24107.20, base decrece desde 17707.20"},
+    "maternidad": {"anual_por_hijo_menor_3": 1200, "incremento_guarderia_max": 1000},
+    "familia_numerosa": {"general": 1200, "especial": 2400},
+    "donativos": {"primeros_euros": 250, "pct_primeros": 80, "pct_resto": 40, "pct_resto_recurrente": 45, "limite_pct_base_liquidable": 10},
+    "eficiencia_energetica": {"20pct_base_max": 5000, "40pct_base_max": 7500, "60pct_base_max_anual": 5000, "60pct_acumulado": 15000, "vigencia": "vivienda: certificado antes de 1-1-2027; edificios: hasta 31-12-2027 (prórroga 2026; bases máximas no re-verificadas)"}
+  },
+  "calendario": {
+    "renta_2025": {"inicio": "2026-04-08", "fin": "2026-06-30", "fin_domiciliacion": "2026-06-25"},
+    "renta_2026": {"inicio": "2027-04-06", "fin": "2027-06-30", "estado": "Según calendario del contribuyente difundido por prensa; pendiente de orden del modelo 100"}
+  },
+  "ejemplos_verificacion": {
+    "supuestos": "soltero, <65, sin hijos, indefinido, SS 6,5%, sin otras rentas, ejercicio 2026",
+    "17094_cuota_integra_cataluna_o_andalucia": 590.89,
+    "25000": {"base": 21375, "estatal": 1761.75, "madrid_total": 3298.37, "cataluna_total": 3531.38, "andalucia_total": 3482.75, "valenciana_total": 3426.22, "galicia_total": 3418.28},
+    "40000": {"base": 35400, "estatal": 3872.50, "madrid_total": 7204.32, "cataluna_total": 7936.25, "andalucia_total": 7704.25, "valenciana_total": 7648.10, "galicia_total": 7625.76}
+  },
+  "notes": "Cuota = escala(base) - escala(mínimo), por separado para estatal y autonómica (Madrid usa su mínimo autonómico 5.956,65). Base del ahorro: tipos totales (estatal+autonómica a partes iguales), iguales en todo el régimen común. País Vasco y Navarra: IRPF foral propio, no usar estas tablas. Resto de CCAA de régimen común (Aragón, Asturias, Baleares, Canarias, Cantabria, Castilla-La Mancha, Castilla y León, Extremadura, La Rioja, Murcia) no verificadas en esta edición. No se pudieron abrir directamente páginas de AEAT/BOE (red restringida); cifras contrastadas a través de extractos de búsqueda y fuentes secundarias. La deducción SMI 2026 (590,89) coincide exactamente con la cuota calculada para 17.094 € con estas tablas, lo que valida reducción de trabajo, escala y SS 6,5%.",
+  "sources": [
+    "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico.html",
+    "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/comunidad-madrid-importes-minimo-personal-familiar.html",
+    "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c01-campana-declaracion-renta/quienes-estan-obligados-presentar-declaracion-irpf/delimitacion-obligacion-declarar-irpf.html",
+    "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2025/principales-novedades-tributarias-introducidas-ley-julio.html",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-10270",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19331",
+    "https://www.garrigues.com/es_ES/noticia/comunidad-valenciana-repasamos-principales-novedades-tributos-autonomicos-2026-2027",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7296",
+    "https://www.iberley.es/noticias/publicado-salario-minimo-interprofesional-2026-36093",
+    "https://www.aequus.es/el-smi-2026-deja-de-tributar-en-el-irpf/",
+    "https://www.iberley.es/noticias/el-smi-2027-no-tributara-irpf-37262",
+    "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/171126-rueda-prensa-consejo-ministros.aspx",
+    "https://sede.agenciatributaria.gob.es/static_files/Sede/Actualidad/Notas_prensa/2026/NP_Inicio_Campana_renta_2025.pdf",
+    "https://www.rrhhdigital.com/secciones/actualidad/806845/la-campana-de-la-renta-2026-arrancara-el-6-de-abril-y-durara-86-dias/",
+    "https://andaluciainforma.es/tramites/andalucia-quiere-bajar-el-irpf-desde-2026-y-asi-afectaria-a-tu-proxima-declaracion-de-la-renta/",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+  ]
+}

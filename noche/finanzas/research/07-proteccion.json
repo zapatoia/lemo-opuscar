@@ -1,0 +1,107 @@
+{
+  "chapter": "07-proteccion",
+  "title": "Deudas, crédito, seguros y protección frente a estafas",
+  "as_of": "2026-12-21",
+  "debt": {
+    "revolving_avg_tedr_bde": {
+      "2025_annual_avg_pct": "18.32-18.40",
+      "2026_07_pct": 18.26,
+      "2026_09_pct_provisional": 18.27,
+      "series": "BdE Boletín Estadístico tabla 19.4, tarjetas de crédito de pago aplazado (TEDR, sin comisiones)",
+      "verified": "secondary sources only (bde.es not reachable from this session)",
+      "sources": ["https://sinpleitos.es/servicios/tarjetas-revolving/recursos/tipo-medio-revolving-banco-de-espana", "https://www.lacarpeta.es/herramientas/tipos-medios-banco-espana/"]
+    },
+    "usury_reference": {
+      "rule": "TAE contractual > tipo medio del mercado del mes de firma + 6 puntos porcentuales => usuraria",
+      "ruling": "STS 258/2023, 15-02-2023 (Pleno Sala Primera)",
+      "approx_threshold_sep_2026_pct": 24.27,
+      "earlier": "STS 149/2020, 04-03-2020 (26,82 % TAE usuraria; comparar con tipo medio revolving)",
+      "2026_rulings": ["STS 366/2026, 09-03-2026: criterio extendido a préstamos personales", "STS 482/2026, 26-03-2026: usura sobrevenida (18,9 % -> 26,89 %)"],
+      "sources": ["https://noticias.juridicas.com/actualidad/noticias/17787-el-supremo-vuelve-a-la-carga-con-las-revolvings:-hay-abuso-si-el-interes-supera-en-seis-puntos-la-media/", "https://noticias.juridicas.com/actualidad/noticias/20967-el-supremo-extiende-a-los-prestamos-personales-el-criterio-del-tipo-usurario-de-las-revolving/"]
+    },
+    "rdl_44_2026": {
+      "name": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo",
+      "boe_date": "2026-11-25",
+      "boe_url": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24702.pdf",
+      "transitional_tae_cap_pct": 22,
+      "high_cost_microcredit_monthly_cap_pct": 6,
+      "entry_into_force_general": "2027-01-25",
+      "entry_into_force_lenders_intermediaries": "2027-02-25",
+      "retroactive": false,
+      "convalidation_status": "PENDIENTE: votación prevista en la Diputación Permanente el 2026-12-22; si no se convalida, decae",
+      "sources": ["https://www.garrigues.com/sites/default/files/noticias/files/nuevo-marco-del-credito-al-consumo-en-espana-noviembre-de-2026.pdf", "https://www.idealista.com/news/finanzas/economia/2026/12/02/927247-el-congreso-preve-votar-los-ultimos-decretos-del-gobierno-la-vispera-de-la-constitucion"]
+    },
+    "ccd2": {"directive": "Directiva (UE) 2023/2225", "transposition_deadline": "2025-11-20", "application_date": "2026-11-20", "spain": "anteproyecto 07-01-2026 no aprobado; transpuesta vía RDL 44/2026 (pendiente convalidación)"},
+    "withdrawal_right_days": 14,
+    "withdrawal_legal_basis": "art. 28 Ley 16/2011",
+    "worked_example_revolving": {
+      "principal_eur": 3000, "tae_pct": 24, "monthly_rate_pct": 1.8088,
+      "payments": [
+        {"monthly_eur": 60, "months": 131, "total_paid_eur": 7856.90, "interest_eur": 4856.90},
+        {"monthly_eur": 90, "months": 52, "total_paid_eur": 4637.36, "interest_eur": 1637.36},
+        {"monthly_eur": 100, "months": 44, "total_paid_eur": 4364.03, "interest_eur": 1364.03},
+        {"monthly_eur": 150, "months": 26, "total_paid_eur": 3757.42, "interest_eur": 757.42}
+      ],
+      "refinance_8_5_pct_tae_60eur": {"months": 62, "total_paid_eur": 3680.62},
+      "method": "cálculo propio, saldo sin nuevas disposiciones ni comisiones"
+    },
+    "worked_example_tin_tae": {"principal_eur": 6000, "months": 48, "tin_pct": 7, "monthly_payment_eur": 143.68, "tae_no_fees_pct": 7.23, "opening_fee_pct": 3, "tae_with_fee_pct": 8.93, "total_cost_eur": 7076.52},
+    "worked_example_avalanche_snowball": {
+      "budget_eur_month": 400,
+      "debts": [{"name": "revolving", "balance": 3000, "tae": 24, "min": 60}, {"name": "coche", "balance": 6000, "tae": 8, "min": 150}, {"name": "tienda", "balance": 800, "tae": 12, "min": 40}],
+      "avalanche": {"months_total": 28, "interest_eur": 1302.16, "first_paid_month": 17},
+      "snowball": {"months_total": 28, "interest_eur": 1376.95, "first_paid_month": 5}
+    },
+    "insolvency_2025": {
+      "total_concursos": 74739, "yoy_pct": 30, "personas_fisicas_no_empresarios": 66571, "share_pct": 89,
+      "source": "https://www.bde.es/f/webbe/Secciones/Publicaciones/PublicacionesAnuales/MemoriaCentralInformacionRiesgos/25/CIR_M2025_Recuadro_3.3.pdf"
+    },
+    "second_chance_public_debt_cap_eur": {"value": 10000, "detail": "primeros 5.000 € íntegros + 50 % del exceso (art. 489 TRLC)", "verified": "from legal knowledge, not re-checked online"},
+    "credit_bureaus": {"max_years": 5, "min_principal_eur": 50, "legal_basis": "art. 20 y DA 6ª LO 3/2018", "verified": "5 años y requerimiento previo: conocimiento legal; 50 €: fuente secundaria"},
+    "bde_complaints_2025": {
+      "received": 30970, "processed_files": 10856, "rectified_in_favour_pct": 35, "refunded_eur_million": 6.8, "avg_days": 39,
+      "source": "https://clientebancario.bde.es/pcb/es/blog/servicio-de-reclamaciones-del-banco-de-espana-que-es-y-que-datos-deja-la-memoria-de-2025.html"
+    },
+    "autoridad_cliente_financiero": {"status": "no creada; proyecto decayó con la disolución de las Cortes (RD 806/2026, BOE 06-10-2026; elecciones 29-11-2026)", "source": "https://elderecho.com/disolucion-cortes-generales-impedira-crear-autoridad-cliente-financiero"}
+  },
+  "insurance": {
+    "proportional_rule": "art. 30 Ley 50/1980 de Contrato de Seguro",
+    "non_renewal_notice": "tomador: 1 mes antes del vencimiento; aseguradora: 2 meses (art. 22 LCS)",
+    "legal_guarantee_years": 3,
+    "mortgage_tied_insurance": "Ley 5/2019 art. 17: prohibidas ventas vinculadas; banco debe aceptar póliza alternativa equivalente; bonificaciones (ventas combinadas) permitidas",
+    "worked_example_underinsurance": {"insured_eur": 20000, "real_value_eur": 40000, "damage_eur": 10000, "paid_eur": 5000}
+  },
+  "fraud": {
+    "interior_cybercrime_2025": {
+      "cybercrimes": 488426, "yoy_pct": 5.1, "share_of_total_crime_pct": 19.8, "computer_frauds": 429677, "victims": 383285, "victims_yoy_pct": 9.3,
+      "source": "https://www.interior.gob.es/opencms/es/detalle/articulo/Los-ciberdelitos-representaron-en-2025-casi-el-20-por-ciento-de-la-criminalidad-total-en-Espana/"
+    },
+    "balance_criminalidad_q4_2025": {"cybercrimes_provisional": 489248, "computer_frauds_provisional": 430493, "computer_frauds_growth_since_2016_pct": 513.4},
+    "incibe_2025": {"incidents": 122223, "line_017_queries": 142767, "line_017_yoy_pct": 44.9, "phishing_cases": 25133, "source": "https://www.incibe.es/incibe/sala-de-prensa/incibe-detecto-mas-de-122000-incidentes-de-ciberseguridad-en-2025"},
+    "incibe_017_h1_2026_queries": 95064,
+    "cnmv_chiringuitos_2025": {"value": 458, "verified": "press summary of CNMV annual report"},
+    "phones": {"incibe_017": "017", "incibe_whatsapp": "900 116 117", "incibe_telegram": "@INCIBE017", "policia_nacional": "091", "guardia_civil": "062", "emergencias": "112"},
+    "anti_spoofing": {"order": "Orden TDF/149/2025", "intl_calls_with_spanish_cli_blocked_from": "2025-06-07", "unregistered_alphanumeric_sms_blocked_from": "2026-09-15 (Orden TDF/558/2026)"},
+    "psd2_rights": {
+      "legal_basis": "Real Decreto-ley 19/2018",
+      "refund_deadline": "inmediato, a más tardar fin del día hábil siguiente",
+      "max_customer_loss_eur": 50,
+      "notification_limit_months": 13,
+      "bank_answer_days_payment_services": "15 días hábiles",
+      "rulings": ["STS 571/2025, 09-04-2025 (carga de la prueba del banco; ~56.000 € SIM swapping)", "TJUE C-70/25 Tukowiecka, 15-10-2026 (negligencia grave no impide el reembolso inmediato)"],
+      "sources": ["https://www.ocu.org/dinero/tarjetas/noticias/sentencia-phishing-supremo", "https://curia.europa.eu/site/upload/docs/application/pdf/2026-10/cp260147es.pdf"]
+    },
+    "deepfake_case": {"amount_eur_million": 19, "detail": "red desarticulada con vídeos de famosos manipulados con IA; comunicado Interior (fecha 2025 según una fuente, coberturas 2026)", "source": "https://www.interior.gob.es/opencms/es/detalle/articulo/Desarticulada-una-organizacion-criminal-que-estafo-19-millones-de-euros-empleando-videos-manipulados-con-Inteligencia-Artificial/"}
+  },
+  "inheritance": {
+    "will_cost_eur": "40-80 (testamento abierto sencillo; RD 1426/1989)",
+    "isd_filing_deadline_months": 6,
+    "isd_by_ccaa_groups_I_II": {
+      "Madrid": "bonificación 99 %",
+      "Andalucía": "reducción hasta 1.000.000 € + bonificación 99 %",
+      "Comunitat Valenciana": "bonificación 99 %",
+      "Cataluña": "99 % solo cónyuge; resto escala decreciente (fuentes discrepan)"
+    },
+    "isd_verified": "fuentes secundarias; verificar con normativa autonómica 2026"
+  }
+}

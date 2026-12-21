@@ -1,0 +1,478 @@
+[
+  {
+    "termino": "Actos Jurídicos Documentados (AJD)",
+    "definicion": "Impuesto que grava ciertos documentos notariales, como las escrituras de compraventa de vivienda nueva o de hipoteca. En las hipotecas sobre vivienda lo paga el banco desde 2018; en la compra de obra nueva lo paga el comprador."
+  },
+  {
+    "termino": "Amortización anticipada",
+    "definicion": "Devolver al banco parte o todo el capital pendiente de un préstamo antes de plazo. Puede reducir la cuota o el plazo, y el banco puede cobrar una compensación limitada por ley en las hipotecas."
+  },
+  {
+    "termino": "Arras",
+    "definicion": "Cantidad que se entrega como señal al reservar la compra de una vivienda, recogida en un contrato de arras. En las arras penitenciales, si el comprador desiste pierde la señal y, si desiste el vendedor, devuelve el doble."
+  },
+  {
+    "termino": "ASNEF",
+    "definicion": "Fichero de morosidad más conocido en España, gestionado por Equifax. Aparecer en él por una deuda impagada dificulta obtener préstamos, financiación o incluso contratar algunos servicios."
+  },
+  {
+    "termino": "Aval",
+    "definicion": "Garantía por la que una persona o entidad se compromete a pagar una deuda si el deudor principal no lo hace. Avalar un préstamo supone responder con tu propio patrimonio."
+  },
+  {
+    "termino": "Base de cotización",
+    "definicion": "Importe sobre el que se calculan las cotizaciones a la Seguridad Social. Para un asalariado se basa en su salario (con un mínimo y un máximo); para un autónomo depende de sus rendimientos netos y de la base que elija dentro de su tramo."
+  },
+  {
+    "termino": "Base del ahorro",
+    "definicion": "Parte de la base imponible del IRPF formada por intereses, dividendos y ganancias o pérdidas por venta de activos. Tributa con una escala propia, distinta y por lo general más baja que la de la base general."
+  },
+  {
+    "termino": "Base general",
+    "definicion": "Parte de la base imponible del IRPF que incluye, entre otros, los rendimientos del trabajo, de actividades económicas y del alquiler de inmuebles. Tributa según la escala progresiva estatal más la autonómica."
+  },
+  {
+    "termino": "Base liquidable",
+    "definicion": "Resultado de restar a la base imponible del IRPF las reducciones aplicables, como las aportaciones a planes de pensiones. Es la cifra sobre la que se aplican los tipos del impuesto."
+  },
+  {
+    "termino": "Base reguladora",
+    "definicion": "Cantidad de referencia sobre la que se calcula una prestación de la Seguridad Social, como la pensión de jubilación, el paro o una baja. Se obtiene a partir de las bases de cotización de un periodo determinado."
+  },
+  {
+    "termino": "Bizum",
+    "definicion": "Servicio de pagos instantáneos entre cuentas bancarias españolas usando el número de móvil. Es cómodo, pero también se usa en estafas que piden un pago urgente."
+  },
+  {
+    "termino": "Black Friday",
+    "definicion": "Jornada comercial de descuentos a finales de noviembre que se ha extendido a semanas enteras. Conviene comparar precios previos, porque no todas las rebajas anunciadas son reales."
+  },
+  {
+    "termino": "Bono del Estado",
+    "definicion": "Título de deuda pública española con vencimiento a 3 o 5 años que paga un cupón anual. Se compra en subasta o en el mercado secundario."
+  },
+  {
+    "termino": "Borrador de la renta",
+    "definicion": "Propuesta de declaración del IRPF que prepara la Agencia Tributaria con los datos que tiene. Hay que revisarlo antes de confirmarlo, porque puede faltar información, como deducciones autonómicas."
+  },
+  {
+    "termino": "Capitalización",
+    "definicion": "Proceso por el que los intereses o rendimientos generados se suman al capital y empiezan a generar a su vez nuevos rendimientos. Es la base del interés compuesto."
+  },
+  {
+    "termino": "Cese de actividad",
+    "definicion": "Prestación de la Seguridad Social, a veces llamada paro de los autónomos, para quienes cesan en su actividad por causas justificadas y han cotizado por esta contingencia."
+  },
+  {
+    "termino": "CNAE",
+    "definicion": "Clasificación Nacional de Actividades Económicas: código que identifica el tipo de actividad de un negocio. Se indica, entre otros, en la Seguridad Social y en algunos trámites fiscales."
+  },
+  {
+    "termino": "Código Cuenta de Cotización (CCC)",
+    "definicion": "Número que identifica a un empresario ante la Seguridad Social para cotizar por sus trabajadores. Lo necesita un autónomo que contrata empleados."
+  },
+  {
+    "termino": "Comisión de apertura",
+    "definicion": "Pago que cobra el banco al conceder un préstamo, normalmente un porcentaje del importe. Debe incluirse en la TAE, por lo que sirve comparar ofertas por la TAE y no solo por el TIN."
+  },
+  {
+    "termino": "Comisión de gestión",
+    "definicion": "Porcentaje anual que cobra la gestora de un fondo de inversión o plan de pensiones por administrarlo. Se descuenta del valor del fondo, por lo que no aparece como un cargo visible."
+  },
+  {
+    "termino": "Comisión de mantenimiento",
+    "definicion": "Cargo periódico que algunos bancos cobran por tener abierta una cuenta. Muchas entidades lo eliminan si domicilias la nómina o cumples otros requisitos."
+  },
+  {
+    "termino": "Compensación de pérdidas (regla de los 4 años)",
+    "definicion": "En el IRPF, las pérdidas patrimoniales que no puedas compensar en un año se pueden arrastrar y compensar con ganancias de los cuatro ejercicios siguientes. Hay que declararlas para no perder ese derecho."
+  },
+  {
+    "termino": "Cuenta de valores",
+    "definicion": "Cuenta en un banco o bróker donde se custodian acciones, ETF o bonos. Suele tener comisiones de custodia y de compraventa."
+  },
+  {
+    "termino": "Cuenta remunerada",
+    "definicion": "Cuenta corriente o de ahorro que paga intereses por el saldo, a menudo con un límite de importe o durante un periodo promocional. El dinero está disponible en todo momento."
+  },
+  {
+    "termino": "Cuota de autónomos",
+    "definicion": "Pago mensual a la Seguridad Social que realiza un trabajador por cuenta propia dado de alta en el RETA. Desde 2023 depende de los rendimientos netos previstos, dentro de un sistema de tramos."
+  },
+  {
+    "termino": "Cuota hipotecaria",
+    "definicion": "Pago periódico, normalmente mensual, de una hipoteca, que incluye una parte de intereses y otra de capital. Se recomienda que no supere en torno al 30-35 % de los ingresos netos."
+  },
+  {
+    "termino": "DCA (aportaciones periódicas)",
+    "definicion": "Estrategia de invertir una cantidad fija a intervalos regulares, por ejemplo cada mes, sin intentar adivinar el mejor momento. Suaviza el precio medio de compra y ayuda a mantener la disciplina."
+  },
+  {
+    "termino": "Deducción",
+    "definicion": "Cantidad que se resta directamente de la cuota del IRPF, como la deducción por maternidad o por donativos. Existen deducciones estatales y autonómicas."
+  },
+  {
+    "termino": "Depósito a plazo",
+    "definicion": "Producto en el que entregas dinero al banco durante un tiempo fijo a cambio de un interés pactado. Retirarlo antes suele tener penalización y está cubierto por el Fondo de Garantía de Depósitos."
+  },
+  {
+    "termino": "Diferencial",
+    "definicion": "Porcentaje fijo que se suma al índice de referencia (normalmente el Euríbor) en un préstamo a tipo variable. Por ejemplo, Euríbor + 0,60 %."
+  },
+  {
+    "termino": "Diversificación",
+    "definicion": "Repartir el dinero entre distintos activos, sectores y países para que una mala evolución de uno no hunda toda la cartera. Reduce el riesgo sin eliminarlo."
+  },
+  {
+    "termino": "Dividendo",
+    "definicion": "Parte del beneficio que una empresa reparte entre sus accionistas. En España tributa en la base del ahorro del IRPF y suele llegar con una retención ya aplicada."
+  },
+  {
+    "termino": "Domiciliación bancaria",
+    "definicion": "Orden para que un pago se cargue automáticamente en tu cuenta, como un recibo o el resultado de la renta. Para la declaración de la renta, el plazo de domiciliación termina unos días antes que la campaña."
+  },
+  {
+    "termino": "Drawdown (caída máxima)",
+    "definicion": "Mayor caída que ha sufrido una inversión desde un máximo hasta un mínimo posterior, expresada en porcentaje. Sirve para hacerse una idea de cuánto podrías llegar a perder en un mal momento."
+  },
+  {
+    "termino": "Escala de gravamen",
+    "definicion": "Tabla de tramos y tipos del IRPF. Cada tramo de renta tributa a su propio tipo, por lo que ganar más nunca hace que cobres menos neto."
+  },
+  {
+    "termino": "ETF",
+    "definicion": "Fondo cotizado: fondo de inversión que se compra y vende en bolsa como una acción. Suele replicar un índice con costes bajos, pero en España, a diferencia de los fondos, no permite traspasos sin tributar."
+  },
+  {
+    "termino": "Euríbor",
+    "definicion": "Tipo de interés de referencia al que los bancos europeos se prestan dinero entre sí. El Euríbor a 12 meses es el índice más usado para revisar las hipotecas variables en España."
+  },
+  {
+    "termino": "Ex dividendo",
+    "definicion": "Fecha a partir de la cual quien compra una acción ya no tiene derecho a cobrar el próximo dividendo. Ese día el precio suele bajar en el importe del dividendo."
+  },
+  {
+    "termino": "FGD (Fondo de Garantía de Depósitos)",
+    "definicion": "Organismo que protege los depósitos bancarios hasta 100.000 € por titular y entidad si un banco quiebra. No cubre las pérdidas de valor de fondos, acciones o ETF."
+  },
+  {
+    "termino": "Finiquito",
+    "definicion": "Documento y liquidación que recibe un trabajador al terminar su relación laboral, con el salario pendiente, las vacaciones no disfrutadas y la parte proporcional de las pagas extra. No es lo mismo que la indemnización por despido."
+  },
+  {
+    "termino": "Fondo de emergencia",
+    "definicion": "Ahorro reservado para imprevistos, como una avería o una pérdida de empleo, que suele cifrarse en varios meses de gastos. Debe estar en un producto seguro y disponible."
+  },
+  {
+    "termino": "Fondo de inversión",
+    "definicion": "Patrimonio común de muchos inversores gestionado por una gestora, que invierte en acciones, bonos u otros activos. En España se pueden traspasar entre fondos sin tributar hasta el reembolso."
+  },
+  {
+    "termino": "Fondo indexado",
+    "definicion": "Fondo de inversión que replica un índice, como el MSCI World o el S&P 500, en lugar de intentar batirlo. Sus comisiones suelen ser muy bajas."
+  },
+  {
+    "termino": "Fondo monetario",
+    "definicion": "Fondo que invierte en activos de renta fija a muy corto plazo y alta calidad. Su rentabilidad sigue de cerca los tipos de interés y su riesgo es bajo, aunque no está garantizado."
+  },
+  {
+    "termino": "Ganancia patrimonial",
+    "definicion": "Beneficio que obtienes al vender un bien por más de lo que te costó, como acciones, fondos o un inmueble. Si deriva de una transmisión, tributa en la base del ahorro del IRPF."
+  },
+  {
+    "termino": "Hipoteca a tipo fijo",
+    "definicion": "Préstamo hipotecario cuyo interés no cambia durante toda la vida del préstamo. La cuota es siempre la misma, con independencia de lo que haga el Euríbor."
+  },
+  {
+    "termino": "Hipoteca a tipo mixto",
+    "definicion": "Préstamo hipotecario con un interés fijo los primeros años y variable (índice más diferencial) el resto del plazo."
+  },
+  {
+    "termino": "Hipoteca a tipo variable",
+    "definicion": "Préstamo hipotecario cuyo interés se revisa periódicamente según un índice, normalmente el Euríbor, más un diferencial. La cuota sube o baja con cada revisión."
+  },
+  {
+    "termino": "IBI (Impuesto sobre Bienes Inmuebles)",
+    "definicion": "Impuesto municipal anual que pagan los propietarios de inmuebles, calculado sobre el valor catastral. Cada ayuntamiento fija el tipo, el periodo de pago y las bonificaciones."
+  },
+  {
+    "termino": "Imputación de rentas inmobiliarias",
+    "definicion": "Renta ficticia que se declara en el IRPF por tener inmuebles urbanos que no son vivienda habitual ni están alquilados. Se calcula como un porcentaje del valor catastral."
+  },
+  {
+    "termino": "Indemnización por despido",
+    "definicion": "Compensación que recibe el trabajador despedido en ciertos casos, calculada por días de salario por año trabajado. La cuantía legal obligatoria está exenta de IRPF dentro de unos límites."
+  },
+  {
+    "termino": "Inflación",
+    "definicion": "Subida generalizada y sostenida de los precios, que hace que con el mismo dinero puedas comprar menos. Por eso el dinero parado pierde poder adquisitivo con el tiempo."
+  },
+  {
+    "termino": "Interés compuesto",
+    "definicion": "Interés que se calcula sobre el capital inicial más los intereses ya acumulados. Con el paso de los años produce un crecimiento acelerado, tanto del ahorro como de las deudas."
+  },
+  {
+    "termino": "Interés de demora",
+    "definicion": "Interés que se cobra por retrasarse en un pago, por ejemplo a Hacienda o en un préstamo. Encarece la deuda por cada día de retraso."
+  },
+  {
+    "termino": "IPC",
+    "definicion": "Índice de Precios de Consumo: mide cada mes en España la evolución de los precios de una cesta de bienes y servicios. Lo publica el INE y se usa como medida principal de la inflación."
+  },
+  {
+    "termino": "IPCA",
+    "definicion": "Índice de Precios de Consumo Armonizado: versión del IPC calculada con una metodología común en toda la Unión Europea. Permite comparar la inflación entre países y es la referencia del Banco Central Europeo."
+  },
+  {
+    "termino": "IPREM",
+    "definicion": "Indicador Público de Renta de Efectos Múltiples: cifra oficial que se usa como referencia para conceder ayudas, subsidios y becas. Se fija en los Presupuestos o normas equivalentes y no coincide con el SMI."
+  },
+  {
+    "termino": "ITP (Impuesto sobre Transmisiones Patrimoniales)",
+    "definicion": "Impuesto que paga el comprador de una vivienda de segunda mano y otros bienes entre particulares. Lo gestionan las comunidades autónomas y su tipo varía según la región."
+  },
+  {
+    "termino": "IVA (Impuesto sobre el Valor Añadido)",
+    "definicion": "Impuesto que grava el consumo de bienes y servicios. Los autónomos y empresas lo cobran a sus clientes y lo ingresan a Hacienda, descontando el que ellos han pagado."
+  },
+  {
+    "termino": "IVA repercutido",
+    "definicion": "IVA que un autónomo o empresa cobra a sus clientes en sus facturas. No es un ingreso propio: hay que ingresarlo a Hacienda en el modelo 303."
+  },
+  {
+    "termino": "IVA soportado",
+    "definicion": "IVA que un autónomo o empresa paga en sus compras y gastos de la actividad. Si es deducible, se resta del IVA repercutido en el modelo 303."
+  },
+  {
+    "termino": "Letra del Tesoro",
+    "definicion": "Título de deuda pública a corto plazo (3, 6, 9 o 12 meses) que se compra por debajo de su valor nominal de 1.000 € y se cobra entero al vencimiento. La diferencia es la rentabilidad."
+  },
+  {
+    "termino": "Ley de Segunda Oportunidad",
+    "definicion": "Mecanismo legal que permite a particulares y autónomos insolventes de buena fe cancelar o reestructurar sus deudas a través de un procedimiento concursal. Puede llegar a exonerar deudas que no pueden pagar."
+  },
+  {
+    "termino": "Liquidez",
+    "definicion": "Facilidad y rapidez con la que un activo se puede convertir en dinero sin perder valor. Una cuenta corriente es muy líquida; una vivienda, poco."
+  },
+  {
+    "termino": "LTV (Loan to Value)",
+    "definicion": "Porcentaje que representa el préstamo hipotecario sobre el valor de tasación de la vivienda. Los bancos suelen financiar como máximo el 80 % en vivienda habitual."
+  },
+  {
+    "termino": "MEI (Mecanismo de Equidad Intergeneracional)",
+    "definicion": "Cotización adicional a la Seguridad Social, creada en 2023, que se destina al fondo de reserva de las pensiones. Su porcentaje aumenta cada año según un calendario fijado por ley y se reparte entre empresa y trabajador."
+  },
+  {
+    "termino": "Mínimo personal y familiar",
+    "definicion": "Parte de la renta que el IRPF considera necesaria para cubrir las necesidades básicas del contribuyente y su familia, y que por eso no tributa. Aumenta por hijos, ascendientes, edad o discapacidad."
+  },
+  {
+    "termino": "Modelo 036 / 037",
+    "definicion": "Declaraciones censales con las que te das de alta, modificas datos o te das de baja como empresario o profesional ante Hacienda. El 037 era la versión simplificada, integrada en el 036 desde 2023."
+  },
+  {
+    "termino": "Modelo 100",
+    "definicion": "Declaración anual del IRPF, la conocida declaración de la renta. Se presenta en la campaña de primavera por los ingresos del año anterior."
+  },
+  {
+    "termino": "Modelo 130",
+    "definicion": "Pago fraccionado trimestral del IRPF para autónomos en estimación directa. Se ingresa normalmente el 20 % del rendimiento neto acumulado del año, descontando pagos y retenciones anteriores."
+  },
+  {
+    "termino": "Modelo 145",
+    "definicion": "Formulario con el que un trabajador comunica a su empresa sus circunstancias personales y familiares para que calcule bien la retención de IRPF de la nómina. Conviene actualizarlo cuando cambian, por ejemplo al tener un hijo."
+  },
+  {
+    "termino": "Modelo 303",
+    "definicion": "Autoliquidación trimestral del IVA. El autónomo o empresa declara el IVA repercutido y el soportado, y paga o compensa la diferencia."
+  },
+  {
+    "termino": "Modelo 390",
+    "definicion": "Declaración resumen anual del IVA que recoge las operaciones de todo el año. Se presenta en enero junto con el último modelo 303, salvo los exonerados."
+  },
+  {
+    "termino": "Modelo 714",
+    "definicion": "Declaración del Impuesto sobre el Patrimonio. Solo deben presentarla quienes superan ciertos umbrales de patrimonio o les sale cuota a pagar, y su plazo coincide con la campaña de la renta."
+  },
+  {
+    "termino": "Modelo 720",
+    "definicion": "Declaración informativa de bienes y derechos en el extranjero (cuentas, valores e inmuebles) cuando alguna categoría supera los 50.000 €. Se presenta entre enero y el 31 de marzo."
+  },
+  {
+    "termino": "Modelo 721",
+    "definicion": "Declaración informativa de monedas virtuales (criptomonedas) custodiadas en el extranjero cuando superan los 50.000 €. Se presenta entre enero y el 31 de marzo."
+  },
+  {
+    "termino": "Nómina",
+    "definicion": "Documento que detalla el salario de un trabajador en un periodo: devengos, retenciones de IRPF y cotizaciones a la Seguridad Social, y el líquido que recibe."
+  },
+  {
+    "termino": "Nota simple",
+    "definicion": "Informe del Registro de la Propiedad que indica quién es el titular de un inmueble y si tiene cargas, como hipotecas o embargos. Es imprescindible pedirla antes de comprar o alquilar."
+  },
+  {
+    "termino": "Novación",
+    "definicion": "Modificación de las condiciones de un préstamo con el mismo banco, como cambiar el tipo de interés o el plazo. Requiere acuerdo con la entidad y suele formalizarse ante notario."
+  },
+  {
+    "termino": "Pagas extra",
+    "definicion": "Pagas extraordinarias que recibe un trabajador además de las mensualidades, normalmente dos al año (en verano y Navidad). Pueden estar prorrateadas en las nóminas mensuales según el convenio."
+  },
+  {
+    "termino": "Pago fraccionado",
+    "definicion": "Pago a cuenta de un impuesto que se realiza durante el año, como el modelo 130 de los autónomos. También se llama así a dividir en dos plazos el pago de la renta."
+  },
+  {
+    "termino": "Pérdida patrimonial",
+    "definicion": "Disminución de valor que se produce al vender un activo por menos de lo que costó. Se puede compensar con ganancias en el IRPF, con límites y reglas como la de los dos meses."
+  },
+  {
+    "termino": "Phishing",
+    "definicion": "Fraude por correo electrónico o web falsa que suplanta a un banco, a Hacienda u otra entidad para robar contraseñas o datos de tarjetas. Tu banco nunca te pedirá claves completas por correo."
+  },
+  {
+    "termino": "Plan de pensiones",
+    "definicion": "Producto de ahorro para la jubilación cuyas aportaciones reducen la base imponible del IRPF, con un límite anual de 1.500 € en los planes individuales. El dinero solo puede rescatarse en supuestos tasados y tributa como rendimiento del trabajo al recuperarlo."
+  },
+  {
+    "termino": "Plusvalía municipal (IIVTNU)",
+    "definicion": "Impuesto municipal sobre el incremento de valor de los terrenos urbanos que se paga al vender, heredar o donar un inmueble. Si no ha habido ganancia real, no corresponde pagarlo."
+  },
+  {
+    "termino": "Préstamo personal",
+    "definicion": "Crédito al consumo que se devuelve en cuotas a un plazo fijo, sin garantía hipotecaria. Su TAE suele ser más alta que la de una hipoteca."
+  },
+  {
+    "termino": "Prima de riesgo",
+    "definicion": "Diferencia entre el tipo de interés que paga el bono a 10 años de un país y el bono alemán al mismo plazo. Refleja cómo valoran los mercados el riesgo de ese país."
+  },
+  {
+    "termino": "PSD2",
+    "definicion": "Directiva europea de servicios de pago que obliga a la autenticación reforzada (por ejemplo, confirmar pagos en la app del banco) y permite a terceros autorizados acceder a tus datos bancarios con tu permiso."
+  },
+  {
+    "termino": "Rebalanceo",
+    "definicion": "Ajustar periódicamente una cartera para devolverla a los porcentajes fijados, vendiendo lo que ha subido de más y comprando lo que se ha quedado atrás. Mantiene el nivel de riesgo elegido."
+  },
+  {
+    "termino": "Recargo de apremio",
+    "definicion": "Recargo que aplica Hacienda cuando una deuda no se paga en el periodo voluntario y pasa a vía ejecutiva. Puede ser del 5 %, el 10 % o el 20 %."
+  },
+  {
+    "termino": "Regla de los dos meses",
+    "definicion": "Norma del IRPF por la que no puedes computar una pérdida al vender acciones, ETF o fondos cotizados si compras valores homogéneos dos meses antes o después (un año si no cotizan). La pérdida se aplaza hasta que vendas esos nuevos valores."
+  },
+  {
+    "termino": "Regularización de cuotas de autónomos",
+    "definicion": "Ajuste que hace la Seguridad Social cuando conoce los rendimientos reales de un autónomo de un año, a partir de los datos de Hacienda. Si cotizó de menos, debe pagar la diferencia; si cotizó de más, se le devuelve."
+  },
+  {
+    "termino": "Rendimiento de actividades económicas",
+    "definicion": "Beneficio que obtiene un autónomo o profesional por su actividad: ingresos menos gastos deducibles. Tributa en la base general del IRPF."
+  },
+  {
+    "termino": "Rendimiento del capital mobiliario",
+    "definicion": "Ingresos que obtienes por ceder tu dinero a terceros o por ser socio, como intereses de cuentas y depósitos o dividendos. Tributan en la base del ahorro."
+  },
+  {
+    "termino": "Rendimiento del trabajo",
+    "definicion": "Ingresos derivados de un empleo por cuenta ajena: salario, pagas extra, retribuciones en especie y también pensiones y prestaciones por desempleo. Tributan en la base general del IRPF."
+  },
+  {
+    "termino": "Renta fija",
+    "definicion": "Inversiones en deuda, como bonos o Letras, que pagan un interés conocido de antemano si se mantienen hasta el vencimiento. Su precio puede variar si cambian los tipos de interés."
+  },
+  {
+    "termino": "Renta variable",
+    "definicion": "Inversiones en acciones de empresas cuyo rendimiento no está fijado y depende de los beneficios y del mercado. A largo plazo suelen rendir más que la renta fija, con más altibajos."
+  },
+  {
+    "termino": "Rentabilidad",
+    "definicion": "Ganancia o pérdida que genera una inversión en relación con lo invertido, normalmente expresada en porcentaje anual. Hay que mirarla junto al riesgo asumido."
+  },
+  {
+    "termino": "RETA",
+    "definicion": "Régimen Especial de Trabajadores Autónomos de la Seguridad Social. Darse de alta en él da derecho a prestaciones como jubilación, baja médica o cese de actividad."
+  },
+  {
+    "termino": "Retención",
+    "definicion": "Parte de un ingreso que el pagador (empresa, banco) descuenta y adelanta a Hacienda a cuenta del IRPF. En la declaración de la renta se compara con el impuesto final y sale a pagar o a devolver."
+  },
+  {
+    "termino": "Revalorización de pensiones",
+    "definicion": "Actualización anual de las pensiones públicas. Por ley, las contributivas suben cada enero según la inflación media de los doce meses previos a diciembre."
+  },
+  {
+    "termino": "Revolving",
+    "definicion": "Crédito o tarjeta en el que pagas una cuota fija y la deuda pendiente se renueva, generando intereses muy altos. Es fácil que la deuda apenas baje aunque pagues durante años."
+  },
+  {
+    "termino": "Roboadvisor",
+    "definicion": "Gestora automatizada que construye y rebalancea una cartera de fondos indexados según tu perfil de riesgo, con comisiones bajas. Tú solo decides cuánto aportas."
+  },
+  {
+    "termino": "Saldo medio",
+    "definicion": "Promedio del dinero que has tenido en una cuenta durante un periodo. Algunos bancos lo usan para calcular intereses o eximir comisiones."
+  },
+  {
+    "termino": "Seguro de amortización",
+    "definicion": "Seguro de vida vinculado a un préstamo que, en caso de fallecimiento o invalidez, cancela la deuda pendiente. No es obligatorio contratarlo con el banco que concede el préstamo."
+  },
+  {
+    "termino": "SMI (Salario Mínimo Interprofesional)",
+    "definicion": "Retribución mínima que por ley debe cobrar un trabajador a jornada completa en España. Lo fija el Gobierno cada año por real decreto."
+  },
+  {
+    "termino": "Smishing",
+    "definicion": "Variante del phishing a través de SMS: mensajes falsos de bancos, empresas de mensajería u organismos con un enlace a una web fraudulenta. No pulses enlaces de mensajes inesperados."
+  },
+  {
+    "termino": "Subrogación",
+    "definicion": "Cambio de una hipoteca a otro banco que ofrece mejores condiciones, o de deudor cuando un comprador asume la hipoteca del vendedor. El nuevo banco se coloca en el lugar del anterior."
+  },
+  {
+    "termino": "TAE (Tasa Anual Equivalente)",
+    "definicion": "Porcentaje que refleja el coste o la rentabilidad real de un producto financiero en un año, incluyendo intereses, comisiones obligatorias y frecuencia de pago. Es el dato adecuado para comparar ofertas."
+  },
+  {
+    "termino": "Tarifa plana de autónomos",
+    "definicion": "Cuota reducida a la Seguridad Social para quien se da de alta como autónomo por primera vez o tras un periodo sin estarlo, durante los primeros meses de actividad. Su importe y requisitos los fija la normativa de cotización vigente."
+  },
+  {
+    "termino": "Tasación",
+    "definicion": "Valoración de un inmueble realizada por una sociedad homologada. El banco la usa para decidir cuánto presta en una hipoteca."
+  },
+  {
+    "termino": "TER (gastos corrientes)",
+    "definicion": "Porcentaje anual del patrimonio de un fondo o ETF que se destina a cubrir sus gastos, incluida la comisión de gestión. Cuanto más bajo, más rentabilidad queda para el inversor."
+  },
+  {
+    "termino": "TIN (Tipo de Interés Nominal)",
+    "definicion": "Porcentaje de interés pactado en un préstamo o un producto de ahorro, sin incluir comisiones ni gastos. Para comparar ofertas es mejor fijarse en la TAE."
+  },
+  {
+    "termino": "Tipo marginal",
+    "definicion": "Tipo del IRPF que se aplica al último euro que ganas, es decir, el del tramo más alto que alcanzas. Sirve para saber cuánto ahorras con una reducción, como una aportación a un plan de pensiones."
+  },
+  {
+    "termino": "Tipo medio",
+    "definicion": "Porcentaje que representa el IRPF total pagado sobre tus ingresos. Siempre es menor que el tipo marginal."
+  },
+  {
+    "termino": "Traspaso de fondos",
+    "definicion": "Mover dinero de un fondo de inversión a otro sin venderlo, de modo que no se paga IRPF hasta el reembolso final. También existen traspasos entre planes de pensiones."
+  },
+  {
+    "termino": "Valor catastral",
+    "definicion": "Valor administrativo que asigna el Catastro a cada inmueble. Se usa para calcular el IBI, la imputación de rentas en el IRPF y otros impuestos."
+  },
+  {
+    "termino": "Vinculación",
+    "definicion": "Productos que el banco te pide contratar (nómina, seguros, tarjetas) a cambio de mejorar las condiciones de una hipoteca o cuenta. Hay que sumar su coste para saber si compensa."
+  },
+  {
+    "termino": "Volatilidad",
+    "definicion": "Medida de cuánto suben y bajan los precios de una inversión. Mayor volatilidad significa más altibajos y, a corto plazo, más incertidumbre sobre el resultado."
+  }
+]

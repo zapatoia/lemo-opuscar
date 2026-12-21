@@ -1,0 +1,434 @@
+{
+ "fecha_revision": "2026-12-21",
+ "smi_2026_mensual_14pagas": 1221,
+ "smi_2026_anual": 17094,
+ "smi_2027": {
+  "mensual_14pagas": 1286,
+  "anual": 18004,
+  "diario": 42.87,
+  "norma": "RD 1013/2026 (BOE 19-11-2026)"
+ },
+ "iprem_2026_mensual": 600,
+ "iprem_2026_anual_12": 7200,
+ "iprem_2026_anual_14": 8400,
+ "cotizacion_trabajador_pct": {
+  "cc": 4.7,
+  "desempleo_indef": 1.55,
+  "desempleo_temp": 1.6,
+  "fp": 0.1,
+  "mei": 0.15,
+  "total_indef": 6.5,
+  "mei_2027": 0.17
+ },
+ "mei_total_pct": {
+  "2026": 0.9,
+  "2027": 1.0
+ },
+ "base_max_mensual_2026": 5101.2,
+ "base_max_mensual_2027_aprox": 5340.9,
+ "base_min_mensual_2026": 1424.4,
+ "base_min_nota": "Grupo 7 y siguientes del Régimen General; grupos superiores tienen mínimos mayores",
+ "autonomos_tipo_total_pct": {
+  "2026": 31.5,
+  "2027": 31.6
+ },
+ "autonomos_tramos_2026": [
+  [
+   0,
+   670,
+   653.59,
+   718.94,
+   205.88
+  ],
+  [
+   670,
+   900,
+   718.95,
+   900,
+   226.47
+  ],
+  [
+   900,
+   1166.7,
+   849.67,
+   1166.7,
+   267.65
+  ],
+  [
+   1166.7,
+   1300,
+   950.98,
+   1300,
+   299.56
+  ],
+  [
+   1300,
+   1500,
+   960.78,
+   1500,
+   302.65
+  ],
+  [
+   1500,
+   1700,
+   960.78,
+   1700,
+   302.65
+  ],
+  [
+   1700,
+   1850,
+   1143.79,
+   1850,
+   360.29
+  ],
+  [
+   1850,
+   2030,
+   1209.15,
+   2030,
+   380.88
+  ],
+  [
+   2030,
+   2330,
+   1274.51,
+   2330,
+   401.47
+  ],
+  [
+   2330,
+   2760,
+   1356.21,
+   2760,
+   427.21
+  ],
+  [
+   2760,
+   3190,
+   1437.91,
+   3190,
+   452.94
+  ],
+  [
+   3190,
+   3620,
+   1519.61,
+   3620,
+   478.68
+  ],
+  [
+   3620,
+   4050,
+   1601.31,
+   4050,
+   504.41
+  ],
+  [
+   4050,
+   6000,
+   1732.03,
+   5101.2,
+   545.59
+  ],
+  [
+   6000,
+   null,
+   1928.1,
+   5101.2,
+   607.35
+  ]
+ ],
+ "autonomos_tramos_2026_formato": "[rend_neto_mensual_desde, hasta (null=sin límite), base_min, base_max, cuota_min_aprox (31,50%)]",
+ "autonomos_tramos_2027": [
+  [
+   0,
+   670,
+   653.59,
+   718.94,
+   206.53
+  ],
+  [
+   670,
+   900,
+   718.95,
+   900,
+   227.19
+  ],
+  [
+   900,
+   1166.7,
+   849.67,
+   1166.7,
+   268.5
+  ],
+  [
+   1166.7,
+   1300,
+   950.98,
+   1300,
+   300.51
+  ],
+  [
+   1300,
+   1500,
+   960.78,
+   1500,
+   303.61
+  ],
+  [
+   1500,
+   1700,
+   960.78,
+   1700,
+   303.61
+  ],
+  [
+   1700,
+   1850,
+   1143.79,
+   1850,
+   361.44
+  ],
+  [
+   1850,
+   2030,
+   1209.15,
+   2030,
+   382.09
+  ],
+  [
+   2030,
+   2330,
+   1274.51,
+   2330,
+   402.75
+  ],
+  [
+   2330,
+   2760,
+   1356.21,
+   2760,
+   428.56
+  ],
+  [
+   2760,
+   3190,
+   1437.91,
+   3190,
+   454.38
+  ],
+  [
+   3190,
+   3620,
+   1519.61,
+   3620,
+   480.2
+  ],
+  [
+   3620,
+   4050,
+   1601.31,
+   4050,
+   506.01
+  ],
+  [
+   4050,
+   6000,
+   1732.03,
+   null,
+   547.32
+  ],
+  [
+   6000,
+   null,
+   1928.1,
+   null,
+   609.28
+  ]
+ ],
+ "autonomos_tramos_2027_nota": "RDL 46/2026 (BOE 16-12-2026, pendiente convalidación): prorroga bases 2026; tipo 31,60%; base máx. tramos 11-12 = base máx. general 2027 (≈5.340,90, sin verificar en BOE) -> null",
+ "tarifa_plana": {
+  "cuota_eur_mes": 80,
+  "cargo_real_2026_con_mei": 88.64,
+  "duracion_meses": 12,
+  "prorroga_meses_si_rend_bajo_smi": 12,
+  "vigente_2027": true
+ },
+ "paro_pct": {
+  "dias_1_180": 70,
+  "desde_dia_181": 60
+ },
+ "paro_tope_min_max": {
+  "min_sin_hijos": 560,
+  "min_con_hijos": 749,
+  "max_sin_hijos": 1225,
+  "max_1_hijo": 1400,
+  "max_2_o_mas_hijos": 1575,
+  "base_calculo": "IPREM 600 + 1/6 = 700"
+ },
+ "subsidio_2026": {
+  "meses_1_6": 570,
+  "meses_7_12": 540,
+  "despues": 480,
+  "mayores_52": 480,
+  "limite_rentas_75pct_smi": 915.75
+ },
+ "cae_max_jornada_completa": {
+  "trimestre_1": 480,
+  "trimestre_2": 360,
+  "duracion_max_dias": 180
+ },
+ "paro_duracion_table": [
+  [
+   360,
+   120
+  ],
+  [
+   540,
+   180
+  ],
+  [
+   720,
+   240
+  ],
+  [
+   900,
+   300
+  ],
+  [
+   1080,
+   360
+  ],
+  [
+   1260,
+   420
+  ],
+  [
+   1440,
+   480
+  ],
+  [
+   1620,
+   540
+  ],
+  [
+   1800,
+   600
+  ],
+  [
+   1980,
+   660
+  ],
+  [
+   2160,
+   720
+  ]
+ ],
+ "despido": {
+  "improcedente_dias_ano": 33,
+  "improcedente_tope_mensualidades": 24,
+  "objetivo_dias_ano": 20,
+  "objetivo_tope_mensualidades": 12,
+  "fin_temporal_dias_ano": 12,
+  "exencion_irpf_max": 180000
+ },
+ "irpf_autonomos": {
+  "retencion_general": 15,
+  "retencion_nuevos": 7,
+  "pago_fraccionado_130": 20,
+  "pago_fraccionado_130_2027_cifra_negocio_menor_250k": 19,
+  "gastos_dificil_justificacion_2026": {
+   "pct": 10,
+   "max": 3000,
+   "norma": "RDL 43/2026 (pendiente convalidación)"
+  },
+  "gastos_genericos_reta_pct": {
+   "general": 7,
+   "societarios": 3
+  }
+ },
+ "iva_tipos": [
+  21,
+  10,
+  4
+ ],
+ "verifactu": {
+  "fecha": "2028-10-06",
+  "norma": "RDL 43/2026 (BOE 25-11-2026, pendiente convalidación)",
+  "fechas_anteriores": "1-1-2027 sociedades / 1-7-2027 resto (RDL 15/2025)"
+ },
+ "factura_electronica_b2b": {
+  "mas_8M": "previsiblemente oct-2027",
+  "resto": "previsiblemente oct-2028",
+  "norma": "RD 238/2026 + Orden HAC/1028/2026 (vigor 6-10-2026)"
+ },
+ "impuesto_sociedades": {
+  "general": 25,
+  "micro_2026": [
+   19,
+   21
+  ],
+  "micro_2027": [
+   17,
+   20
+  ],
+  "reducida_dimension_2026": 23,
+  "reducida_dimension_2027": 22,
+  "nueva_creacion": 15
+ },
+ "beckham": {
+  "tipo": 24,
+  "limite": 600000,
+  "tipo_exceso": 47,
+  "anos_no_residencia_previa": 5,
+  "ejercicios": 6,
+  "modelo_opcion": "149",
+  "modelo_anual": "151"
+ },
+ "ejemplos_neto_aprox": {
+  "supuestos": "soltero, sin hijos, indefinido, escala general 2026, mínimo 5.550",
+  "filas": [
+   [
+    20000,
+    1389,
+    1190
+   ],
+   [
+    30000,
+    1927,
+    1652
+   ],
+   [
+    45000,
+    2717,
+    2329
+   ],
+   [
+    60000,
+    3453,
+    2960
+   ]
+  ],
+  "formato": "[bruto_anual, neto_mes_12_pagas, neto_mes_14_pagas]"
+ },
+ "sources": [
+  "https://www.boe.es/eli/es/rd/2026/02/18/126/con",
+  "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf",
+  "https://boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf",
+  "https://www.uniondemutuas.es/wp-content/uploads/2026/04/Bases-y-tipos-de-cotizacion-2026-DO-115-ES_2026-01.pdf",
+  "https://www.holded.com/es/blog/cuota-autonomos",
+  "https://umivaleactiva.es/dam/umivale-activa/novedades-normativas/2026/Informe-Externo-Orden-Cotizaci-n-26.pdf",
+  "https://www.infobae.com/espana/2026/12/15/ultima-hora-para-los-autonomos-el-gobierno-prorroga-las-cuotas-de-2026-a-2027/",
+  "https://elderecho.com/el-boe-publica-el-mantenimiento-de-las-cuotas-de-autonomos-para-2027-y-de-la-tarifa-plana-en-80-euros",
+  "https://www.sepe.es/HomeSepe/prestaciones-desempleo/Cuantias-anuales.html",
+  "https://www.sepe.es/HomeSepe/es/prestaciones-desempleo/duracion-prestacion-contributiva.html",
+  "https://sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/complemento-apoyo-empleo-subsidio.html",
+  "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html",
+  "https://www.cuatrecasas.com/es/spain/fiscalidad/art/rdl-43-2026-veri-factu",
+  "https://sede.agenciatributaria.gob.es/Sede/ca_es/iva/factura-electronica/calendario-implantacion.html",
+  "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260217-NP-CM-SMI-DEDUCCION-2026.aspx",
+  "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/impuestos/sociedades/info-general.html",
+  "https://www.eldiario.es/economia/consejo-europa-reitera-espana-debe-reformar-despido-improcedente-hacerlo-restaurativo_1_13312399.html"
+ ]
+}

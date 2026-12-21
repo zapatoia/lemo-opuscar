@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "chapter": "02-invertir",
+    "checked_on": "2026-12-21",
+    "note": "Cifras obtenidas mediante búsquedas web; las fuentes primarias (INE, MSCI, S&P, CNMV) no pudieron abrirse directamente desde esta sesión. Campo 'verified': 'yes' = coincidencia entre varias fuentes o fuente oficial citada; 'partial' = una sola fuente o resumen secundario; 'no' = estimación o cálculo propio pendiente de verificar."
+  },
+  "long_run_returns": {
+    "us_equities_1900_2025": {"nominal_annual": 0.098, "real_annual": 0.066, "currency": "USD", "source": "UBS Global Investment Returns Yearbook 2026 (Dimson, Marsh, Staunton)", "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20260303-global-investment-returns-yearbook-2026.html", "verified": "partial"},
+    "us_bonds_1900_2025": {"nominal_annual": 0.046, "real_annual": 0.016, "currency": "USD", "source": "UBS GIRY 2026", "verified": "partial"},
+    "us_bills_1900_2025": {"nominal_annual": 0.034, "real_annual": 0.005, "currency": "USD", "source": "UBS GIRY 2026", "verified": "partial"},
+    "developed_markets_equities_1900_2025": {"nominal_annual": 0.085, "real_annual": null, "currency": "USD", "source": "UBS GIRY 2026 press release", "verified": "partial"},
+    "world_equities_1900_2025_real": {"real_annual": null, "note": "No localizado en fuentes públicas accesibles; el dato está en el Yearbook completo."},
+    "world_bonds_1900_2025_real": {"real_annual": null, "note": "No localizado."},
+    "global_equities_2000_2024": {"real_annual": 0.035, "equity_premium_over_bills": 0.043, "source": "Cambridge Judge Business School / UBS GIRY", "url": "https://www.jbs.cam.ac.uk/centres/ceam/research/investing-over-the-long-term/global-investment-returns/", "verified": "partial"},
+    "msci_world_eur_net_since_2000_12_29": {"nominal_annual": 0.0668, "source": "MSCI World Index (EUR) factsheet (fecha de corte no confirmada)", "url": "https://www.msci.com/documents/10199/890dd84d-3750-4656-87f2-1229ed5a5d6e", "verified": "partial"},
+    "msci_world_eur_last_40y": {"nominal_annual": 0.084, "source": "Curvo backtest", "url": "https://curvo.eu/backtest/en/market-index/msci-world?currency=eur", "verified": "partial"},
+    "planning_assumptions_suggested": {
+      "global_equities_real": 0.045,
+      "global_equities_nominal": 0.065,
+      "high_quality_bonds_real": 0.01,
+      "note": "Supuestos prudentes del editor para calculadoras, no datos históricos."
+    }
+  },
+  "drawdowns_msci_world": {
+    "eur_2001_2009_max_drawdown": {"value": -0.536, "from": "2001-05-24", "to": "2009-03-09", "source": "MSCI World (EUR) factsheet", "verified": "partial"},
+    "dotcom_2000_2003": {"approx": -0.50, "recovery_years_approx": 7, "source": "Finanztip / Aktienrenterechner (rango -49 % a -54 %)", "verified": "partial"},
+    "gfc_2007_2009": {"approx": -0.55, "recovery_years_approx": 5, "source": "Aktienrenterechner / MSCI EUR hedged factsheet -55,43 %", "verified": "partial"},
+    "covid_2020": {"approx": -0.33, "range": [-0.30, -0.35], "recovery_months_approx": 5, "source": "Finanztip / Aktienrenterechner", "verified": "partial"},
+    "calendar_2022_eur_net": {"value": -0.1278, "source": "MSCI factsheets", "verified": "yes"}
+  },
+  "recent_index_returns": {
+    "msci_acwi_eur_2025": {"value": 0.0786, "source": "MSCI factsheet (alineación de columnas no confirmada)", "verified": "partial"}
+  },
+  "spiva_europe_ye2025": {
+    "eur_global_equity_1y_underperform": 0.71,
+    "all_european_equity_funds_1y_underperform": 0.818,
+    "all_european_equity_funds_10y_underperform": 0.970,
+    "eur_global_equity_10y_underperform_secondary": 0.98,
+    "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-europe-year-end-2025/",
+    "verified": "partial"
+  },
+  "fees_spain": {
+    "index_funds_global_ter": {"min": 0.0006, "max": 0.0030, "typical": 0.0015, "examples": {"Fidelity MSCI World Index P Acc": 0.0012, "Vanguard Global Stock Index EUR Acc": 0.0018, "Amundi Index MSCI World AE-C": 0.0029, "iShares Developed World Index (clase S, coste efectivo 1er año)": 0.0006}, "checked": "2026-12", "verified": "partial"},
+    "etf_global_ucits_ter": {"min": 0.0007, "max": 0.0025, "verified": "no"},
+    "active_equity_funds_ter": {"min": 0.012, "max": 0.022, "typical": 0.017, "note": "Rango orientativo; no se pudo verificar una media oficial (CNMV/Inverco/Morningstar).", "verified": "no"},
+    "roboadvisors_total_cost": {
+      "Indexa Capital": {"total": 0.0053, "note": "media carteras de fondos 2026; rebaja anunciada para 2027"},
+      "MyInvestor carteras indexadas": {"total_min": 0.0040, "total_max": 0.0045, "management": 0.0015, "custody": 0.0015},
+      "Finizens": {"total_initial": 0.0062, "note": "gestión baja 0,02 pp por año, mínimo 0,14 %"},
+      "inbestMe": {"total_min": 0.0029, "total_max": 0.0077},
+      "checked": "2026-12",
+      "verified": "partial"
+    }
+  },
+  "inflation_spain": {
+    "cpi_annual_avg_by_year": {"2000": 3.4, "2001": 3.6, "2002": 3.1, "2003": 3.0, "2004": 3.0, "2005": 3.4, "2006": 3.5, "2007": 2.8, "2008": 4.1, "2009": -0.3, "2010": 1.8, "2011": 3.2, "2012": 2.4, "2013": 1.4, "2014": -0.2, "2015": -0.5, "2016": -0.2, "2017": 2.0, "2018": 1.7, "2019": 0.7, "2020": -0.3, "2021": 3.1, "2022": 8.4, "2023": 3.5, "2024": 2.8, "2025": 2.7},
+    "cpi_annual_avg_series_verified": "partial: 2023-2025 confirmadas; resto de memoria pendiente de verificar en INEbase",
+    "avg_2000_2025_geometric": 0.0237,
+    "avg_2000_2025_arithmetic": 0.0239,
+    "cumulative_2000_2025": 0.84,
+    "source": "INE, IPC media anual (cálculo propio)",
+    "unit_note": "valores anuales en %, medias en tanto por uno"
+  },
+  "inflation_current": {
+    "spain_hicp_nov_2026_flash": 0.041,
+    "spain_cpi_nov_2026_flash": 0.041,
+    "spain_cpi_nov_2026_final": 0.040,
+    "spain_hicp_nov_2026_final": null,
+    "spain_cpi_oct_2026": 0.049,
+    "spain_core_nov_2026_flash": 0.026,
+    "euro_area_hicp_nov_2026_flash": 0.037,
+    "euro_area_energy_nov_2026": 0.181,
+    "pension_revaluation_2027_reference": 0.035,
+    "sources": ["https://ine.es/dyngs/Prensa/adIPC1126.htm", "https://www.ine.es/dyngs/Prensa/IPC1126.htm", "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most"],
+    "verified": "partial (IPCA definitivo de noviembre no localizado; subyacente 2,6 % o 2,7 % según la fuente)"
+  },
+  "tax_spain_2026": {
+    "savings_base_brackets": [
+      {"up_to": 6000, "rate": 0.19},
+      {"up_to": 50000, "rate": 0.21},
+      {"up_to": 200000, "rate": 0.23},
+      {"up_to": 300000, "rate": 0.27},
+      {"up_to": null, "rate": 0.30}
+    ],
+    "withholding_rate": 0.19,
+    "loss_cross_compensation_limit": 0.25,
+    "loss_carryforward_years": 4,
+    "wash_sale_window_listed_months": 2,
+    "wash_sale_window_unlisted_months": 12,
+    "us_dividend_treaty_withholding": 0.15,
+    "modelo_720_threshold_eur": 50000,
+    "modelo_721_threshold_eur": 50000,
+    "source": "Ley 7/2024; LIRPF arts. 33.5, 49, 66, 76, 80, 94; AEAT",
+    "verified": "yes"
+  }
+}

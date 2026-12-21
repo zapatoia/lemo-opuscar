@@ -1,0 +1,543 @@
+{
+ "_estado": "PROVISIONAL: se sustituye por cifras verificadas",
+ "irpf": {
+  "year": 2026,
+  "estatal": [
+   [
+    12450,
+    9.5
+   ],
+   [
+    20200,
+    12
+   ],
+   [
+    35200,
+    15
+   ],
+   [
+    60000,
+    18.5
+   ],
+   [
+    300000,
+    22.5
+   ],
+   [
+    null,
+    24.5
+   ]
+  ],
+  "autonomicas": {
+   "madrid": {
+    "nombre": "Comunidad de Madrid",
+    "escala": [
+     [
+      13362.22,
+      8.5
+     ],
+     [
+      19004.63,
+      10.7
+     ],
+     [
+      35425.68,
+      12.8
+     ],
+     [
+      57320.4,
+      17.4
+     ],
+     [
+      null,
+      20.5
+     ]
+    ],
+    "minimo_personal": 5956.65
+   },
+   "cataluna": {
+    "nombre": "Cataluña",
+    "escala": [
+     [
+      12500,
+      9.5
+     ],
+     [
+      22000,
+      12.5
+     ],
+     [
+      33000,
+      16
+     ],
+     [
+      53000,
+      19
+     ],
+     [
+      90000,
+      21.5
+     ],
+     [
+      120000,
+      23.5
+     ],
+     [
+      175000,
+      24.5
+     ],
+     [
+      null,
+      25.5
+     ]
+    ]
+   },
+   "andalucia": {
+    "nombre": "Andalucía",
+    "escala": [
+     [
+      13000,
+      9.5
+     ],
+     [
+      21100,
+      12
+     ],
+     [
+      35200,
+      15
+     ],
+     [
+      60000,
+      18.5
+     ],
+     [
+      null,
+      22.5
+     ]
+    ]
+   },
+   "valenciana": {
+    "nombre": "Comunitat Valenciana",
+    "escala": [
+     [
+      12000,
+      8.8
+     ],
+     [
+      22000,
+      11.7
+     ],
+     [
+      32000,
+      14.6
+     ],
+     [
+      42000,
+      17
+     ],
+     [
+      52000,
+      19.4
+     ],
+     [
+      62000,
+      21.9
+     ],
+     [
+      72000,
+      24.4
+     ],
+     [
+      100000,
+      26.1
+     ],
+     [
+      150000,
+      27.35
+     ],
+     [
+      200000,
+      28.35
+     ],
+     [
+      null,
+      29.35
+     ]
+    ]
+   },
+   "galicia": {
+    "nombre": "Galicia",
+    "escala": [
+     [
+      12985.35,
+      9
+     ],
+     [
+      21068.6,
+      11.65
+     ],
+     [
+      35200,
+      14.9
+     ],
+     [
+      60000,
+      18.4
+     ],
+     [
+      null,
+      22.5
+     ]
+    ]
+   },
+   "otra": {
+    "nombre": "Otra comunidad de régimen común (aproximación)",
+    "escala": [
+     [
+      12450,
+      9.5
+     ],
+     [
+      20200,
+      12
+     ],
+     [
+      35200,
+      15
+     ],
+     [
+      60000,
+      18.5
+     ],
+     [
+      300000,
+      22.5
+     ],
+     [
+      null,
+      24.5
+     ]
+    ],
+    "aprox": true
+   }
+  },
+  "ahorro": [
+   [
+    6000,
+    19
+   ],
+   [
+    50000,
+    21
+   ],
+   [
+    200000,
+    23
+   ],
+   [
+    300000,
+    27
+   ],
+   [
+    null,
+    30
+   ]
+  ],
+  "minimo_personal": 5550,
+  "minimo_mayor_65": 1150,
+  "minimo_mayor_75": 1400,
+  "minimo_descendientes": [
+   2400,
+   2700,
+   4000,
+   4500
+  ],
+  "minimo_desc_menor_3": 2800,
+  "reduccion_trabajo_puntos": [
+   [
+    0,
+    7302
+   ],
+   [
+    14852,
+    7302
+   ],
+   [
+    17673.52,
+    2364.34
+   ],
+   [
+    19747.5,
+    0
+   ]
+  ],
+  "otros_gastos_trabajo": 2000,
+  "cotizacion_trabajador_pct": 6.5,
+  "base_max_cotizacion_anual": 61214.4,
+  "deduccion_smi": {
+   "max": 590.89,
+   "plena_hasta": 17094,
+   "pendiente": 0.2
+  },
+  "nota_calculadora": "Incluye la deducción para perceptores del SMI de 2026. País Vasco y Navarra tienen IRPF foral propio y no están incluidos; para el resto de comunidades sin escala propia aquí, la opción «otra comunidad» usa una escala autonómica igual a la estatal, que da una aproximación razonable."
+ },
+ "vivienda": {
+  "itp": {
+   "andalucia": {
+    "nombre": "Andalucía",
+    "pct": 7
+   },
+   "aragon": {
+    "nombre": "Aragón",
+    "pct": 8,
+    "nota": "Aragón aplica una escala progresiva; el 8 % es el primer tramo."
+   },
+   "asturias": {
+    "nombre": "Asturias",
+    "pct": 8,
+    "nota": "Asturias aplica una escala progresiva; el 8 % es el primer tramo."
+   },
+   "canarias": {
+    "nombre": "Canarias",
+    "pct": 6.5,
+    "nota": "En Canarias la obra nueva paga IGIC en lugar de IVA: el cálculo de obra nueva aquí es solo orientativo."
+   },
+   "cantabria": {
+    "nombre": "Cantabria",
+    "pct": 9
+   },
+   "castillayleo": {
+    "nombre": "Castilla y León",
+    "pct": 8,
+    "nota": "Castilla y León aplica el 10 % por encima de 250.000 €."
+   },
+   "castillalama": {
+    "nombre": "Castilla-La Mancha",
+    "pct": 9
+   },
+   "cataluna": {
+    "nombre": "Cataluña",
+    "pct": 10,
+    "nota": "Cataluña aplica una escala: 10 % hasta 1 millón y 11 % por encima."
+   },
+   "valenciana": {
+    "nombre": "Comunitat Valenciana",
+    "pct": 9,
+    "nota": "Tipo del 9 % desde el 1-6-2026 según prensa especializada; jóvenes 6 % (hasta 180.000 €)."
+   },
+   "extremadura": {
+    "nombre": "Extremadura",
+    "pct": 8,
+    "nota": "Extremadura aplica una escala progresiva; el 8 % es el primer tramo."
+   },
+   "galicia": {
+    "nombre": "Galicia",
+    "pct": 8
+   },
+   "baleares": {
+    "nombre": "Illes Balears",
+    "pct": 8,
+    "nota": "Baleares aplica una escala progresiva; el 8 % es el primer tramo."
+   },
+   "larioja": {
+    "nombre": "La Rioja",
+    "pct": 7
+   },
+   "madrid": {
+    "nombre": "Madrid",
+    "pct": 6
+   },
+   "navarra": {
+    "nombre": "Navarra",
+    "pct": 6,
+    "nota": "Navarra tiene régimen foral."
+   },
+   "paisvasco": {
+    "nombre": "País Vasco",
+    "pct": 4,
+    "nota": "País Vasco tiene régimen foral (4 % general en vivienda usada)."
+   },
+   "murcia": {
+    "nombre": "Región de Murcia",
+    "pct": 7.75
+   }
+  },
+  "ajd": {
+   "andalucia": {
+    "pct": 1.2
+   },
+   "aragon": {
+    "pct": 1.5
+   },
+   "asturias": {
+    "pct": 1.2
+   },
+   "canarias": {
+    "pct": 0.75
+   },
+   "cantabria": {
+    "pct": 1.5
+   },
+   "castillayleo": {
+    "pct": 1.5
+   },
+   "castillalama": {
+    "pct": 1.5
+   },
+   "cataluna": {
+    "pct": 1.5
+   },
+   "valenciana": {
+    "pct": 1.4
+   },
+   "extremadura": {
+    "pct": 1.5
+   },
+   "galicia": {
+    "pct": 1.5
+   },
+   "baleares": {
+    "pct": 1.5
+   },
+   "larioja": {
+    "pct": 1.0
+   },
+   "madrid": {
+    "pct": 0.75
+   },
+   "navarra": {
+    "pct": 0.5
+   },
+   "paisvasco": {
+    "pct": 0.5
+   },
+   "murcia": {
+    "pct": 1.5
+   }
+  },
+  "iva_vivienda_nueva": 10,
+  "gastos_fijos_estimados": 2200,
+  "euribor_12m": 3.314,
+  "euribor_fecha": "noviembre de 2026"
+ },
+ "jubilacion": {
+  "year": 2026,
+  "base_max_mensual": 5101.2,
+  "pension_maxima_mensual": 3359.6
+ },
+ "autonomos": {
+  "year": 2026,
+  "tarifa_plana": 80,
+  "gastos_dificil_pct": 10,
+  "gastos_dificil_max": 3000,
+  "tramos": [
+   [
+    0,
+    670,
+    653.59,
+    718.94,
+    205.88
+   ],
+   [
+    670,
+    900,
+    718.95,
+    900,
+    226.47
+   ],
+   [
+    900,
+    1166.7,
+    849.67,
+    1166.7,
+    267.65
+   ],
+   [
+    1166.7,
+    1300,
+    950.98,
+    1300,
+    299.56
+   ],
+   [
+    1300,
+    1500,
+    960.78,
+    1500,
+    302.65
+   ],
+   [
+    1500,
+    1700,
+    960.78,
+    1700,
+    302.65
+   ],
+   [
+    1700,
+    1850,
+    1143.79,
+    1850,
+    360.29
+   ],
+   [
+    1850,
+    2030,
+    1209.15,
+    2030,
+    380.88
+   ],
+   [
+    2030,
+    2330,
+    1274.51,
+    2330,
+    401.47
+   ],
+   [
+    2330,
+    2760,
+    1356.21,
+    2760,
+    427.21
+   ],
+   [
+    2760,
+    3190,
+    1437.91,
+    3190,
+    452.94
+   ],
+   [
+    3190,
+    3620,
+    1519.61,
+    3620,
+    478.68
+   ],
+   [
+    3620,
+    4050,
+    1601.31,
+    4050,
+    504.41
+   ],
+   [
+    4050,
+    6000,
+    1732.03,
+    5101.2,
+    545.59
+   ],
+   [
+    6000,
+    null,
+    1928.1,
+    5101.2,
+    607.35
+   ]
+  ],
+  "nota": "Cuota mínima de cada tramo (tipo del 31,5 % en 2026, MEI incluido). Para 2027 se prorrogan las bases y el tipo sube al 31,6 % (RDL 46/2026, pendiente de convalidación). Gastos de difícil justificación del 10 % con un máximo de 3.000 € en 2026 (RDL 43/2026, pendiente de convalidación)."
+ }
+}

@@ -1,0 +1,201 @@
+<section class="chapter" id="calculadoras">
+<div class="prose">
+<h1>Calculadoras</h1>
+<p>Diez herramientas para poner números a tu caso. Todo se calcula en tu navegador: nada de lo que escribes sale de esta página. Son estimaciones para decidir mejor, no sustituyen a la declaración de la renta, a la oferta vinculante de un banco ni a un asesor.</p>
+</div>
+
+<div class="calc" id="c-neto">
+  <h3>Del sueldo bruto al neto</h3>
+  <p class="desc">Cuánto te queda al mes de tu salario después de Seguridad Social e IRPF, con las escalas estatal y de tu comunidad.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <label>Sueldo bruto anual (€)<input type="number" name="bruto" value="30000" min="0" step="500"></label>
+      <label>Comunidad autónoma<select name="ccaa"></select></label>
+      <div class="row2">
+        <label>Pagas<select name="pagas"><option value="12">12</option><option value="14" selected>14</option></select></label>
+        <label>Edad<input type="number" name="edad" value="35" min="16" max="100"></label>
+      </div>
+      <div class="row2">
+        <label>Hijos<input type="number" name="hijos" value="0" min="0" max="10"></label>
+        <label>…menores de 3<input type="number" name="hijos3" value="0" min="0" max="10"></label>
+      </div>
+      <label>Los hijos los declaras<select name="reparto"><option value="0.5">A medias con el otro progenitor</option><option value="1">Solo tú (familia monoparental o un solo progenitor)</option></select></label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+
+<div class="calc" id="c-presupuesto">
+  <h3>Presupuesto y fondo de emergencia</h3>
+  <p class="desc">Un reparto orientativo de tu sueldo y cuánto tiempo tardas en tener un colchón para imprevistos.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <label>Ingresos netos al mes (€)<input type="number" name="neto" value="1900" min="0" step="50"></label>
+      <label>Gastos esenciales al mes (€)<input type="number" name="fijos" value="1150" min="0" step="50"><span class="hint">Vivienda, comida, transporte, suministros, seguros, deudas.</span></label>
+      <label>Meses de colchón que quieres<input type="number" name="meses" value="6" min="1" max="24"></label>
+      <div class="row2">
+        <label>Ya ahorrado (€)<input type="number" name="ahorrado" value="2000" min="0" step="100"></label>
+        <label>Ahorro al mes (€)<input type="number" name="aporte" value="300" min="0" step="25"></label>
+      </div>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+
+<div class="calc" id="c-interes">
+  <h3>Interés compuesto, comisiones e inflación</h3>
+  <p class="desc">Lo que puede llegar a valer lo que inviertes cada mes, y cuánto se llevan las comisiones y la inflación por el camino.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <div class="row2">
+        <label>Capital inicial (€)<input type="number" name="inicial" value="3000" min="0" step="500"></label>
+        <label>Aportación mensual (€)<input type="number" name="mensual" value="200" min="0" step="25"></label>
+      </div>
+      <div class="row2">
+        <label>Años<input type="number" name="anos" value="30" min="1" max="60"></label>
+        <label>Subida anual de la aportación (%)<input type="number" name="subida" value="2" min="0" max="20" step="0.5"></label>
+      </div>
+      <label>Rentabilidad anual antes de comisiones (%)<input type="number" name="rent" value="6" step="0.5"><span class="hint">La bolsa mundial ha dado históricamente en torno a un 5–7 % nominal anual a largo plazo, con años muy malos por el camino. Nada lo garantiza.</span></label>
+      <div class="row2">
+        <label>Comisiones totales (TER, %)<input type="number" name="ter" value="0.2" min="0" step="0.05"></label>
+        <label>Inflación (%)<input type="number" name="inf" value="2.5" min="0" step="0.1"></label>
+      </div>
+    </div>
+    <div class="outputs"></div>
+  </div>
+  <div class="chartbox"></div>
+</div>
+
+<div class="calc" id="c-hipoteca">
+  <h3>Hipoteca y gastos de compra</h3>
+  <p class="desc">Cuota mensual, impuestos de tu comunidad y lo que acabas pagando en total.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <label>Precio de la vivienda (€)<input type="number" name="precio" value="250000" min="0" step="5000"></label>
+      <div class="row2">
+        <label>Comunidad<select name="ccaa"></select></label>
+        <label>Tipo<select name="tipo"><option value="usada">Segunda mano (ITP)</option><option value="nueva">Obra nueva (IVA + AJD)</option></select></label>
+      </div>
+      <label>Ahorro que aportas (€)<input type="number" name="entrada" value="75000" min="0" step="1000"><span class="hint">Incluye entrada e impuestos y gastos.</span></label>
+      <div class="row2">
+        <label>Tipo de interés (TIN %)<input type="number" name="tin" value="2.9" min="0" step="0.05"></label>
+        <label>Plazo (años)<input type="number" name="anos" value="30" min="1" max="40"></label>
+      </div>
+      <label>Ingresos netos del hogar al mes (€)<input type="number" name="ingresos" value="3200" min="0" step="100"></label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+  <div class="chartbox"></div>
+</div>
+
+<div class="calc" id="c-amort">
+  <h3>Amortizar hipoteca: ¿reducir cuota o plazo?</h3>
+  <p class="desc">Qué ahorras si adelantas dinero a tu hipoteca, en cada una de las dos opciones.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <label>Capital pendiente (€)<input type="number" name="pendiente" value="150000" min="0" step="1000"></label>
+      <div class="row2">
+        <label>TIN actual (%)<input type="number" name="tin" value="3" min="0" step="0.05"></label>
+        <label>Años que quedan<input type="number" name="anos" value="22" min="1" max="40"></label>
+      </div>
+      <label>Cantidad que adelantas (€)<input type="number" name="extra" value="10000" min="0" step="1000"></label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+
+<div class="calc" id="c-alquiler">
+  <h3>¿Alquilar o comprar?</h3>
+  <p class="desc">Compara tu patrimonio a lo largo del tiempo si compras o si alquilas e inviertes la diferencia.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <div class="row2">
+        <label>Precio vivienda (€)<input type="number" name="precio" value="250000" step="5000"></label>
+        <label>Alquiler equivalente (€/mes)<input type="number" name="alquiler" value="1000" step="25"></label>
+      </div>
+      <div class="row2">
+        <label>Entrada (% del precio)<input type="number" name="entrada" value="20" step="1"></label>
+        <label>Impuestos y gastos de compra (%)<input type="number" name="gastos" value="10" step="0.5"></label>
+      </div>
+      <div class="row2">
+        <label>TIN hipoteca (%)<input type="number" name="tin" value="2.6" step="0.05"></label>
+        <label>Años a comparar<input type="number" name="anos" value="20" min="1" max="40"></label>
+      </div>
+      <div class="row2">
+        <label>Revalorización vivienda (%/año)<input type="number" name="revV" value="2.5" step="0.5"></label>
+        <label>Subida del alquiler (%/año)<input type="number" name="revA" value="3" step="0.5"></label>
+      </div>
+      <div class="row2">
+        <label>Rentabilidad inversión (%/año)<input type="number" name="rent" value="5" step="0.5"></label>
+        <label>Costes del propietario (% valor/año)<input type="number" name="costes" value="1.2" step="0.1"><span class="hint">IBI, comunidad, seguro, reparaciones.</span></label>
+      </div>
+    </div>
+    <div class="outputs"></div>
+  </div>
+  <div class="chartbox"></div>
+</div>
+
+<div class="calc" id="c-pension">
+  <h3>Tu pensión pública, a ojo</h3>
+  <p class="desc">Una primera idea de cuánto podrías cobrar de jubilación con las reglas actuales, en euros de hoy.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <label>Sueldo bruto anual medio de tu carrera (€ de hoy)<input type="number" name="sueldo" value="32000" step="500"></label>
+      <label>Años cotizados al jubilarte<input type="number" name="anosCot" value="37" min="0" max="50" step="0.5"></label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+
+<div class="calc" id="c-plan">
+  <h3>¿Plan de pensiones o fondo indexado?</h3>
+  <p class="desc">La ventaja del plan depende de tu tipo de IRPF hoy y del que tendrás al rescatarlo. Aquí lo comparas con el mismo dinero de tu bolsillo.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <div class="row2">
+        <label>Aportación anual (€)<input type="number" name="aport" value="1500" min="0" step="100"></label>
+        <label>Años hasta rescatar<input type="number" name="anos" value="30" min="1" max="50"></label>
+      </div>
+      <label>Rentabilidad anual (%)<input type="number" name="rent" value="6" step="0.5"></label>
+      <div class="row2">
+        <label>Tu tipo marginal hoy (%)<input type="number" name="t1" value="37" step="1"><span class="hint">Lo ves en la calculadora de sueldo neto.</span></label>
+        <label>Tipo medio al rescatar (%)<input type="number" name="t2" value="22" step="1"></label>
+      </div>
+      <div class="row2">
+        <label>Comisión plan (%)<input type="number" name="terPlan" value="0.35" step="0.05"></label>
+        <label>Comisión fondo (%)<input type="number" name="terFondo" value="0.2" step="0.05"></label>
+      </div>
+      <label class="check"><input type="checkbox" name="reinv" checked> Invierto lo que me devuelve Hacienda</label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+
+<div class="calc" id="c-deudas">
+  <h3>Salir de deudas: avalancha o bola de nieve</h3>
+  <p class="desc">Cuánto tardas en quedar libre de deudas y cuántos intereses pagas según el orden en que las ataques.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <div class="debt-row" style="font-size:12.5px;color:var(--ink-3)"><span>Nombre</span><span>Saldo €</span><span>TAE %</span><span>Cuota €</span><span></span></div>
+      <div class="debts"></div>
+      <button class="btn add" type="button">+ Añadir deuda</button>
+      <label>Pago extra al mes (€)<input type="number" name="extra" value="100" min="0" step="10"></label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+
+<div class="calc" id="c-autonomo">
+  <h3>Autónomo: ¿cuánto me queda?</h3>
+  <p class="desc">Cuota de la Seguridad Social por ingresos reales, IRPF estimado y lo que te llevas a casa.</p>
+  <div class="calc-grid">
+    <div class="inputs">
+      <label>Facturación anual sin IVA (€)<input type="number" name="fact" value="36000" min="0" step="1000"></label>
+      <label>Gastos deducibles del negocio al año (€)<input type="number" name="gastos" value="4000" min="0" step="250"></label>
+      <label>Comunidad autónoma<select name="ccaa"></select></label>
+      <label class="check"><input type="checkbox" name="plana"> Estoy en tarifa plana (primer año)</label>
+    </div>
+    <div class="outputs"></div>
+  </div>
+</div>
+</section>

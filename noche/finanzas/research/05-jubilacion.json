@@ -1,0 +1,87 @@
+{
+  "fecha_verificacion": "2026-12-21",
+  "edad_ordinaria": {
+    "2025": {"con_cotizacion": "65 años con >= 38 años y 3 meses", "resto": "66 años y 8 meses"},
+    "2026": {"con_cotizacion": "65 años con >= 38 años y 3 meses", "resto": "66 años y 10 meses"},
+    "2027_en_adelante": {"con_cotizacion": "65 años con >= 38 años y 6 meses", "resto": "67 años"}
+  },
+  "porcentaje_por_anos_scale": {
+    "base": "15 años = 50 %",
+    "2023_2026": "meses 1-49 adicionales: 0,21 %/mes; meses 50-258: 0,19 %/mes; 100 % con 36 años y 6 meses",
+    "desde_2027": "meses 1-248 adicionales: 0,19 %/mes; meses 249-264: 0,18 %/mes; 100 % con 37 años",
+    "ejemplo_20_anos": {"2026": 62.38, "2027": 61.40}
+  },
+  "base_reguladora": {
+    "opcion_tradicional": "300 meses / 350",
+    "opcion_nueva_final_2037": "324 mejores de 348 meses / 378",
+    "transicion": {"2026": "302 de 304 / 352,33", "2027": "304 de 308 / 354,67", "2030": "310 de 320 / 361,67", "2037": "324 de 348 / 378"},
+    "doble_opcion_hasta": "2040-12-31 (2041-2043 convergencia; solo 29 años desde 2044 — fase final no verificada en BOE)"
+  },
+  "pension_maxima_2026_mensual": 3359.60,
+  "pension_maxima_2026_anual": 47034.40,
+  "pension_maxima_2027_mensual": 3481.00,
+  "pension_maxima_2027_anual": 48734.00,
+  "pension_maxima_pagas": 14,
+  "revalorizacion": {"2026_pct": 2.7, "2027_pct": 3.5, "norma_2027": "RDL 46/2026, de 15 de diciembre (BOE 16-12-2026), pendiente de convalidación"},
+  "pensiones_minimas_2026": {
+    "jubilacion_65_con_conyuge_a_cargo_mensual": 1256.60,
+    "jubilacion_65_sin_conyuge_mensual": 936.20,
+    "jubilacion_65_conyuge_no_a_cargo_mensual": 888.70,
+    "pnc_anual": 8803.20,
+    "subida_general_pct": 7.0,
+    "subida_conyuge_a_cargo_pct": 11.4
+  },
+  "pensiones_minimas_2027": {
+    "jubilacion_65_con_conyuge_a_cargo_mensual": 1434.90,
+    "jubilacion_65_con_conyuge_a_cargo_anual": 20088.60,
+    "jubilacion_65_sin_conyuge_anual": 14266.00,
+    "jubilacion_65_sin_conyuge_mensual_aprox": 1019.00,
+    "limite_ingresos_complemento_sin_conyuge": 9773,
+    "limite_ingresos_complemento_con_conyuge": 11399,
+    "fuente": "prensa sobre anexo I RDL 46/2026 (no leído en BOE)"
+  },
+  "base_max_cotizacion_2026_mensual": 5101.20,
+  "base_max_cotizacion_2027_mensual_prevista": 5340.90,
+  "base_min": {"2026_mensual_grupos_4_11": 1424.40, "nota": "derivada de SMI 2026 1.221 €×14 (RD 126/2026); cifra de tablas de mutua, no orden de cotización leída"},
+  "limite_plan_individual": 1500,
+  "limite_plan_empleo": {"adicional": 8500, "total_conjunto": 10000},
+  "limite_ppes_autonomos": {"adicional": 4250, "total_autonomo_sin_empresa": 5750, "nota": "verificar en AEAT"},
+  "rescate_10_anos": "desde 2025-01-01, aportaciones con >= 10 años de antigüedad (RD 62/2018)",
+  "comisiones_maximas_planes": {"gestion_renta_fija": 0.85, "gestion_rf_mixta": 1.30, "gestion_resto": 1.50, "depositaria": 0.20, "norma": "RD 62/2018"},
+  "coef_anticipada": {
+    "voluntaria": {"max_anticipo_meses": 24, "requisito_anos": 35, "reduccion_24_meses_pct": {"<38a6m": 21, "38a6m-41a6m": 19, "41a6m-44a6m": 17, ">=44a6m": 13}},
+    "involuntaria": {"max_anticipo_meses": 48, "requisito_anos": 33, "reduccion_48_meses_pct": {"<38a6m": 30, "38a6m-41a6m": 28, "41a6m-44a6m": 26, ">=44a6m": 24}},
+    "nota": "reducción mensual según Ley 21/2021; tabla completa en Sede SS"
+  },
+  "bonus_demora_pct": 4,
+  "bonus_demora_detalle": "4 % por año completo; desde 2.º año, 2 % por semestre (desde abril 2025); alternativa pago único o mixta; RD 416/2026 en vigor 28-08-2026 modifica régimen",
+  "jubilacion_activa": "desde 1-4-2025 (RDL 11/2024): requiere >= 1 año de demora; % creciente hasta 100 % al 5.º año (escalones exactos no verificados)",
+  "jubilacion_flexible": "RD 416/2026: jornada 33-80 %, incentivo si se accede >= 6 meses tras jubilarse",
+  "mei_2026": {"total_pct": 0.90, "empresa": 0.75, "trabajador": 0.15},
+  "mei_2027": {"total_pct": 1.00, "empresa": 0.83, "trabajador": 0.17},
+  "cuota_solidaridad": {"2026": [1.15, 1.25, 1.46], "2027": [1.38, 1.50, 1.75]},
+  "tasa_reposicion_ocde_2025": {"espana_bruta_pct": 80.4, "espana_neta_pct": 86.3, "media_ocde_neta_pct": 63, "nota": "cifras España vía fuente secundaria de tabla 4.4"},
+  "caife": {"norma": "RDL 29/2026, de 6 de octubre; convalidado 12-11-2026 (35-34)", "limite_acumulado": 150000, "permanencia_anos": 5, "exencion_ganancia_aprox": 10000, "contratable_a_2026_12_21": false},
+  "sources": [
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+    "https://www.boe.es/eli/es/rdl/2023/03/16/2/con",
+    "https://www.boe.es/eli/es/rd/2026/05/27/416",
+    "https://www.boe.es/boe/dias/2024/12/24/pdfs/BOE-A-2024-26917.pdf",
+    "https://www.inclusion.gob.es/w/el-gobierno-aprueba-la-revalorizaci%C3%B3n-de-casi-13-millones-de-pensiones-y-prestaciones-en-2026-1",
+    "https://revista.seg-social.es/-/entran-en-vigor-las-nuevas-medidas-para-compatibilizar-pension-y-trabajo",
+    "https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/090218-enlacepensiones.aspx",
+    "https://institutosantalucia.es/actualidad/pensiones/nuevo-calculo-de-la-base-reguladora-de-la-pension-en-2026/",
+    "https://www.bbvamijubilacion.es/blog/anos-cotizados-cobrar-cien-por-cien-pension/",
+    "https://www.bbvamijubilacion.es/blog/subida-cotizaciones-seguridad-social-2027-mei/",
+    "https://www.hoyaragon.es/bolsillo/pension-minima-conyuge-cargo-1434-euros-2027/20261217091217155867.html",
+    "https://www.berenguerassessors.com/subida-pensiones-2027/",
+    "https://forbes.es/economia/850186/el-boe-publica-la-subida-de-las-pensiones-para-2026/",
+    "https://www.cuestioneslaborales.es/pensiones-minimas-y-maximas/",
+    "https://www.uniondemutuas.es/wp-content/uploads/2026/04/Bases-y-tipos-de-cotizacion-2026-DO-115-ES_2026-01.pdf",
+    "https://www.vidacaixa.es/es/articulos/jubilacion-y-pensiones/coeficientes-reductores-jubilacion-anticipada",
+    "https://www.bankinter.com/blog/finanzas-personales/planes-pensiones-cambios-fiscalidad",
+    "https://www.oecd.org/es/about/news/press-releases/2025/11/rapidly-ageing-populations-will-continue-to-put-pressure-on-pension-systems.html",
+    "https://www.finect.com/usuario/eduardogarcia/articulos/la-cuenta-financia-europa-tendra-que-esperar-el-congreso-tumba-el-decreto-que-la-creaba",
+    "https://www.rankia.com/blog/fondos-inversion/7562392-cuenta-inversion-financia-europa-caife"
+  ]
+}
