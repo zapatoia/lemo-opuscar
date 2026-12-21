@@ -27,7 +27,22 @@ CALC_NAMES = {
 }
 
 
+LIST_RE = re.compile(r"^\s*([-*+]|\d+[.)])\s+")
+
+
+def fix_lists(text: str) -> str:
+    """Python-Markdown exige una línea en blanco antes de una lista; los textos a menudo no la ponen."""
+    out, prev = [], ""
+    for line in text.split("\n"):
+        if LIST_RE.match(line) and prev.strip() and not LIST_RE.match(prev) and not prev.lstrip().startswith(("|", ">")) and not prev.startswith((" ", "\t")):
+            out.append("")
+        out.append(line)
+        prev = line
+    return "\n".join(out)
+
+
 def md_to_html(text: str) -> str:
+    text = fix_lists(text)
     return markdown.markdown(text, extensions=["tables", "sane_lists", "attr_list", "fenced_code"], output_format="html5")
 
 

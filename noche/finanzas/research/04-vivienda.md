@@ -28,14 +28,14 @@ El Euríbor a 12 meses es el índice al que están referenciadas casi todas las 
 | Diciembre 2024 | 2,436 % | El BCE baja tipos |
 | Noviembre 2025 | 2,217 % | Base de comparación interanual |
 | Diciembre 2025 | 2,267 % | Fin del ciclo de bajadas |
-| Febrero 2026 | aprox. 2,22 % | Mínimo mensual de 2026, según la prensa especializada |
-| Junio 2026 | aprox. 2,80 % | Repunte, según la prensa especializada |
+| Febrero 2026 | 2,221 % | Mínimo mensual de 2026 (dato BdE) |
+| Junio 2026 | 2,798 % | Repunte (dato oficial, AHE/BdE) |
 | Septiembre 2026 | aprox. 3,24 % | Primera media por encima del 3 % desde agosto de 2024 |
 | Octubre 2026 | 3,239 % | Dato oficial BdE |
 | **Noviembre 2026** | **3,314 %** | Dato oficial BdE / BOE, 1/12/2026 |
-| Diciembre 2026 (provisional) | aprox. 3,3 % | Media provisional a mediados de mes, según la prensa especializada |
+| Diciembre 2026 (provisional) | aprox. 3,31–3,32 % | Media provisional a mediados de mes, según euribor.com.es (el dato oficial se publica a primeros de enero) |
 
-Los valores de 2022–2025 y los de octubre y noviembre de 2026 son oficiales. Febrero, junio y septiembre de 2026 proceden de recopilaciones de prensa especializada (Rankia, iAhorro, euribor.com.es), que difieren en milésimas. Esas mismas fuentes atribuyen la subida a un endurecimiento de la política del BCE en 2026; comprueba las fechas exactas de cada decisión en la web del BCE.
+Los valores de 2022–2025 y los de febrero, junio, octubre y noviembre de 2026 son oficiales. Septiembre de 2026 procede de recopilaciones de prensa especializada (iAhorro, euribor.com.es), que difieren en milésimas. Detrás de la subida está el BCE, que en 2026 ha vuelto a subir tipos tres veces: la última, de 25 puntos básicos el 17 de diciembre, deja la facilidad de depósito en el 2,75 % y la operación principal de financiación en el 2,90 % desde el 23/12/2026.
 
 **Qué significa para ti**: una hipoteca variable de 200.000 € a 30 años con diferencial de 0,60 puntos pasa de unos 830 €/mes con el Euríbor al 2,27 % (finales de 2025) a unos 945 €/mes con el Euríbor al 3,31 %. Cada punto de Euríbor son, aproximadamente, 110–120 € al mes en ese préstamo.
 
@@ -49,7 +49,7 @@ Los valores de 2022–2025 y los de octubre y noviembre de 2026 son oficiales. F
 
 **Precios a diciembre de 2026** (ofertas comerciales con todas las bonificaciones; sin vinculación suelen ser 0,5–1 punto más caras):
 
-- **Tipo medio real firmado (INE, estadística de hipotecas de octubre de 2026)**: 3,03 % de media en hipotecas sobre vivienda; el 64,2 % se firmaron a tipo fijo, con un tipo medio inicial del 3,07 %.
+- **Tipo medio real firmado (INE, estadística de hipotecas de octubre de 2026, datos provisionales)**: 3,03 % de media en hipotecas sobre vivienda (2,96 % en las variables); el 64,2 % se firmaron a tipo fijo, con un tipo medio inicial del 3,07 %. Se firmaron 41.626 hipotecas sobre vivienda, un 19,6 % menos que un año antes.
 - **Fijas**: según los comparadores (Rankia, Finect, Rastreator), las mejores ofertas van de un **2,30 % a un 2,75 % TIN** bonificado, con una TAE bastante más alta (en torno al 3,6–3,8 %) al incluir el coste de los productos vinculados. Algunos brókers anuncian tipos aún más bajos, pero solo para perfiles de renta muy alta. Rango razonable para un perfil medio: **2,3 %–3,3 % TIN**.
 - **Variables**: según los mismos comparadores, primer año alrededor del 1,55–1,85 % y después **Euríbor + 0,55 a 0,60** en las mejores ofertas; lo habitual está entre **Euríbor + 0,5 y + 1,0**. Con el Euríbor actual, la TAE de una variable competitiva ronda el 3,7–4,3 %.
 
@@ -92,19 +92,19 @@ El Impuesto de Transmisiones Patrimoniales lo paga el comprador y lo fija cada c
 |---|---|---|
 | Andalucía | 7 % | 3,5 % menores de 35 con requisitos (vivienda de hasta unos 150.000 €) |
 | Aragón | 8 % hasta 400.000 € (escala hasta 10 %) | Reducciones para jóvenes según el valor de la vivienda |
-| Asturias | 8 % hasta 300.000 € (9–10 % por encima) | Tipo reducido para jóvenes con requisitos |
+| Asturias | 8 % hasta 300.000 € (9–10 % por encima) | Desde 2026, según agregadores, 4 % hasta 150.000 € y 6 % por el exceso para la vivienda habitual de jóvenes y otros colectivos (el límite de edad varía según la fuente) |
 | Illes Balears | 8 % hasta 400.000 € (escala hasta 13 %) | Rebajas para primera vivienda; para jóvenes, bonificaciones que pueden llegar a la exención con requisitos de precio |
 | Canarias | 6,5 % | 5 % vivienda habitual con requisitos; 1 % para colectivos concretos (jóvenes, familias numerosas, discapacidad) |
-| Cantabria | 9 % | Tipos reducidos para jóvenes y vivienda habitual con requisitos |
+| Cantabria | 9 % | Desde mayo de 2026 (Ley 5/2026), según agregadores: vivienda habitual al 7 % hasta 300.000 € y 9 % por el exceso; 4 % menores de 40, familias numerosas y monoparentales con vivienda de hasta 300.000 € |
 | Castilla-La Mancha | 9 % | Reducciones para jóvenes y zonas rurales |
-| Castilla y León | 8 % (10 % por encima de 250.000 €) | 4 % menores de 36 con requisitos de valor; menos aún en zonas rurales |
-| Cataluña | 10 % (más alto en las viviendas más caras) | 5 % jóvenes con requisitos de edad y renta |
-| Comunitat Valenciana | 9 % (antes 10 %; 11 % por encima de 1 M€), desde junio de 2026 | Según la prensa especializada, 6 % menores de 35 si la vivienda vale hasta 180.000 € y 8 % si vale más |
-| Extremadura | 8 % hasta 360.000 € (10–11 % por encima) | 4 % jóvenes con requisitos de valor |
+| Castilla y León | 8 % (10 % por encima de 250.000 €) | 4 % menores de 36 con vivienda de hasta unos 200.000 €, según agregadores; 0,01 % en municipios de menos de 10.000 habitantes con límite de valor |
+| Cataluña | 10 % hasta 600.000 € (escala por tramos desde junio de 2025: 11 % hasta 900.000 €, 12 % hasta 1,5 M€, 13 % por encima) | 5 % jóvenes con requisitos de edad y renta |
+| Comunitat Valenciana | 9 % (antes 10 %; 11 % por encima de 1 M€), desde junio de 2026 | 6 % menores de 35 con renta limitada si la vivienda vale hasta 180.000 € y 8 % si vale más |
+| Extremadura | 8 % hasta 360.000 € (10 % hasta 600.000 €, 11 % por encima) | 4 % menores de 36 con vivienda habitual de hasta 200.000 € y límites de renta (Ley 2/2026, según agregadores) |
 | Galicia | 8 % | 3–6 % jóvenes y vivienda habitual con requisitos |
 | Madrid | 6 % | Sin tipo reducido general para jóvenes; 4 % familias numerosas; bonificación del 100 % para menores de 35 en municipios de menos de 2.500 habitantes |
 | Región de Murcia | 7,75 % | 3 % jóvenes con requisitos |
-| La Rioja | 7 % | Tipo reducido para jóvenes con requisitos |
+| La Rioja | 7 % | 4 % menores de 40 en la primera vivienda habitual (3 % en municipios en riesgo de despoblación), desde marzo de 2025 |
 | Navarra (foral) | 6 % | 5 % vivienda habitual con requisitos |
 | País Vasco (foral) | 4 % | 2,5 % para vivienda de hasta 120 m² o familia numerosa |
 
@@ -151,7 +151,7 @@ Estimación conservadora de **notaría, registro, gestoría y tasación de una c
 | **Impuestos y gastos** | **~17.100 € (6,8 %)** | **~24.600 € (9,8 %)** |
 | Entrada (20 %) | 50.000 € | 50.000 € |
 | **Ahorro necesario** | **~67.100 €** | **~74.600 €** |
-| Comprador de 33 años con requisitos | Sin rebaja general (6 %) | 8 % según la prensa especializada (la vivienda supera 180.000 €) → 20.000 € de ITP, ahorro de 2.500 € |
+| Comprador de 33 años con requisitos | Sin rebaja general (6 %) | 8 % (la vivienda supera 180.000 €) → 20.000 € de ITP, ahorro de 2.500 € |
 
 **Si fuera obra nueva por el mismo precio**: IVA de 25.000 € más AJD de 1.875 € en Madrid o de 3.500 € en Valencia. En total, unos 29.000 € en Madrid y 30.600 € en Valencia con los gastos. Comprar obra nueva sale más caro en impuestos casi en toda España.
 
@@ -228,7 +228,7 @@ La Ley de Arrendamientos Urbanos (LAU), modificada por la **Ley 12/2023, de Vivi
 **Deducciones por alquiler**: la estatal solo se mantiene para contratos anteriores al 1/1/2015 (10,05 %). Las autonómicas varían mucho:
 
 - **Madrid**: 30 % con un máximo de 1.237,20 € para jóvenes y otros colectivos.
-- **Cataluña**: 10 % con requisitos de edad o situación familiar y de renta; el máximo depende del caso (consulta el manual de la AEAT).
+- **Cataluña**: 10 % con requisitos de edad o situación familiar y de renta; el máximo depende del caso: históricamente 300 € (600 € en conjunta), y el manual de la AEAT de la Renta 2025 recoge hasta 1.000 € para familias numerosas o monoparentales. Consulta el manual del ejercicio que declares.
 - **Andalucía**: 15 % con un máximo de 1.200 € (1.500 € con discapacidad).
 - **Comunitat Valenciana** y el resto: consulta el manual de deducciones autonómicas de la AEAT de tu comunidad.
 
@@ -353,6 +353,8 @@ Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.120–1.280 €/m
 - Banco de España, Euríbor de octubre de 2026 (3,239 %): https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/euribor-octubre-2026.html
 - Euríbor de septiembre de 2026: https://www.iahorro.com/mediateca/informes/euribor-septiembre-2026/ · https://euribor.com.es/euribor-septiembre-2026/
 - Euríbor diciembre 2025 (2,267 %): https://www.idealista.com/news/euribor/monthly/12/2025 · https://euribor.com.es/euribor-diciembre-2025/
+- Euríbor de febrero y junio de 2026: https://forbes.es/economia/882853/el-banco-de-espana-confirma-que-el-euribor-se-modero-en-febrero-al-2221/ · https://euribor.com.es/euribor-febrero-2026/ · https://www.ahe.es/estadisticas/indices-referencia/archivos/indices-junio-2026.pdf · https://euribor.com.es/euribor-junio-2026/
+- BCE, decisión de política monetaria del 17/12/2026: https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mp261217.pdf · https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/bce-87
 - Evolución del Euríbor en 2026: https://www.rankia.com/blog/mejores-hipotecas/7212931-evolucion-euribor-2026 · https://www.rankia.com/blog/mejores-hipotecas/7593412-euribor-hoy-18-diciembre-2026 · https://euribor.com.es/euribor-diciembre-2026/
 - INE, Hipotecas, octubre 2026: https://www.ine.es/dyngs/Prensa/H1026.pdf
 - Ofertas hipotecarias, diciembre de 2026: https://www.rankia.com/blog/mejores-hipotecas/5725793-mejores-hipotecas · https://www.finect.com/hipotecas · https://www.rastreator.com/hipotecas/guias/hipotecas-mas-baratas
@@ -361,6 +363,7 @@ Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.120–1.280 €/m
 - Banco de España, Portal del Cliente Bancario. Comisión por amortización anticipada: https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/comisiones/comisionesproductosbancarios/compensacion-o-comision-por-reembolso-o-amortizacion-anticipada-total-o-parcial.html
 - Ley 5/2019, reguladora de los contratos de crédito inmobiliario: https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814
 - Ley 12/2023, por el derecho a la vivienda: https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203
+- ITP autonómico, tipos reducidos 2026 (agregadores): https://taxdown.es/informacion-impuestos/itp-cataluna · https://guiafiscal.es/patrimonio/itp/cataluna/ · https://taxdown.es/informacion-impuestos/itp-asturias · https://taxdown.es/informacion-impuestos/itp-cantabria · https://guiafiscal.es/patrimonio/itp/cantabria/ · https://guiafiscal.es/patrimonio/itp/castilla-y-leon/ · https://taxdown.es/informacion-impuestos/itp-extremadura · https://guiafiscal.es/patrimonio/itp/extremadura/ · https://taxdown.es/informacion-impuestos/itp-la-rioja · https://guiafiscal.es/patrimonio/itp/la-rioja/
 - ITP por comunidades, 2026 (agregadores): https://bm.consulting/es/insights/tipos-itp-comunidad-autonoma-2026/ · https://impuestometro.es/itp/ · https://www.acfinan.com/actualidad/itp-comunidades-autonomas-2026 · https://diarioeconomico.net/itp-reducido-jovenes-menores-35-anos-vivienda-habitual-ccaa-2026/
 - ITP en la Comunitat Valenciana: https://www.rankia.com/blog/mejores-hipotecas/7372680-itp-comunitat-valenciana · https://taxdown.es/informacion-impuestos/itp-comunidad-valenciana · https://guiafiscal.es/patrimonio/itp/valencia/
 - AJD por comunidades: https://www.rankia.com/blog/mejores-hipotecas/2574021-impuesto-actos-juridicos-documentados-ajd-segun-comunidad-autonoma · https://guiafiscal.es/patrimonio/ajd-por-ccaa-2026/

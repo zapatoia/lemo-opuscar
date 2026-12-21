@@ -52,3 +52,32 @@
 | Regalos por abrir un depósito: rendimiento en especie con ingreso a cuenta | OK | LIRPF |
 
 **Otras correcciones de estilo:** «bate la inflación» (no «bate a»); «conviene destinarlo a la inversión» en lugar de «debe pensar en inversión»; el cierre mensual de la checklist ya no contradice la revisión semanal de 10 minutos del texto; la nota de fuentes ahora se dirige al lector. El registro (tú) ya era coherente. En el texto no se promociona ningún producto comercial: las plataformas y los comparadores solo aparecen como fuentes.
+
+## Verificación online (21-12-2026)
+
+Quince búsquedas web (solo fragmentos de resultados; no se pudieron abrir las páginas). Se ha contrastado con dos fuentes cuando ha sido posible.
+
+| Afirmación | Resultado | Fuente |
+|---|---|---|
+| BCE: 2,25 % (decisión 11 jun, efecto 17 jun 2026), primera subida desde 2023 | confirmado | BCE/BdE (mp260611); Euronews; Morningstar («primera desde sept. 2023») |
+| BCE: 2,50 % (decisión 10 sep, efecto 16 sep); sin cambios el 29 oct | confirmado | BCE mp260910 y mp261029; Rankia; InvestingLive |
+| BCE: 2,75 % (decisión 17 dic, efecto 23 dic) | confirmado | BdE mp261217; Raisin; CentralBanking |
+| Repunte energético desde marzo de 2026 | confirmado en parte (subidas «por el encarecimiento de la energía» tras la guerra en Oriente Próximo); añadida la causa | Rankia; Euronews; BCE |
+| Previsión de CaixaBank Research: 3,00 % a mediados de 2027 | confirmado (expectativa de mercado citada por CaixaBank Research): atribución restaurada | CaixaBank Research, Observatorio BCE-87 |
+| IPC nov. 2026 4,0 % (subyacente 2,6 %), oct. 4,9 % | confirmado (definitivo 15 dic; adelantado 4,1 %) | INE IPC1126; Vozpópuli; Democrata |
+| IPCA nov. 4,1 % (solo en el JSON) | no verificable | — |
+| Letras 12 m (1 dic): marginal 3,096 %, medio 3,071 %, nov. 3,068 %; máximo desde jul. 2024 | confirmado | Finect; Raisin; BOE 14 dic 2026 |
+| Letras 6 m (1 dic): marginal 2,921 %, nov. 2,845 % | confirmado (una fuente para el 2,921 %; nov. también en Bankkers) | Raisin; Bankkers |
+| Letras 3 m y 9 m (9 dic): 2,732 % y 2,987 %; 9 m máximo desde sept. 2024; nov. 2,665 % y 2,946 % | confirmado | Finect; Raisin (nov.); BdE (convocatoria) |
+| Letras 3 m: tipo medio 2,723 % | no verificable | — |
+| EAES 2024: media 29.540,26 € (+5,3 %), mediana 24.497,17 €, publicada el 28 may 2026 | confirmado (mediana vía Europa Press) | INE EAES2024; Europa Press; Bankinter |
+| EPF 2025: 35.101 € (+3,1 %), 14.066 €/persona; vivienda 11.665 € (≈ un tercio); alimentación 5.626 € | confirmado (EPF 2024: 34.044 €) | INE EPF2025; Bolsamanía/Europa Press |
+| EPF 2025: transporte 11,5 %; ocio 1.772 € | no verificable | — |
+| Tasa de ahorro 2T 2026: 11,0 % desestacionalizada; 18,7 % sin desestacionalizar | confirmado | INE CTNFSI2T26; euribor.com.es |
+| «La más baja desde 2023»; renta +5,5 % y consumo +7,1 % | no verificable: sustituido por lo que dice el INE (−6 décimas; la renta crece menos que el gasto; 19,9 % un año antes) | INE CTNFSI2T26 |
+| Tipo medio de nuevos depósitos de hogares, oct. 2026: 2,35 % (2,39 % hasta un año) | confirmado (sept.: 2,26 %; añadido) | BdE serie 866012 vía Finanzas Tres Noticias; nota BCE/BdE 2 dic |
+| Mejores depósitos a 12 meses: 3–3,9 % TAE | confirmado (Raisin hasta 3,80 % a 9 dic; HelpMyCash hasta 3,92 %) | Raisin; HelpMyCash |
+| Cuentas remuneradas 2–3,5 % TAE | no verificable (sin búsqueda; se mantiene orientativo) | — |
+| Subasta del 16 jul 2026: 3 años 2,871 %, 10 años 3,301 % | confirmado | Bolsamanía/Europa Press; Merca2; BdE |
+| Monetarios en torno al 2 % a mediados de 2026 | no verificable (sin búsqueda) | — |
+| «Hacienda lo conoce…» y «cambiar de banco es gratuito» | sin cambios (se mantiene la redacción suavizada) | — |

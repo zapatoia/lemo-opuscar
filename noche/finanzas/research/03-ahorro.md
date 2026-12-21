@@ -21,7 +21,7 @@ Un presupuesto no es una dieta: es un mapa. Te dice dónde se va el dinero y te 
 
 - **Salario.** Según la Encuesta Anual de Estructura Salarial del INE (datos de **2024**, publicados el **28 de mayo de 2026**), el salario **medio** bruto anual fue de **29.540,26 €** por trabajador (+5,3 % frente a 2023) y el salario **mediano** de **24.497,17 €**. La mediana es más representativa: la mitad de los asalariados cobra menos de esa cifra. La media sube por los sueldos altos.
 - **Gasto de los hogares.** Según la Encuesta de Presupuestos Familiares (EPF) **2025** del INE (publicada el **25 de junio de 2026**), el gasto medio por hogar fue de **35.101 €** al año (+3,1 %) y de **14.066 €** por persona. **Vivienda, agua, electricidad, gas y otros combustibles** se lleva **11.665 €**, en torno a un **33 %** del total. **Alimentación y bebidas no alcohólicas**, **5.626 €** (16,0 %). **Transporte**, el **11,5 %** del presupuesto (unos 4.000 € según nuestro cálculo sobre el total). **Ocio, deporte y cultura**, **1.772 €**.
-- **Ahorro.** La tasa de ahorro de los hogares fue del **11,0 %** de la renta disponible en el **segundo trimestre de 2026** (desestacionalizada, INE, publicada el 30 de septiembre de 2026). Es la más baja desde 2023: la renta creció un 5,5 % interanual y el consumo un 7,1 %. Sin desestacionalizar fue del 18,7 %.
+- **Ahorro.** La tasa de ahorro de los hogares fue del **11,0 %** de la renta disponible en el **segundo trimestre de 2026** (desestacionalizada, INE, publicada el 30 de septiembre de 2026). Bajó seis décimas frente al trimestre anterior: la renta crece, pero menos que el gasto. Sin desestacionalizar fue del 18,7 % (19,9 % un año antes).
 
 Conclusión práctica: si un tercio del gasto medio ya es vivienda, la regla 50/30/20 clásica, en la que *todas* las necesidades caben en el 50 %, es difícil de cumplir para mucha gente en Madrid, Barcelona, Baleares o Málaga. No pasa nada: se adapta.
 
@@ -92,11 +92,11 @@ El precio del dinero lo marca el **Banco Central Europeo (BCE)**. Su tipo de ref
 | 12 jun 2024 → 18 dic 2024 | 3,75 % → 3,00 % | Cuatro bajadas en 2024 |
 | feb 2025 → 11 jun 2025 | 2,75 % → 2,00 % | Cuatro bajadas en 2025; luego, pausa |
 | Enero de 2026 | 2,00 % | Arranque del año |
-| 17 jun 2026 | **2,25 %** | Primera subida desde 2023 (decisión del 11 de junio), por el repunte energético |
+| 17 jun 2026 | **2,25 %** | Primera subida desde 2023 (decisión del 11 de junio), por el repunte energético ligado a la guerra en Oriente Próximo |
 | 16 sep 2026 | **2,50 %** | Segunda subida (decisión del 10 sep); sin cambios el 29 de octubre |
 | **23 dic 2026** | **2,75 %** | Tercera subida (decisión del 17 de diciembre) |
 
-Contexto: la subida de la energía desde marzo de 2026 llevó la inflación española a niveles cercanos al 5 % en otoño (4,9 % en octubre y 4,0 % en noviembre, según el INE). Algunos servicios de estudios contemplan alguna subida más en 2027. Son previsiones, no hechos.
+Contexto: la subida de la energía desde marzo de 2026 llevó la inflación española a niveles cercanos al 5 % en otoño (4,9 % en octubre y 4,0 % en noviembre, según el INE). Según CaixaBank Research, los mercados esperan una subida más, hasta el 3,00 %, a mediados de 2027. Son previsiones, no hechos.
 
 ## 5. Cuentas remuneradas y depósitos
 
@@ -111,7 +111,7 @@ Contexto: la subida de la energía desde marzo de 2026 llevó la inflación espa
 
 Las cifras cambian cada semana; tómalas como **orientación con fecha**:
 
-- **Tipo medio real de los nuevos depósitos a plazo de los hogares en España:** **2,35 %** en **octubre de 2026** (2,39 % hasta un año), según la estadística de tipos del Banco de España recogida en prensa. Es lo que de verdad cobra la media. Las ofertas de los comparadores son el escaparate, no la norma.
+- **Tipo medio real de los nuevos depósitos a plazo de los hogares en España:** **2,35 %** en **octubre de 2026** (2,26 % en septiembre; 2,39 % hasta un año), según la estadística de tipos del Banco de España recogida en prensa. Es lo que de verdad cobra la media. Las ofertas de los comparadores son el escaparate, no la norma.
 - **Mejores depósitos a 12 meses en comparadores** (9–21 de diciembre de 2026): entre el **3 % y el 3,9 % TAE**. Los tipos más altos suelen venir de **bancos de otros países de la UE** (Lituania, Letonia, Malta...) distribuidos mediante plataformas. Esos depósitos están cubiertos por el **fondo de garantía de su país** (también hasta 100.000 €), no por el español.
 - **Cuentas remuneradas:** de forma habitual, entre el **2 % y el 3,5 % TAE** en ofertas destacadas, casi siempre **con condiciones**: solo para clientes nuevos, solo durante 12 meses, con un tope de saldo (por ejemplo, 5.000 o 20.000 €) o con la condición de domiciliar la nómina. Los grandes bancos tradicionales pagan a menudo un 0 % en la cuenta corriente.
 
@@ -147,7 +147,7 @@ Las **Letras del Tesoro** son deuda pública a corto plazo: **3, 6, 9 y 12 meses
 | 9 meses | 9 dic 2026 | **2,987 %** | n. d. | 2,946 % (nov) |
 | 12 meses | 1 dic 2026 | **3,096 %** | 3,071 % | 3,068 % (nov) |
 
-Son las cotas más altas desde 2024: la Letra a 12 meses marca su máximo desde julio de 2024 y la de 9 meses, desde septiembre de 2024. Fuentes: prensa financiera que reproduce los resultados oficiales del Tesoro y el Banco de España. Comprueba siempre la resolución oficial en tesoro.es o en el BOE.
+Son las cotas más altas desde 2024: la Letra a 12 meses marca su máximo desde julio de 2024 y la de 9 meses, desde septiembre de 2024. Fuentes: prensa financiera que reproduce los resultados oficiales del Tesoro y el Banco de España (los de la subasta del 1 de diciembre se publicaron en el BOE del 14 de diciembre). Comprueba siempre la resolución oficial en tesoro.es o en el BOE.
 
 ### 6.3 Cómo comprarlas
 

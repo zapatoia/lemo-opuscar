@@ -60,3 +60,32 @@ Revisión: 21 de diciembre de 2026. Límite importante: el cupo de búsquedas we
 | Costes de los roboadvisors (Indexa, MyInvestor, Finizens, inbestMe) | No verificable (ya marcados como orientativos; se añade que no se contrastaron con las webs oficiales) | Finect, Rankia |
 
 **Resumen:** 54 afirmaciones revisadas: 35 correctas, 4 corregidas (contando las dos marcadas como "OK;" con un cambio), 7 suavizadas, 5 no verificables (una de ellas también suavizada) y 3 eliminadas. Todas las cuentas cuadran; solo se ha aclarado el método de capitalización. Además, se quitaron las notas en primera persona ("no he podido…"). El registro ya era de tú, y el capítulo no recomendaba ningún producto como "el mejor". El texto pasó de 5.286 a unas 5.370 palabras.
+
+## Verificación online (21-12-2026)
+
+Segunda ronda con búsqueda web (14 búsquedas; solo fragmentos de resultados, sin abrir las páginas). Se ha intentado contrastar cada dato en dos fuentes; cuando solo hubo una, se indica.
+
+| Afirmación | Resultado | Fuente |
+|---|---|---|
+| RDL 26/2026 (29-9-2026) no convalidado el 2-10-2026 | Confirmado; precisada la fecha del decreto | Pérez-Llorca; fiscal-impuestos.com; Diario de León |
+| Financia Europa reintroducida en el RDL 29/2026 | Confirmado: RDL 29/2026, de 6 de octubre, en vigor el 8-10; crea la cuenta y el seguro (SIALP) Financia Europa | Cuatrecasas; PwC; AEAT (novedades normativas 2026) |
+| RDL 29/2026 convalidado "por un margen mínimo" por la Diputación Permanente | Corregido: convalidado el 12-11-2026 (BOE 13-11). El 35–34 de la prensa corresponde al RDL 28/2026, que se derogó; se quita "por un margen mínimo" | Pérez-Llorca; Tirant Prime; Iustel |
+| Elecciones del 29 de noviembre | No confirmado (sí la disolución de las Cortes el 6-10-2026); se quita la fecha de las elecciones | Primera Lectura |
+| Límite de 150.000 € | Confirmado y precisado: aportaciones pendientes de recuperar, no anual | Finect; varias guías (Rankia, HelpMyCash) |
+| Exención de unos 10.000 € a partir de 5 años | Confirmado y precisado: 10.000 € de ganancia exenta en total por contribuyente; en la modalidad de reinversión, exclusión parcial (≈ 20 %) desde el quinto año | Roams; Supercontable; guías citadas en la búsqueda (el 20 % de una sola fuente: se atribuye) |
+| No se puede contratar: faltan la orden ministerial y el registro de la CNMV | Confirmado lo de las órdenes ministeriales; el registro de fondos de la CNMV no se confirmó y se quita | Cuatrecasas; Finect |
+| Ley española de DAC8 decayó con la disolución | Confirmado (fuente única especializada, coherente con la disolución del 6-10) | Primera Lectura; Criptoinforme |
+| Expediente de infracción INFR(2026)0060 por DAC8 | Confirmado y restaurado: emplazamiento en febrero de 2026, dictamen motivado el 19-11-2026 | KPMG; Blockchain Reporter; fiscal-impuestos.com |
+| Modelo 175 | Sin buscar (se mantiene eliminado) | — |
+| Acciones españolas en bróker extranjero en el 720 | Precisado: la AEAT usa el lugar de depósito, no el emisor; se mantiene "confírmalo" (no hay fuente oficial expresa para el caso español) | FAQ del modelo 720 de la AEAT; OCU |
+| CNMV: 458 chiringuitos en 2025 | Restaurado con atribución (memoria 2025 según la prensa; fuente única) | Ara (mayo de 2026) |
+| SPIVA: 71 % de los fondos globales en EUR por detrás en 2025 | Confirmado | S&P DJI, SPIVA Europe Year-End 2025 |
+| Yearbook 2026: 6,6 % real acciones, 1,6 % bonos | Parcialmente confirmado (6,6 % y 1,6 % aparecen; 0,5 % de letras no encontrado); se mantiene atribuido a UBS | UBS; WealthBriefing / Family Wealth Report |
+| Zona euro 3,7 % en noviembre de 2026; energía +18,1 % | Confirmado (octubre 4,0 %); se restaura el +18,1 % | Eurostat (avance del 1-12-2026) vía dhnet.be, gmk.center, investinglive |
+| Indexa: ≈ 0,53 % en 2026 y rebaja en 2027 | Confirmado (0,530 % en 2026; rebaja de unos 0,005 puntos desde el 1-1-2027) | Finect; Roams; Demócrata |
+| Indexa: mínimo de 500 € | No verificado en esta ronda (se mantiene) | — |
+| MyInvestor: 0,15 % gestión + 0,15 % custodia + fondos; desde 150 € | Confirmado en la web oficial; afinado a 0,41–0,45 % | MyInvestor; Finect |
+| Finizens: ≈ 0,6 % al inicio; −0,02 puntos al año | Confirmado (gestión ≈ 0,41 % el primer año + custodia 0,12 % + fondos) | Finect; HelpMyCash; guía de Goodreads |
+| inbestMe ≈ 0,3–0,8 % | No confirmado con precisión (fuentes contradictorias); se mantiene como orientativo | Financer; Finantres; Sincomisiones |
+| Renta variable global 2000–2024 ≈ 3,5 % real (Cambridge); MSCI World EUR ≈ 6,7 %; Curvo 8,4 %; fondos activos 1,2–2 % | Sin buscar (cupo); se mantiene la redacción suavizada | — |
+| Sentencia del TSJ de Madrid (2026) | Sin buscar; se mantiene eliminada | — |

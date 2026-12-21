@@ -7,7 +7,7 @@
 > - Cada tarifa tiene dos mitades: una **estatal**, igual en toda España, y una **autonómica**, que depende de la comunidad donde hayas vivido más días del año. País Vasco y Navarra tienen su propio IRPF.
 > - Con un único pagador **no estás obligado a declarar si ganas menos de 22.000 € brutos**, y el límite baja a **15.876 €** si tienes un segundo pagador que te paga más de 1.500 € (cifras vigentes para la renta 2025 y 2026). Si en el año has trabajado y has cobrado el paro, el SEPE cuenta como segundo pagador. Aunque no estés obligado, declarar puede darte devolución.
 > - Quien cobra el **salario mínimo** no paga IRPF gracias a una deducción específica: hasta **590,89 €** en 2026 y hasta **1.033,58 €** desde 2027.
-> - La **Renta 2026** se presenta en 2027. Según el calendario que ha difundido la prensa, la campaña irá del **6 de abril al 30 de junio de 2027**. Las fechas oficiales llegan con la orden del modelo 100: confírmalas en la Agencia Tributaria.
+> - La **Renta 2026** se presenta en 2027. Según el calendario del contribuyente que la Agencia Tributaria difundió a mediados de diciembre de 2026, la campaña irá del **6 de abril al 30 de junio de 2027**.
 > - **No confirmes el borrador sin revisarlo.** Suelen faltar deducciones autonómicas, el alquiler antiguo, los donativos o la situación familiar.
 
 *Convención del capítulo: «2026» significa ejercicio 2026, es decir, la renta que se declara en la primavera de 2027. Cada cifra lleva su año entre paréntesis. Cuando un dato de 2027 aún no está aprobado, se da el de 2026 y se avisa.*
@@ -52,7 +52,7 @@ A esto se suma la escala de tu comunidad. En las comunidades que replican la est
 
 Cada comunidad aprueba su propia mitad. Se te aplica la de la comunidad donde tuviste tu **residencia habitual**, es decir, donde pasaste más días del año (normalmente, más de 183). Suele coincidir con donde estás empadronado, pero el padrón por sí solo no basta.
 
-**Comunidad de Madrid (2025; sin cambios conocidos para 2026)**. Es la escala más baja de España. Madrid ha anunciado una nueva bajada de los tipos para 2027, pero a cierre de esta edición no consta aprobada en el BOCM. Compruébalo antes de usarla.
+**Comunidad de Madrid (2025; sin cambios conocidos para 2026)**. Es la escala más baja de España. Para 2027, el Gobierno regional ha anunciado una rebaja de medio punto en todos los tramos (del 8,5 % al 8 % el primero y del 20,5 % al 20 % el último), que se notaría en la declaración de 2028. A cierre de esta edición no consta publicada en el BOCM: compruébalo antes de usarla.
 
 | Hasta | Tipo autonómico |
 |---|---|
@@ -62,7 +62,7 @@ Cada comunidad aprueba su propia mitad. Se te aplica la de la comunidad donde tu
 | 57.320,40 € | 17,4 % |
 | Más | 20,5 % |
 
-Tipo marginal máximo total: 24,5 + 20,5 = **45 %**. Madrid aplica además un **mínimo personal autonómico** más alto que el estatal: 5.956,65 € (según el manual de la AEAT para la renta 2025).
+Tipo marginal máximo total: 24,5 + 20,5 = **45 %**. Madrid aplica además un **mínimo personal autonómico** más alto que el estatal: 5.956,65 € (cifra vigente desde 2024, según la propia Comunidad y el manual de la AEAT).
 
 **Cataluña (desde 2025, Decreto-ley catalán 5/2025; sin cambios conocidos para 2026)**. La escala pasó de 9 a 8 tramos y rebajó los primeros.
 
@@ -77,7 +77,7 @@ Tipo marginal máximo total: 24,5 + 20,5 = **45 %**. Madrid aplica además un **
 | 175.000 € | 24,5 % |
 | Más | 25,5 % |
 
-Tipo máximo total: **50 %**. Cataluña aplica un mínimo personal autonómico más alto, de 6.105 €, a quienes tienen una base imponible total de hasta 12.450 €. Es una regla catalana de hace años, pero el importe no se ha podido contrastar para 2026: compruébalo en el manual de la AEAT.
+Tipo máximo total: **50 %**. Cataluña aplica el mínimo personal general de 5.550 €. El mínimo más alto de 6.105 € para rentas bajas que aprobó en 2020 lo anuló el Tribunal Constitucional (STC 186/2021): si lo ves citado en alguna web, está desfasado.
 
 **Andalucía (2025; escala vigente en 2026 salvo cambio retroactivo)**
 
@@ -89,11 +89,11 @@ Tipo máximo total: **50 %**. Cataluña aplica un mínimo personal autonómico m
 | 60.000 € | 18,5 % |
 | Más | 22,5 % |
 
-Tipo máximo total: **47 %**. *Atención:* según la prensa, el proyecto de Presupuestos andaluces para 2027 incluye una rebaja de 0,25 puntos en los cuatro primeros tramos con efectos desde el 1 de enero de 2026. A cierre de esta edición no consta aprobada. Si se aprueba con esa fecha, se aplicará ya en la Renta 2026 (los tipos quedarían en 9,25 %, 11,75 %, 14,75 % y 18,25 %). Los ejemplos de este capítulo usan la escala de la tabla.
+Tipo máximo total: **47 %**. *Atención:* el proyecto de Presupuestos andaluces para 2027 incluye una rebaja de 0,25 puntos en los cuatro primeros tramos, con efectos desde el 1 de enero de 2026 según el anteproyecto. A principios de diciembre de 2026 seguía en tramitación en el Parlamento. Si se aprueba con esa fecha, se aplicará ya en la Renta 2026 (los tipos quedarían en 9,25 %, 11,75 %, 14,75 % y 18,25 %). Los ejemplos de este capítulo usan la escala de la tabla.
 
 **Comunitat Valenciana (2026, Ley valenciana 5/2026, de 31 de julio)**. Según los despachos y la prensa especializada, mantiene los 11 tramos de 2025 con tipos algo más bajos y fija otra rebaja para 2027.
 
-| Hasta | 2025 | 2026 (a confirmar) | 2027 (según la ley) |
+| Hasta | 2025 | 2026 | 2027 |
 |---|---|---|---|
 | 12.000 € | 9 % | 8,8 % | 8,7 % |
 | 22.000 € | 12 % | 11,7 % | 11,6 % |
@@ -107,9 +107,9 @@ Tipo máximo total: **47 %**. *Atención:* según la prensa, el proyecto de Pres
 | 200.000 € | 28,5 % | 28,35 % | 28,25 % |
 | Más | 29,5 % | 29,35 % | 29,25 % |
 
-La columna de 2025 es la escala vigente hasta ahora. Los tipos de 2026 proceden de despachos y prensa especializada (Garrigues da el rango 8,8–29,35 %) y los de 2027, del texto de la ley publicado en el BOE. En esta edición no se ha podido cotejar la tabla tramo a tramo con el DOGV: antes de hacer tus cuentas, compruébala en el manual de la AEAT de la Renta 2026. Con la escala de 2026, el tipo máximo total queda en **53,85 %** (54 % en 2025), el más alto de España.
+La Ley 5/2026 se publicó en el DOGV el 10 de agosto de 2026. La escala de 2026 (art. 18) se aplica con efectos desde el 1 de enero de 2026, así que ya cuenta en la Renta 2026; la de 2027 está en una disposición transitoria de la misma ley. Las cifras coinciden en varias fuentes especializadas, aunque esta edición no ha podido leer el DOGV directamente. Con la escala de 2026, el tipo total va del **18,3 %** al **53,85 %** (54 % en 2025), el máximo más alto de España.
 
-**Galicia (2025; sin cambios conocidos para 2026)**
+**Galicia (2025; posible rebaja con efectos en 2026)**
 
 | Hasta | Tipo autonómico |
 |---|---|
@@ -119,7 +119,7 @@ La columna de 2025 es la escala vigente hasta ahora. Los tipos de 2026 proceden 
 | 60.000 € | 18,4 % |
 | Más | 22,5 % |
 
-Tipo máximo total: **47 %**.
+Tipo máximo total: **47 %**. *Atención:* el proyecto de Presupuestos gallegos para 2027, aprobado por la Xunta en octubre de 2026, rebaja 0,25 puntos los cuatro primeros tramos (el primero, del 9 % al 8,75 %) con efectos sobre todo 2026. A cierre de esta edición sigue en el Parlamento. Si se aprueba así, se aplicará en la Renta 2026; los ejemplos usan la escala de la tabla.
 
 **El resto de comunidades de régimen común** (Aragón, Asturias, Baleares, Canarias, Cantabria, Castilla-La Mancha, Castilla y León, Extremadura, La Rioja, Murcia) tienen escalas propias. Sus tipos máximos totales van, aproximadamente, del 46 % al 50 %. Las tablas exactas están en el manual práctico de la AEAT, en el capítulo «Gravamen autonómico»; esta edición no las reproduce.
 
@@ -158,7 +158,7 @@ Clave práctica: las **pérdidas** al vender un fondo o unas acciones se compens
 
 El mínimo no se resta de tus ingresos: se aplica la escala sobre él y esa cuota se descuenta. En la práctica, los primeros 5.550 € te ahorran el impuesto al tipo del primer tramo.
 
-**Mínimos autonómicos distintos.** Varias comunidades suben sus mínimos para calcular la cuota autonómica. La Comunidad de Madrid tiene un mínimo del contribuyente de 5.956,65 € (renta 2025). Baleares, Cataluña (solo para rentas bajas), La Rioja y otras también los modifican. El manual de la AEAT los recoge en «Mínimo autonómico personal y familiar».
+**Mínimos autonómicos distintos.** Varias comunidades suben sus mínimos para calcular la cuota autonómica. La Comunidad de Madrid tiene un mínimo del contribuyente de 5.956,65 € (cifra vigente desde 2024). Baleares, La Rioja y otras también los modifican (Cataluña, no: su mínimo propio para rentas bajas fue anulado en 2021). El manual de la AEAT los recoge en «Mínimo autonómico personal y familiar».
 
 ### 3.2 Gastos deducibles del trabajo (2026)
 
@@ -187,7 +187,7 @@ Los tramos encajan: a 17.673,52 € las dos fórmulas dan 2.364,34 €, y a 19.7
   - **590,89 − 0,20 × (rendimientos − 17.094)** entre 17.094 € y 20.048,45 €.
   - No puede superar la cuota que corresponde a esos rendimientos.
   - *Comprobación propia:* un SMI de 17.094 € en 2026 genera exactamente 590,89 € de cuota (ver ejemplo 1). La deducción lo deja en cero.
-- **2027.** El Real Decreto 1013/2026 sube el SMI a **1.286 € × 14 = 18.004 €**. El Real Decreto-ley 38/2026, convalidado el 26 de noviembre de 2026, sube la deducción a **1.033,58 €** hasta 18.004 € y la reduce de forma progresiva por encima de esa cifra. Si se mantiene el ritmo de 2026 (0,20 € por cada euro de más), desaparecería en torno a los **23.172 €**; comprueba el coeficiente exacto en el BOE. Los 1.033,58 € coinciden con la cuota que generaría un SMI de 18.004 € con una cotización del 6,52 % (la del MEI sube en 2027). También ajusta las retenciones para que el SMI no sufra retención en nómina.
+- **2027.** El Real Decreto 1013/2026 sube el SMI a **1.286 € × 14 = 18.004 €**. El Real Decreto-ley 38/2026, convalidado el 26 de noviembre de 2026, sube la deducción a **1.033,58 €** hasta 18.004 € y la reduce de forma progresiva hasta desaparecer en **23.171,89 €** (lo que equivale a restar 0,20 € por cada euro de más, como en 2026). Los cambios en el IRPF tienen efectos desde el 1 de enero de 2027. Los 1.033,58 € coinciden con la cuota que generaría un SMI de 18.004 € con una cotización del 6,52 % (la del MEI sube en 2027). También ajusta las retenciones para que el SMI no sufra retención en nómina.
 - **Ojo:** esta deducción tiene su propia casilla en la declaración. En algunos borradores no aparecía aplicada: compruébalo.
 
 ## 5. ¿Estoy obligado a declarar? (límites para las rentas 2025 y 2026)
@@ -201,7 +201,7 @@ No tienes que declarar si **todos** tus ingresos están dentro de estos límites
 - **Rentas inmobiliarias imputadas** (segunda vivienda vacía), letras del Tesoro y subvenciones para vivienda protegida: hasta **1.000 €** en total.
 - Nunca declara quien solo tiene rentas que en conjunto no pasan de **1.000 €** y pérdidas patrimoniales de menos de 500 €.
 
-**El paro y los dos pagadores.** La prestación por desempleo es rendimiento del trabajo y el SEPE es un pagador más. Si en el mismo año has trabajado y has cobrado el paro, y el pagador que menos te ha pagado supera los 1.500 €, tu límite es de **15.876 €**, no de 22.000 €. Además, el SEPE suele retener poco, así que es habitual que la declaración salga a pagar. Quien cobra el **subsidio** por desempleo debe mirar también las reglas específicas: la reforma de 2024 introdujo una obligación de declarar para sus perceptores que luego se ha matizado. Consulta en la AEAT la regla vigente para la Renta 2026.
+**El paro y los dos pagadores.** La prestación por desempleo es rendimiento del trabajo y el SEPE es un pagador más. Si en el mismo año has trabajado y has cobrado el paro, y el pagador que menos te ha pagado supera los 1.500 €, tu límite es de **15.876 €**, no de 22.000 €. Además, el SEPE suele retener poco, así que es habitual que la declaración salga a pagar. ¿Y quien cobra el **subsidio**? La reforma de 2024 obligaba a declarar a todos los perceptores de prestaciones y subsidios por desempleo, pero el Real Decreto-ley 3/2026 suprimió esa obligación desde la Renta 2025. Ahora rigen para ellos los mismos límites generales que para cualquiera.
 
 **En la práctica, siempre deben declarar**, sea cual sea su renta: los **autónomos** (salvo ingresos mínimos), los perceptores del **Ingreso Mínimo Vital** y quienes quieran aplicarse la deducción por vivienda habitual del régimen transitorio, la de doble imposición internacional o reducir la base con aportaciones a planes de pensiones.
 
@@ -221,7 +221,7 @@ No tienes que declarar si **todos** tus ingresos están dentro de estos límites
   - **40 %** por reducir un 30 % el consumo de energía no renovable o mejorar a clase A o B (base máxima de 7.500 €/año);
   - **60 %** por obras en un **edificio** residencial (base máxima de 5.000 €/año, 15.000 € acumulados).
 
-  Las bases máximas son las que fija la Ley del IRPF (disposición adicional 50.ª). Los plazos se han prorrogado varias veces. Según la información disponible, las dos primeras cubren obras con certificado expedido antes del **1 de enero de 2027** y la de edificios llega **hasta el 31 de diciembre de 2027**, pero esta edición no ha podido confirmar la última prórroga: antes de contratar la obra, comprueba las fechas en la AEAT.
+  Las bases máximas son las que fija la Ley del IRPF (disposición adicional 50.ª). Los plazos se han prorrogado varias veces, la última con el Real Decreto-ley 16/2025. En vivienda, las dos primeras exigen que el certificado posterior a la obra se expida antes del **1 de enero de 2027**: si la obra no está terminada y certificada en 2026, a día de hoy pierdes la deducción. La de edificios llega a las cantidades pagadas **hasta el 31 de diciembre de 2027**. Si hubiera una nueva prórroga, la verás en la web de la AEAT.
 
 **Autonómicas: la parte que más se olvida.** Cada comunidad tiene su lista: alquiler de vivienda habitual para **jóvenes** (normalmente menores de 35 años), nacimiento o adopción, gastos de guardería, gastos educativos, cuidado de mayores, compra de libros de texto, inversión en empresas nuevas, etc. Las de **alquiler joven** suelen ser del 10–30 % de la renta pagada, con topes de unos cientos de euros (más de 1.000 € en Madrid, una de las más generosas), y casi siempre exigen no superar cierta base imponible y haber depositado la fianza. Los importes exactos de 2026 cambian cada año: consulta el «Manual práctico de Renta. Parte 2. Deducciones autonómicas» de la AEAT o la web de tu comunidad. **El borrador casi nunca las incluye solo.**
 
@@ -244,7 +244,7 @@ Supuestos de los tres ejemplos: soltero o soltera, menor de 65 años, sin hijos,
 1. Seguridad Social (6,5 %): 1.111,11 €. Rendimiento neto previo: 15.982,89 €.
 2. Reducción del trabajo (tramo 2): 7.302 − 1,75 × (15.982,89 − 14.852) = **5.322,94 €**.
 3. Base liquidable: 15.982,89 − 2.000 − 5.322,94 = **8.659,95 €**.
-4. Cuota estatal: (8.659,95 − 5.550) × 9,5 % = 295,45 €. Con una cuota autonómica igual (por ejemplo, Andalucía, cuyo primer tramo es también del 9,5 %, con el mínimo general): 295,45 €. **Total: 590,89 €.** En comunidades con tipos o mínimos más favorables sale menos: unos 525 € en Madrid y unos 538 € en Cataluña, por su mínimo de 6.105 € para rentas bajas.
+4. Cuota estatal: (8.659,95 − 5.550) × 9,5 % = 295,45 €. Cuota autonómica en Cataluña o Andalucía, cuyo primer tramo es también del 9,5 %: otros 295,45 €. **Total: 590,89 €.** En Cataluña sale lo mismo. En comunidades con tipos o mínimos más favorables sale menos: unos 525 € en Madrid y unos 569 € en la Comunitat Valenciana.
 5. Deducción SMI 2026: hasta 590,89 €, sin superar la cuota. **IRPF final: 0 €** en cualquier comunidad de régimen común.
 
 ### Ejemplo 2. 25.000 € brutos
@@ -261,7 +261,7 @@ Supuestos de los tres ejemplos: soltero o soltera, menor de 65 años, sin hijos,
 | C. Valenciana (escala 2026) | 1.664,47 € | ≈ 3.426 € | 13,7 % |
 | Galicia | 1.656,53 € | ≈ 3.418 € | 13,7 % |
 
-La fila valenciana usa la escala de 2026 pendiente de confirmar. Con la de 2025, el total sería de unos 3.467 €.
+En la Comunitat Valenciana, la rebaja de 2026 supone unos 41 € menos que con la escala de 2025 (3.467 €).
 
 Neto anual aproximado en Madrid: 25.000 − 1.625 − 3.298 ≈ **20.077 €** (≈ 1.434 €/mes en 14 pagas).
 
@@ -279,14 +279,14 @@ Neto anual aproximado en Madrid: 25.000 − 1.625 − 3.298 ≈ **20.077 €** (
 | C. Valenciana (2026) | 3.775,60 € | ≈ 7.648 € | 19,1 % |
 | Galicia | 3.753,26 € | ≈ 7.626 € | 19,1 % |
 
-Con la escala valenciana de 2025, el total sería de unos 7.748 €. Con el mismo sueldo de 40.000 €, vivir en Cataluña en lugar de Madrid supone unos **730 € más de IRPF al año**. Fíjate también en la diferencia entre el **tipo medio** (≈ 18–20 % del bruto) y el **tipo marginal** (18,5 % estatal + 17,4 % en Madrid o 19 % en Cataluña ≈ 36–37,5 %): el marginal solo afecta al último euro.
+En la Comunitat Valenciana, la rebaja de 2026 ahorra unos 100 € frente a la escala de 2025 (7.748 €). Con el mismo sueldo de 40.000 €, vivir en Cataluña en lugar de Madrid supone unos **730 € más de IRPF al año**. Fíjate también en la diferencia entre el **tipo medio** (≈ 18–20 % del bruto) y el **tipo marginal** (18,5 % estatal + 17,4 % en Madrid o 19 % en Cataluña ≈ 36–37,5 %): el marginal solo afecta al último euro.
 
 **Cómo usar esto con tu caso:** si tienes un hijo, el mínimo sube en 2.400 € (más 2.800 € si es menor de 3 años). Como el mínimo se grava al tipo del primer tramo (en torno al 19 % sumando Estado y comunidad), eso son unos 450–1.000 € menos de cuota. Si los dos progenitores declaran por separado, cada uno aplica la mitad. Una aportación de 1.500 € a un plan de pensiones con un sueldo de 40.000 € ahorra en torno a 500–560 € este año, pero tributará cuando la rescates.
 
 ## 9. La campaña de la renta: calendario
 
 - **Renta 2025 (presentada en 2026), ya cerrada:** del 8 de abril al 30 de junio de 2026. Las declaraciones a pagar con domiciliación, hasta el 25 de junio.
-- **Renta 2026 (se presenta en 2027):** según el calendario que ha difundido la prensa, **del martes 6 de abril al miércoles 30 de junio de 2027** por internet. Por la experiencia de otros años, la atención telefónica empezaría hacia mayo y la presencial a principios de junio. La domiciliación de pagos suele acabar cinco días antes del final: previsiblemente, el viernes 25 de junio. **Son fechas provisionales: confírmalas en la sede de la AEAT cuando se publique la orden del modelo 100.**
+- **Renta 2026 (se presenta en 2027):** según el calendario del contribuyente para 2027, **del martes 6 de abril al miércoles 30 de junio de 2027** por internet. La cita para que te la hagan por teléfono se pide desde el 29 de abril (atención desde el 5 de mayo) y la cita presencial desde el 27 de mayo (atención desde el 1 de junio). La domiciliación de pagos suele acabar cinco días antes del final: previsiblemente, el viernes 25 de junio. **Confírmalo en la sede de la AEAT: las fechas definitivas las fija la orden del modelo 100.**
 - Si la declaración sale a pagar, puedes **fraccionar en dos plazos sin intereses**: el 60 % al presentarla y el 40 % a principios de noviembre.
 - Si sale a devolver, Hacienda tiene hasta el **31 de diciembre** para devolverte sin intereses. Las sencillas suelen llegar en días o semanas.
 
@@ -321,7 +321,7 @@ Si después de presentar descubres un error: si te perjudica, **rectifica tu aut
 
 ## Fuentes
 
-Consultadas mediante búsqueda web el 21 de diciembre de 2026. No se han podido abrir directamente las páginas de la AEAT ni del BOE desde este entorno: las cifras se han contrastado entre los extractos de búsqueda de esas webs oficiales y la prensa o los despachos especializados. Las tablas autonómicas exactas deben cotejarse en el manual práctico de la AEAT antes de publicar. En la revisión posterior (21/12/2026) se recalcularon todos los ejemplos, pero no hubo acceso a la web: las cifras de 2026 y 2027 marcadas como pendientes siguen sin confirmar con fuente oficial (ver factcheck-01.md).
+Consultadas mediante búsqueda web el 21 de diciembre de 2026. No se han podido abrir directamente las páginas de la AEAT ni del BOE desde este entorno: las cifras se han contrastado entre los extractos de búsqueda de esas webs oficiales y la prensa o los despachos especializados. Las tablas autonómicas exactas deben cotejarse en el manual práctico de la AEAT antes de publicar. En la revisión posterior (21/12/2026) se recalcularon todos los ejemplos y se contrastaron de nuevo, mediante búsqueda, la escala valenciana, el mínimo catalán, las rebajas andaluza, gallega y madrileña, el calendario, la deducción del SMI, la obligación de declarar de los parados y la deducción por eficiencia energética (detalle en factcheck-01.md).
 
 - AEAT, Manual práctico Renta 2025. Gravamen autonómico (Madrid, Andalucía, Galicia): https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico.html
 - AEAT, Comunidad de Madrid, escala 2025: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-madrid.html
@@ -346,4 +346,13 @@ Consultadas mediante búsqueda web el 21 de diciembre de 2026. No se han podido 
 - RRHH Digital, la campaña de la Renta 2026 arrancará el 6 de abril: https://www.rrhhdigital.com/secciones/actualidad/806845/la-campana-de-la-renta-2026-arrancara-el-6-de-abril-y-durara-86-dias/
 - AEAT, deducciones por obras de mejora de la eficiencia energética: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deducciones-obras-mejora-eficiencia-energetica-viviendas.html
 - AEAT, Manual práctico Renta 2025. Parte 2. Deducciones autonómicas: https://sede.agenciatributaria.gob.es/Sede/Ayuda/25Manual/100/deducciones-autonomicas.html
+- STC 186/2021, que anula el mínimo personal catalán de 6.105 €, BOE-A-2021-19515: https://boe.es/boe/dias/2021/11/25/pdfs/BOE-A-2021-19515.pdf
+- AEAT, RDL 3/2026 (supresión de la obligación de declarar de los perceptores de desempleo): https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/febrero/9/medidas-materia-tributacion.html
+- AEAT, RDL 38/2026, medidas para que el SMI de 2027 no tribute: https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/18/medidas-fiscales-evitar-tributacion-salario-fisicas.html
+- Ministerio de Hacienda, deducción SMI 2026 (RDL 5/2026): https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260217-NP-CM-SMI-DEDUCCION-2026.aspx
+- Comunidad de Madrid, anuncio de la rebaja de medio punto para 2027: https://www.comunidad.madrid/notas-prensa/2026/01/26/diaz-ayuso-anuncia-nueva-rebaja-medio-punto-irpf-ahorrara-otros-500-millones-madrilenos
+- Merca2, rebaja andaluza en tramitación (7/12/2026): https://www.merca2.es/2026/12/07/rebajas-fiscales-autonomos-irpf-2-2567863/
+- Merca2, rebaja gallega en el proyecto de presupuestos 2027 (16/10/2026): https://www.merca2.es/2026/10/16/rebaja-irpf-galicia-autonomos-2475234/
+- Elderecho.com, calendario de la campaña de la Renta 2026: https://elderecho.com/hacienda-adelanta-al-6-de-abril-el-inicio-de-la-campana-de-la-renta-que-se-extendera-hasta-el-30-de-junio
+- Guiafiscal, escala valenciana 2026: https://guiafiscal.es/irpf/valencia/
 - Ley 35/2006 del IRPF (texto consolidado, arts. 19, 20, 57–61, 63, 65, 66, 74, 76): https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764

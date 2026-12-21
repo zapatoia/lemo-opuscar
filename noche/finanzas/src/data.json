@@ -319,7 +319,25 @@
    "cataluna": {
     "nombre": "Cataluña",
     "pct": 10,
-    "nota": "En Cataluña el 10 % es el tipo general; las viviendas más caras pagan más y hay un 5 % para jóvenes que cumplan requisitos de edad y renta."
+    "nota": "Cataluña aplica una escala por tramos: 10 % hasta 600.000 €, 11 % hasta 900.000 €, 12 % hasta 1,5 millones y 13 % por encima; 5 % para jóvenes con requisitos de edad y renta.",
+    "escala": [
+     [
+      600000,
+      10
+     ],
+     [
+      900000,
+      11
+     ],
+     [
+      1500000,
+      12
+     ],
+     [
+      null,
+      13
+     ]
+    ]
    },
    "valenciana": {
     "nombre": "Comunitat Valenciana",
@@ -329,7 +347,21 @@
    "extremadura": {
     "nombre": "Extremadura",
     "pct": 8,
-    "nota": "Extremadura aplica una escala progresiva; el 8 % es el primer tramo."
+    "nota": "Extremadura aplica una escala: 8 % hasta 360.000 €, 10 % hasta 600.000 € y 11 % por encima; 4 % para menores de 36 con requisitos.",
+    "escala": [
+     [
+      360000,
+      8
+     ],
+     [
+      600000,
+      10
+     ],
+     [
+      null,
+      11
+     ]
+    ]
    },
    "galicia": {
     "nombre": "Galicia",

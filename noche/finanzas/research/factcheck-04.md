@@ -53,3 +53,30 @@ Método: búsqueda web (el presupuesto de búsquedas compartido se agotó tras 4
 | 47 | Cédula de habitabilidad «obligatoria en Valencia» | Corregido: licencia/declaración responsable de segunda ocupación | Normativa valenciana |
 
 JSON: `itp_by_ccaa` y `ajd_by_ccaa` sin cambios de valores (tipos generales verificados o suavizados en notas); notas actualizadas. Ajustados además gastos de notaría/registro, añadido Euríbor octubre y nota sobre IRAV.
+
+## Verificación online (21-12-2026)
+
+Ronda con 15 búsquedas web (solo fragmentos de resultados; sin abrir páginas). Revisadas las filas «No verificable» y «Suavizado».
+
+| Afirmación | Resultado | Fuente |
+|---|---|---|
+| #4 Euríbor feb. 2026 = 2,221 % | Confirmado; restaurada la cifra exacta | Forbes (cita BdE), euribor.com.es (media oficial 20/20) |
+| #4 Euríbor jun. 2026 = 2,798 % | Confirmado; restaurada la cifra exacta | AHE índices junio 2026, Finect («confirmado por BdE»), OCU |
+| #6 BCE subió tipos en 2026 | Confirmado: tres subidas en 2026; la última, +25 pb el 17/12/2026, depósito 2,75 %, OPF 2,90 % desde 23/12. Fechas de jun./sep. no confirmadas, no se citan | BdE mp261217.pdf, CaixaBank Research, Investinglive |
+| #7 Dic. 2026 provisional | Precisado a aprox. 3,31–3,32 % (mediados de mes); sigue sin dato oficial | euribor.com.es (3,314 % con 9/23 sesiones; 3,317 % el 11/12), Merca2 (3,339 % el 7/12) |
+| #10 INE oct. 2026: 3,03 %, 64,2 % fijo, 3,07 % | Confirmado (provisional); añadido 2,96 % variable y 41.626 hipotecas (−19,6 %) | euribor.com.es 18/12/2026, Brainsre (citan INE H1026) |
+| #14 ~10.000 avales ICO | Sin verificar (no buscado por límite); se mantiene suavizado | — |
+| #17 Valencia jóvenes 6 % (≤180.000 €) / 8 % | Confirmado en varias fuentes; quitado «según la prensa» (añadida renta limitada) | Rankia, Taxdown, Gibobs, InfoITP |
+| #19 Canarias AJD 0,75 % | No buscado; se mantiene suavizado | — |
+| #21 Cataluña escala ITP | Confirmado: 10 % ≤600.000 €, 11 % ≤900.000 €, 12 % ≤1,5 M€, 13 % por encima (desde 27/6/2025, DL 5/2025). RSM da cortes distintos para 12–13 % (discrepancia menor) | Taxdown, Guía Fiscal, Rankia |
+| #22 Asturias jóvenes | Añadido 4 % hasta 150.000 € / 6 % exceso (art. 32 bis, 2026), con nota «según agregadores»; edad discrepante (35/36). Escala general 9–10 % no reconfirmada | Taxdown, Inizia Inmobiliaria |
+| #22 Cantabria | Novedad: Ley 5/2026 (desde 1/5/2026) vivienda habitual 7 % ≤300.000 € y 9 % exceso; 4 % <40 años con vivienda ≤300.000 €. Tipo general 9 % sin cambios | Taxdown, Guía Fiscal |
+| #22 La Rioja | Confirmado: 4 % <40 años (3 % en municipios en despoblación) desde marzo 2025; general 7 % | Taxdown, Guía Fiscal, Fiscal-Impuestos |
+| #22 Castilla y León | 4 % <36 con valor ≤200.000 € (una guía); 0,01 % rural <10.000 hab. Suavizado «según agregadores» | Guía Fiscal, Taxdown, hipotecas.me |
+| #22 Extremadura | Escala 8/10/11 % (cortes 360.000/600.000 €) confirmada; 4 % <36 con vivienda ≤200.000 € y límite de renta (Ley 2/2026) | Guía Fiscal, Taxdown, hipotecas.me |
+| #38 IRAV nov. 2026 = 2,32 % | Sigue con una sola fuente; se mantiene suavizado | Rankia |
+| #41 Deducción alquiler Cataluña | Precisado: 10 %, máx. históricamente 300 € (600 € conjunta); manual AEAT Renta 2025 recoge hasta 1.000 € (familias numerosas/monoparentales) | AEAT manuales 2020–2025, Supercontable |
+| #43 Idealista nov. 2026: 2.981 €/m², +10,4 % | Confirmado (precio de oferta; serie recalculada desde jul. 2026) | Forbes, Housfy |
+| #44 Valencia 3.485 €/m²; alquiler 14–16 €/m² | No buscado; se mantiene suavizado | — |
+
+JSON: ningún tipo general de ITP/AJD cambia (`itp_by_ccaa` y `ajd_by_ccaa` con los mismos valores). Actualizados `euribor_12m.december_2026_provisional` (3,32 → 3,315), `euribor_12m.notes` y `itp_by_ccaa._notes`.

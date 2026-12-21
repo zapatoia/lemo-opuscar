@@ -56,3 +56,30 @@ Condiciones: el presupuesto de búsquedas web de la sesión se agotó tras la pr
 | CAIFE: RDL 26/2026 no convalidado (2-10-2026); RDL 29/2026 convalidado por la Diputación Permanente 35-34 | suavizado | Finect, Rankia (no leídos); quitada la fecha exacta de 6 de octubre y 12 de noviembre, que no se pudieron comprobar |
 | CAIFE: 150.000 € acumulados, activos europeos, exención ~10.000 € a 5 años, aún no contratable | suavizado | Mismas fuentes; coherente con el capítulo 2, pero no verificado en BOE |
 | Error típico: marginal "45-47 %" | corregido | El máximo depende de la comunidad (45 % a más del 50 %) |
+
+## Verificación online (21-12-2026)
+
+Ronda de 14 búsquedas web (solo fragmentos de resultados; no se pudo abrir ninguna página). Se ha restaurado la precisión donde al menos dos fuentes coincidían.
+
+| Afirmación | Resultado | Fuente |
+|---|---|---|
+| Pensión máxima 2027: 3.481 €/mes, 48.734 €/año | Confirmado | BOE-A-2026-26373 (RDL 46/2026); Cuestiones Laborales; CSIF; laboral-social.com |
+| Pensión máxima 2026: 3.359,60 €/mes, 47.034,40 €/año | Confirmado | Moncloa (pensiones 2026); BOE RD 39/2026; Rankia; El Cronista (las fuentes discrepan sobre si la fija el RD 39/2026 o el RD 241/2026) |
+| Convalidación del RDL 46/2026 | Sigue pendiente | CSIF (16-12: pendiente); Vozpópuli: se votaría en la Diputación Permanente (sin confirmar). No hay resultado de votación |
+| Mínima 2027 sin cónyuge 1.019 €/mes (14.266 €/año) | Confirmado (restaurado) | Demócrata; INAP/laboral-social sobre el anexo del RDL 46/2026; 14.266 / 14 = 1.019,00 |
+| Mínima 2027 con cónyuge no a cargo | Corregido: 967,30 €/mes (13.542,20 €/año) | Demócrata (importe anual); 13.542,20 / 14 |
+| Límites de ingresos complemento a mínimos 2027 (9.773 / 11.399 €) | Confirmado | Mismas fuentes que las mínimas 2027 |
+| Doble opción de base reguladora: fase 2041-2044 | Parcialmente confirmado (precisado) | Cuestiones Laborales: 2041 306/357, 2042 312/364, 2043 318/371, 2044 324/378; DT 4.ª.7 LGSS. Solo fuentes secundarias + BBVA: se mantiene aviso |
+| Jubilación activa 45/55/65/80/100 % según años de demora | Confirmado (restaurado, quitado el aviso) | UPTA (tabla del RDL 11/2024); Moncloa/Inclusión |
+| Jubilación activa: +5 puntos por año en activa | Confirmado (reintroducido) | Ministerio de Inclusión (nota de entrada en vigor, 28-3-2025) |
+| RD 416/2026: BOE 28-5, vigor 28-8-2026, cuenta propia, incentivo tras 6 meses, incompatibilidad con demora | Confirmado | BOE-A-2026-11474; Pérez-Llorca; Infocop; Andersen |
+| RD 416/2026: jornada del 33 % al 80 % e incentivo "hasta un 25 %" | No verificable | Solo El Español; se mantiene suavizado |
+| Base mínima 2026 1.424,40 € | Confirmado (restaurado) | Orden PJC/297/2026; Unión de Mutuas; Supercontable |
+| Comisiones máximas 0,85 / 1,30 / 1,50 % y 0,20 % | Sin cambios conocidos | Legaltoday y Economist & Jurist (RD 62/2018); no aparece norma posterior que los rebaje. Redacción: "no nos consta" |
+| Plan simplificado de autónomos 4.250 € (total 5.750 €) | Confirmado | Bankinter; VidaCaixa; Billeo (2026) |
+| SIALP 5.000 €/año | Confirmado | Rankia (SIALP y Financia Europa) |
+| SIALP Financia Europa (nuevo, ≈10.000 €/año) | Añadido, suavizado | Rankia (límite); Finect (existencia del SIALPFE) |
+| PIAS 8.000 € / 240.000 € | No verificable online | Ninguna fuente en los resultados; se mantiene (Ley 26/2014) |
+| CAIFE: RDL 29/2026 convalidado por la Diputación Permanente 35-34; en vigor 7-10-2026; aún no contratable | Confirmado | Finect ("recibe luz verde con el decreto de vivienda"); Cuatrecasas (Legal Flash) |
+| CAIFE: 150.000 € acumulados y exención ~10.000 € | No verificable | Ninguna fuente nueva; se mantiene suavizado |
+| Cheque por demora, OCDE PaG 2025 | No revisado | Sin búsquedas disponibles |

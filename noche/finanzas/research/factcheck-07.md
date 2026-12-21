@@ -55,3 +55,25 @@ Revisado el 21-12-2026. **Limitación importante:** el presupuesto de búsquedas
 | 49 | Plazo de 6 meses, prorrogable 6 si se pide en los 5 primeros | OK | RD 1629/1991, arts. 67-68 |
 
 Cambios de estilo: se suaviza "acabar pagando el doble" en los errores típicos y se cambia "smishing / SIM swapping" por "duplicado fraudulento de la SIM" en la sentencia. Ninguna sección se ha acortado; el capítulo pasa de unas 5.180 a unas 5.600 palabras.
+
+## Verificación online (21-12-2026)
+
+14 búsquedas web (solo fragmentos de resultados; no se pudieron abrir las páginas). Las filas sin cambio de redacción se dejan como estaban.
+
+| Afirmación | Resultado | Fuente |
+|---|---|---|
+| 1-4. RDL 44/2026: 22 % TAE, 6 % mensual en microcréditos; votación de convalidación en la Diputación Permanente el 22-12-2026 | **Sigue pendiente** (la votación aún no se ha celebrado a 21-12). Confirmados el tope del 22 % TAE, el 6 % mensual de los créditos de alto coste, el BOE del 25-11-2026, la votación prevista el 22-12 y la disolución de las Cortes por las elecciones del 29-11-2026. Se mantiene la redacción condicional | cuatrecasas.com (análisis RDL 44/2026); que.es 07-12-2026; prime.tirant.com; economistjurist.es |
+| 8. Tipo medio TEDR revolving (18,26 % julio, 18,27 % septiembre de 2026) | Sin cambios: solo otra fuente secundaria (Rankia: 18,30 % junio, 18,26 % julio, 18,22 % agosto, 18,27 % septiembre). No hay dato oficial de bde.es en los fragmentos. Se mantiene "ronda el 18 %" | rankia.com |
+| 19. Crédito público exonerable hasta 10.000 € | **Corregido/precisado.** El art. 489 TRLC sigue igual (el RDL 44/2026 no lo toca), pero según los comentarios a las SSTS 260/2026 y 264/2026 (18-02-2026) el tope es por administración acreedora, solo sobre el principal (recargos y sanciones al 100 %) y vale para todo crédito de derecho público | fieldfisher.com; economistjurist.es; noticias.juridicas.com |
+| 22. Revisión de oficio de la buena fe (STS de 18-02-2026) | **Confirmado** por comentarios jurídicos; restaurada la fecha y los números de sentencia | noticias.juridicas.com; economistjurist.es |
+| 23. Concursos 2025: 74.739 y 66.571 | Sigue sin verificar (la búsqueda no devolvió la fuente); sin cambios | — |
+| 26. Memoria de Reclamaciones 2025: 30.970, 10.856, 35 %, 6,8 M€, 39 días | **Confirmado** | bde.es (MSR2025); clientebancario.bde.es; eldebate.com |
+| 27. Autoridad del Cliente Financiero, decaída en 2026 | Parcial: confirmada la disolución de las Cortes (elecciones 29-11-2026); el decaimiento concreto solo por prensa. Se añade la fecha de las elecciones | que.es; lamoncloa.gob.es (07-2026); abogacia.es (09-2026) |
+| 35. Interior 2025: 488.426 (+5,1 %, 19,8 %), 429.677 fraudes, 383.285 víctimas (+9,3 %) | **Confirmado** (Informe de cibercriminalidad 2025, nota de 10-07-2026). El Balance del 4.º trimestre da cifras provisionales algo distintas (489.248; 430.493). El "+513 % desde 2016" no se ha verificado | interior.gob.es; lamoncloa.gob.es; estadisticasdecriminalidad.ses.mir.es |
+| 36. INCIBE 2025: 122.223 incidentes; 017 con 142.767 consultas (+44,9 %); phishing; 95.064 consultas en el 1.er semestre de 2026 | **Confirmado.** Añadidos 45.445 fraudes (+19 %), de ellos más de 25.000 de phishing. "Fraude bancario ×4 desde 2022" sin verificar | incibe.es; espanadigital.gob.es; digital.gob.es (NdP 10-08-2026); elderecho.com |
+| 37. 017 por WhatsApp (900 116 117) y Telegram (@INCIBE017) | **Confirmado** (vigente en la nota de Moncloa de julio de 2026) | incibe.es (FAQ); lamoncloa.gob.es |
+| 38. CNMV: 458 chiringuitos en 2025 | Sigue sin verificar: solo lotes de prensa (14, 21, 39, ~30, ~80). Se mantiene "cientos al año" | cnmv.es (Advertencias); bolsamania.com |
+| 40. Bloqueo de SMS alfanuméricos no registrados desde el 15-09-2026 (Orden TDF/558/2026) | **Confirmado**; restaurados la fecha y el número de la orden, más el Registro de Alias de la CNMC (Circular 1/2026) y el régimen transitorio hasta el 31-12-2026 | cnmc.es (NdP 27-03-2026); boe.es (BOE-A-2026-7043) |
+| 41. Red de deepfakes, 19 M€ | **Confirmado**, pero es de abril de 2025 (Guardia Civil y Policía Nacional, 208 víctimas). Restaurado con fecha | interior.gob.es; okdiario.com |
+| 44. STS 571/2025, de 9-04-2025, SIM swapping, ~56.000 € | **Confirmado** (Ibercaja, 56.474,63 €, ECLI:ES:TS:2025:1671) | vlex.es; abogacia.es; xataka.com |
+| 45. TJUE C-70/25 *Tukowiecka* | No buscado (presupuesto); sin cambios | — |

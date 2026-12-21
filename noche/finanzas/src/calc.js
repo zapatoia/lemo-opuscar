@@ -229,7 +229,7 @@
       const nueva = $("[name=tipo]", root).value === "nueva";
       const ingresos = num($("[name=ingresos]", root));
       const c = V.itp[sel.value];
-      const impuesto = nueva ? precio * (V.iva_vivienda_nueva / 100) + precio * ((V.ajd[sel.value] ? V.ajd[sel.value].pct : 1.5) / 100) : precio * (c.pct / 100);
+      const impuesto = nueva ? precio * (V.iva_vivienda_nueva / 100) + precio * ((V.ajd[sel.value] ? V.ajd[sel.value].pct : 1.5) / 100) : (c.escala ? escala(precio, c.escala) : precio * (c.pct / 100));
       const otros = V.gastos_fijos_estimados;
       const gastos = impuesto + otros;
       const prestamo = Math.max(0, precio + gastos - aportacion);
@@ -250,7 +250,7 @@
       if (esfuerzo > 35) warn += `<div class="warnbox">La cuota se lleva el ${pct(esfuerzo, 0)} de tus ingresos netos. Los bancos suelen poner el límite en torno al 30–35 %.</div>`;
       out.innerHTML = `<div class="stats">${stat("Cuota mensual", eur2(cuota), { hero: true })}${stat("Préstamo", eur(prestamo), { sub: `${pct(ltv, 0)} del precio` })}${stat("Intereses totales", eur(totalInt))}${stat("Gastos e impuestos de compra", eur(gastos))}${isFinite(esfuerzo) ? stat("Esfuerzo sobre ingresos", pct(esfuerzo, 0)) : ""}</div>` +
         rows([
-          [nueva ? `IVA ${V.iva_vivienda_nueva} % + AJD ${pct(V.ajd[sel.value] ? V.ajd[sel.value].pct : 1.5)} (${c.nombre})` : `ITP ${pct(c.pct)} (${c.nombre}, tipo general)`, eur(impuesto)],
+          [nueva ? `IVA ${V.iva_vivienda_nueva} % + AJD ${pct(V.ajd[sel.value] ? V.ajd[sel.value].pct : 1.5)} (${c.nombre})` : `ITP ${c.escala ? "por tramos" : pct(c.pct)} (${c.nombre}${c.escala ? "" : ", tipo general"})`, eur(impuesto)],
           ["Notaría, registro, gestoría y tasación (estimación)", eur(otros)],
           ["Total que pagas por la vivienda en " + anos + " años", eur(precio + gastos + totalInt)],
         ]) + warn +

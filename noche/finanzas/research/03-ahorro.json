@@ -1,27 +1,78 @@
 {
   "as_of": "2026-12-21",
-  "verification_note": "Figures gathered via web search snippets; direct fetch of ine.es, bde.es and raisin.com was blocked in this environment. Primary sources listed per item should be checked before publication.",
+  "verification_note": "Figures gathered via web search snippets; direct fetch of ine.es, bde.es and raisin.com was blocked. Online re-check on 2026-12-21 (search snippets) confirmed ECB moves, CPI Nov 2026, Letras Dec 2026 marginal rates, EAES 2024, EPF 2025 headline figures, savings rate Q2 2026 and Oct 2026 deposit rates; see factcheck-03.md. Still unconfirmed: hicp_yoy_pct, 3m average rate, EPF transport/leisure, remunerated-account range.",
   "ecb_deposit_rate": {
     "value_pct": 2.75,
     "decision_date": "2026-12-17",
     "effective_date": "2026-12-23",
-    "previous_pct": 2.50,
+    "previous_pct": 2.5,
     "trajectory": [
-      {"effective": "2024-06-12", "pct": 3.75},
-      {"effective": "2024-12-18", "pct": 3.00, "note": "after 4 cuts in 2024"},
-      {"effective": "2025-06-11", "pct": 2.00, "note": "after 4 cuts in H1 2025; held rest of 2025"},
-      {"decision": "2026-06-11", "pct": 2.25},
-      {"effective": "2026-09-16", "decision": "2026-09-10", "pct": 2.50},
-      {"decision": "2026-10-29", "pct": 2.50, "note": "hold"},
-      {"effective": "2026-12-23", "decision": "2026-12-17", "pct": 2.75}
+      {
+        "effective": "2024-06-12",
+        "pct": 3.75
+      },
+      {
+        "effective": "2024-12-18",
+        "pct": 3.0,
+        "note": "after 4 cuts in 2024"
+      },
+      {
+        "effective": "2025-06-11",
+        "pct": 2.0,
+        "note": "after 4 cuts in H1 2025; held rest of 2025"
+      },
+      {
+        "decision": "2026-06-11",
+        "pct": 2.25,
+        "effective": "2026-06-17"
+      },
+      {
+        "effective": "2026-09-16",
+        "decision": "2026-09-10",
+        "pct": 2.5
+      },
+      {
+        "decision": "2026-10-29",
+        "pct": 2.5,
+        "note": "hold"
+      },
+      {
+        "effective": "2026-12-23",
+        "decision": "2026-12-17",
+        "pct": 2.75
+      }
     ],
     "source": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mp261217.pdf"
   },
   "letras_del_tesoro": {
-    "3m":  {"auction_date": "2026-12-09", "marginal_pct": 2.732, "average_pct": 2.723, "previous_marginal_pct": 2.665, "source": "https://www.merca2.es/letras-del-tesoro/"},
-    "6m":  {"auction_date": "2026-12-01", "marginal_pct": 2.921, "average_pct": null, "previous_marginal_pct": 2.845, "source": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/"},
-    "9m":  {"auction_date": "2026-12-09", "marginal_pct": 2.987, "average_pct": null, "previous_marginal_pct": 2.946, "source": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-9-meses-sube-al-2987-su-nivel-mas-alto-desde-septiembre-de-2024"},
-    "12m": {"auction_date": "2026-12-01", "marginal_pct": 3.096, "average_pct": 3.071, "previous_marginal_pct": 3.068, "source": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-12-meses-sube-al-3096-su-nivel-mas-alto-desde-julio-de-2024"},
+    "3m": {
+      "auction_date": "2026-12-09",
+      "marginal_pct": 2.732,
+      "average_pct": 2.723,
+      "previous_marginal_pct": 2.665,
+      "source": "https://www.merca2.es/letras-del-tesoro/"
+    },
+    "6m": {
+      "auction_date": "2026-12-01",
+      "marginal_pct": 2.921,
+      "average_pct": null,
+      "previous_marginal_pct": 2.845,
+      "source": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/"
+    },
+    "9m": {
+      "auction_date": "2026-12-09",
+      "marginal_pct": 2.987,
+      "average_pct": null,
+      "previous_marginal_pct": 2.946,
+      "source": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-9-meses-sube-al-2987-su-nivel-mas-alto-desde-septiembre-de-2024"
+    },
+    "12m": {
+      "auction_date": "2026-12-01",
+      "marginal_pct": 3.096,
+      "average_pct": 3.071,
+      "previous_marginal_pct": 3.068,
+      "source": "https://www.finect.com/usuario/eduardogarcia/articulos/la-rentabilidad-de-las-letras-del-tesoro-a-12-meses-sube-al-3096-su-nivel-mas-alto-desde-julio-de-2024"
+    },
     "taxation": "Rendimiento capital mobiliario, base del ahorro; sin retención a cuenta (art. 75.3 RIRPF); se declara en el año de amortización/venta"
   },
   "salary_spain": {
@@ -30,7 +81,7 @@
     "published": "2026-05-28",
     "mean_gross_annual_eur": 29540.26,
     "median_gross_annual_eur": 24497.17,
-    "mean_women_eur": 26904.90,
+    "mean_women_eur": 26904.9,
     "mean_men_eur": 32057.55,
     "source": "https://ine.es/dyngs/Prensa/EAES2024.htm"
   },
@@ -52,22 +103,63 @@
     "missing": "Other COICOP groups (restaurantes, sanidad, vestido, etc.) not retrieved",
     "source": "https://ine.es/dyngs/Prensa/EPF2025.htm"
   },
-  "household_savings_rate": {"period": "2026-Q2", "seasonally_adjusted_pct": 11.0, "non_adjusted_pct": 18.7, "published": "2026-09-30", "source": "https://ine.es/dyngs/Prensa/CTNFSI2T26.htm"},
-  "fgd_limit": {"eur": 100000, "basis": "por titular y por entidad; cobertura separada de hasta 100.000 € para valores depositados", "source": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html"},
+  "household_savings_rate": {
+    "period": "2026-Q2",
+    "seasonally_adjusted_pct": 11.0,
+    "non_adjusted_pct": 18.7,
+    "published": "2026-09-30",
+    "source": "https://ine.es/dyngs/Prensa/CTNFSI2T26.htm",
+    "non_adjusted_prev_year_pct": 19.9
+  },
+  "fgd_limit": {
+    "eur": 100000,
+    "basis": "por titular y por entidad; cobertura separada de hasta 100.000 € para valores depositados",
+    "source": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html"
+  },
   "withholding_interest_pct": 19,
   "savings_tax_scale_2026": [
-    {"up_to_eur": 6000, "pct": 19},
-    {"up_to_eur": 50000, "pct": 21},
-    {"up_to_eur": 200000, "pct": 23},
-    {"up_to_eur": 300000, "pct": 27},
-    {"above_eur": 300000, "pct": 30}
+    {
+      "up_to_eur": 6000,
+      "pct": 19
+    },
+    {
+      "up_to_eur": 50000,
+      "pct": 21
+    },
+    {
+      "up_to_eur": 200000,
+      "pct": 23
+    },
+    {
+      "up_to_eur": 300000,
+      "pct": 27
+    },
+    {
+      "above_eur": 300000,
+      "pct": 30
+    }
   ],
-  "cpi_spain": {"period": "2026-11", "headline_yoy_pct": 4.0, "core_yoy_pct": 2.6, "hicp_yoy_pct": 4.1, "previous_month_headline_pct": 4.9, "published": "2026-12-15", "source": "https://www.ine.es/dyngs/Prensa/IPC1126.pdf"},
+  "cpi_spain": {
+    "period": "2026-11",
+    "headline_yoy_pct": 4.0,
+    "core_yoy_pct": 2.6,
+    "hicp_yoy_pct": 4.1,
+    "previous_month_headline_pct": 4.9,
+    "published": "2026-12-15",
+    "source": "https://www.ine.es/dyngs/Prensa/IPC1126.pdf"
+  },
   "bank_deposit_rates": {
     "avg_new_household_term_deposits_spain_oct2026_pct": 2.35,
     "avg_up_to_1y_oct2026_pct": 2.39,
-    "best_12m_offers_dec2026_tae_range_pct": [3.0, 3.9],
-    "remunerated_accounts_featured_tae_range_pct": [2.0, 3.5]
+    "best_12m_offers_dec2026_tae_range_pct": [
+      3.0,
+      3.9
+    ],
+    "remunerated_accounts_featured_tae_range_pct": [
+      2.0,
+      3.5
+    ],
+    "avg_new_household_term_deposits_spain_sep2026_pct": 2.26
   },
   "cuenta_pago_basica_max_fee_eur_month": 3
 }

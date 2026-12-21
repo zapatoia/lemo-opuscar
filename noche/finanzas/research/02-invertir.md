@@ -23,7 +23,7 @@ La inflación es la subida general de los precios. Si tu dinero no crece al meno
 
 - Según las medias anuales del IPC del INE, la inflación española de 2000 a 2025 fue de alrededor de un **2,4 % anual** de media. Acumulada, eso supone que los precios subieron cerca de un **84 %** en 26 años. *(Cálculo propio a partir de las medias anuales del INE; las cifras de 2023 [3,5 %], 2024 [2,8 %] y 2025 [2,7 %] están contrastadas, y el resto de la serie conviene revisarlo en INEbase.)*
 - **Ejemplo:** 10.000 € guardados en un cajón en el año 2000 tenían en 2025 el poder de compra de unos **5.440 €** de 2000.
-- **2026 ha sido un año de inflación alta.** En octubre el IPC llegó al 4,9 %. En noviembre el indicador adelantado del INE situó el IPC y el IPCA en el **4,1 %**, y el dato definitivo del IPC quedó en el **4,0 %**. En la zona euro, la estimación preliminar de Eurostat fue del **3,7 %**, con la energía como principal motor. Si la inflación se mantuviera en el 4,1 % durante 10 años, 10.000 € perderían un tercio de su poder de compra: equivaldrían a unos **6.690 €** de hoy.
+- **2026 ha sido un año de inflación alta.** En octubre el IPC llegó al 4,9 %. En noviembre el indicador adelantado del INE situó el IPC y el IPCA en el **4,1 %**, y el dato definitivo del IPC quedó en el **4,0 %**. En la zona euro, la estimación preliminar de Eurostat fue del **3,7 %** (4,0 % en octubre), con la energía todavía un 18,1 % más cara que un año antes. Si la inflación se mantuviera en el 4,1 % durante 10 años, 10.000 € perderían un tercio de su poder de compra: equivaldrían a unos **6.690 €** de hoy.
 
 **Moraleja:** el dinero que necesitarás a corto plazo debe estar seguro (colchón, depósitos, letras), pero el dinero a largo plazo necesita crecer por encima de la inflación. Históricamente, entre los activos financieros, eso lo han conseguido de forma clara sobre todo las acciones.
 
@@ -156,18 +156,18 @@ Para un pequeño inversor en un fondo indexado grande, estos requisitos se cumpl
 
 ### Novedad 2026: la Cuenta de Ahorro e Inversión "Financia Europa"
 
-El Gobierno creó en 2026 esta cuenta para invertir en acciones, ETF y fondos **europeos que reúnan ciertos requisitos**, con estas condiciones:
+El Gobierno creó en 2026 esta cuenta (y un seguro de ahorro a largo plazo con el mismo nombre) para invertir en acciones, ETF y fondos **europeos que reúnan ciertos requisitos**, con estas condiciones:
 
-- un máximo de **150.000 €** de aportaciones pendientes de recuperar;
+- un máximo de **150.000 €** de aportaciones pendientes de recuperar (no es un límite anual);
 - aportaciones solo en efectivo;
 - compraventas dentro de la cuenta sin tributar hasta que retires el dinero;
-- según la prensa, una exención parcial de la ganancia para las aportaciones con **más de 5 años**, con un tope de unos 10.000 € exentos por contribuyente. El detalle no está claro en las fuentes consultadas.
+- una exención de la ganancia para las aportaciones con **más de 5 años**, con un tope de **10.000 € de ganancia exenta por contribuyente en total** (no por año). En la modalidad de reinversión no se aplica ese tope de 10.000 €, sino una exclusión parcial (en torno al 20 %) a partir del quinto año, según los análisis de despachos y prensa especializada.
 
 **Situación a diciembre de 2026:**
 
-- El Real Decreto-ley 26/2026, que la creaba, **no fue convalidado** el 2 de octubre y quedó derogado.
-- Según la prensa especializada, el Gobierno la reintrodujo en el **Real Decreto-ley 29/2026**, que convalidó por un margen mínimo la Diputación Permanente, con las Cortes disueltas por las elecciones del 29 de noviembre. No hemos podido contrastarlo en el BOE en esta revisión.
-- **Todavía no se puede contratar**: según las mismas fuentes, faltan la orden ministerial y el registro de fondos elegibles de la CNMV.
+- El Real Decreto-ley 26/2026, de 29 de septiembre, que la creaba, **no fue convalidado** por el Congreso el 2 de octubre y quedó derogado.
+- El Gobierno la reintrodujo en el **Real Decreto-ley 29/2026, de 6 de octubre**, en vigor desde el 8 de octubre. Con las Cortes ya disueltas, lo **convalidó la Diputación Permanente del Congreso el 12 de noviembre de 2026** (acuerdo publicado en el BOE del 13 de noviembre).
+- **Todavía no se puede contratar**: la norma dice que la cuenta no podrá comercializarse hasta que entren en vigor las órdenes ministeriales que la desarrollan, y a diciembre de 2026 no hay fecha.
 
 Sigue la novedad en el BOE antes de contar con ella.
 
@@ -225,13 +225,13 @@ Es el criterio de la AEAT; si lees noticias de sentencias que lo discuten, consu
 
 ### Roboadvisors y carteras indexadas habituales en España
 
-Las cifras son orientativas, consultadas en diciembre de 2026 en comparadores (Finect, Rankia, HelpMyCash), y no se han podido contrastar con las webs oficiales. **Compruébalas en la web de cada entidad**. La tabla no es una recomendación ni una clasificación.
+Las cifras son orientativas, consultadas en diciembre de 2026 en comparadores (Finect, Rankia, HelpMyCash), y, salvo las de MyInvestor, no se han contrastado con las webs oficiales. **Compruébalas en la web de cada entidad**. La tabla no es una recomendación ni una clasificación.
 
 | Entidad | Coste total aproximado (gestión + custodia + fondos) | Notas |
 |---|---|---|
-| Indexa Capital | ≈ 0,53 % (media de las carteras de fondos en 2026; baja con el patrimonio). Ha anunciado otra rebaja para 2027. | Mínimo de 500 € en fondos indexados |
-| MyInvestor (carteras indexadas) | ≈ 0,40–0,45 % (0,15 % de gestión + 0,15 % de custodia + fondos) | Desde 150 € |
-| Finizens | ≈ 0,6 % al inicio; la gestión baja 0,02 puntos por año de permanencia | |
+| Indexa Capital | ≈ 0,53 % (media de las carteras de fondos en 2026; baja con el patrimonio). Ha anunciado una pequeña rebaja de la gestión desde el 1 de enero de 2027 (unos 0,005 puntos). | Mínimo de 500 € en fondos indexados |
+| MyInvestor (carteras indexadas) | ≈ 0,41–0,45 % (0,15 % de gestión + 0,15 % de custodia + 0,11–0,15 % de los fondos) | Desde 150 € |
+| Finizens | ≈ 0,6 % al inicio (gestión desde ≈ 0,41 % + custodia ≈ 0,12 % + fondos); la gestión baja 0,02 puntos por año de permanencia | |
 | inbestMe | ≈ 0,3–0,8 % según la cartera y el patrimonio | Carteras de fondos y de ETF |
 
 Un roboadvisor te diversifica, reequilibra con traspasos y te protege de tus propios impulsos. Hacerlo tú mismo con fondos indexados (por ejemplo, en un supermercado de fondos o en un banco que no cobre custodia) puede salir más barato, pero exige disciplina.
@@ -240,7 +240,7 @@ Un roboadvisor te diversifica, reequilibra con traspasos y te protege de tus pro
 
 - **Bróker o banco español:** retiene el 19 % y envía la información a Hacienda. Tu borrador de la renta suele venir más completo.
 - **Bróker extranjero** (Trading 212, Interactive Brokers, Trade Republic y otros): **no retiene IRPF español** ni suele informar a la AEAT. Tú debes **declarar todo**: ventas, dividendos e intereses. Guarda los informes anuales.
-- **Modelo 720:** declaración informativa de bienes y derechos en el extranjero (cuentas, valores, fondos e inmuebles) cuando **una categoría supera los 50.000 €** a 31 de diciembre. Se presenta del 1 de enero al 31 de marzo; los datos de 2026 se presentan de enero a marzo de 2027. Tras la sentencia del TJUE de 27 de enero de 2022 (C-788/19), la Ley 5/2022 eliminó las sanciones desproporcionadas, pero sigue siendo obligatorio. Si tienes acciones españolas custodiadas en un bróker extranjero, confirma con la AEAT o un asesor si debes incluirlas.
+- **Modelo 720:** declaración informativa de bienes y derechos en el extranjero (cuentas, valores, fondos e inmuebles) cuando **una categoría supera los 50.000 €** a 31 de diciembre. Se presenta del 1 de enero al 31 de marzo; los datos de 2026 se presentan de enero a marzo de 2027. Tras la sentencia del TJUE de 27 de enero de 2022 (C-788/19), la Ley 5/2022 eliminó las sanciones desproporcionadas, pero sigue siendo obligatorio. Para los valores, la AEAT atiende al país donde están depositados, no a la nacionalidad de la empresa: por eso, acciones españolas custodiadas en un bróker extranjero en principio también cuentan. Si es tu caso, confírmalo con la AEAT o un asesor.
 - **Modelo 721:** lo mismo para **criptomonedas custodiadas en el extranjero** por encima de 50.000 €.
 - **Modelo D-6:** desde la reforma de finales de 2021, la mayoría de pequeños inversores ya **no** tienen que presentarlo por tener valores en un bróker extranjero. Sigue siendo exigible en casos de participaciones significativas (en torno al 10 % o más de una sociedad). *Conviene confirmarlo en la normativa del Ministerio de Economía si tienes dudas.*
 
@@ -301,7 +301,7 @@ Si inviertes, hazlo con una parte pequeña que puedas perder entera.
 **DAC8:**
 
 - La directiva europea de intercambio automático de información sobre criptoactivos se aplica desde el **1 de enero de 2026**. Los primeros intercambios, con datos de 2026, se esperan en 2027.
-- En España, según la prensa especializada, la ley que la transponía **decayó con la disolución de las Cortes** (octubre de 2026), y la Comisión Europea ha abierto un procedimiento de infracción contra España por no transponerla a tiempo. No hemos podido confirmarlo en fuentes oficiales en esta revisión.
+- En España, el proyecto de ley que la transponía **decayó con la disolución de las Cortes** (6 de octubre de 2026). La Comisión Europea, que ya había enviado una carta de emplazamiento en febrero de 2026, remitió a España un **dictamen motivado el 19 de noviembre de 2026** por no haberla transpuesto por completo (expediente INFR(2026)0060). El siguiente paso posible es llevar el caso al Tribunal de Justicia de la UE.
 - Hacienda ha tramitado nuevas declaraciones informativas para los proveedores de criptoactivos.
 
 **Propuesta pendiente:** en 2025 Sumar propuso en el Congreso llevar las ganancias en cripto a la base general (hasta el 47 %). **No hay constancia de que se haya aprobado.** Hoy siguen en la base del ahorro.
@@ -316,7 +316,7 @@ Si inviertes, hazlo con una parte pequeña que puedas perder entera.
 - **CFD y forex apalancado:** ESMA constató que entre el **74 % y el 89 % de las cuentas minoristas pierden dinero**, con pérdidas medias por cliente de 1.600 a 29.000 €. Los brókers están obligados a mostrar su propio porcentaje de clientes que pierden, que suele rondar el 70–80 %. No es inversión a largo plazo.
 - **Unit-linked y seguros de ahorro con comisiones altas:** algunos superan el 2 % anual sumando la gestión, el seguro y los fondos internos. Pide el coste total por escrito y compáralo con el 0,1–0,5 % de un indexado.
 - **Fondos activos caros vendidos en la oficina bancaria** sin explicarte la alternativa indexada.
-- **"Chiringuitos financieros":** entidades sin autorización que prometen rentabilidades altas y seguras. La CNMV publica cada año cientos de advertencias sobre ellos. Antes de dar un euro, búscala en los **registros oficiales y en la lista de advertencias de la CNMV**. Desconfía de las llamadas en frío, de la publicidad en redes sociales con famosos, de la presión para decidir rápido y de que te pidan instalar software de control remoto.
+- **"Chiringuitos financieros":** entidades sin autorización que prometen rentabilidades altas y seguras. La CNMV publica cada año cientos de advertencias sobre ellos (según su memoria de 2025, recogida por la prensa, detectó 458 chiringuitos ese año). Antes de dar un euro, búscala en los **registros oficiales y en la lista de advertencias de la CNMV**. Desconfía de las llamadas en frío, de la publicidad en redes sociales con famosos, de la presión para decidir rápido y de que te pidan instalar software de control remoto.
 - **Concentrarte en tu empresa, tu país o una moda** (una acción, un sector, una cripto).
 
 ---
@@ -407,6 +407,15 @@ Consultadas en diciembre de 2026. Algunas cifras proceden de resúmenes de búsq
 - Finect. Cuenta Financia Europa, qué es y cuándo se podrá contratar: https://www.finect.com/usuario/eduardogarcia/articulos/cuenta-financia-europa-que-es-como-funciona-y-cuando-se-podra-contratar
 - Cryptoimpuestos. Expediente de la Comisión Europea a España por DAC8: https://cryptoimpuestos.es/blog/dac8-expediente-espana/
 - Criptoinforme. La ley DAC8 decae con el adelanto electoral: https://criptoinforme.com/legal/ley-dac8-embargo-criptomonedas-decae-elecciones-espana/
+- Pérez-Llorca. La Diputación Permanente convalida el Real Decreto-ley 29/2026: https://www.perezllorca.com/es/actualidad/nota-juridica/nota-juridica-la-diputacion-permanente-convalida-el-real-decreto-ley-29-2026-pero-no-convalida-el-real-decreto-ley-28-2026/
+- Agencia Tributaria. Novedades normativas 2026: Real Decreto-ley 29/2026: https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/real-decreto-ley-29-2026.html
+- Cuatrecasas. Nuevos instrumentos de ahorro-inversión Financia Europa: https://www.cuatrecasas.com/es/spain/fiscalidad/art/financia-europa-instrumentos-ahorro-inversion
+- Pérez-Llorca. El Congreso no convalida los Reales Decretos-leyes 26/2026 y 27/2026: https://www.perezllorca.com/en/news/legal-briefing/the-congress-of-deputies-fails-to-ratify-royal-decree-law-26-2026-and-royal-decree-law-27-2026-both-dated-29-september/
+- KPMG. La Comisión Europea abre procedimientos de infracción por DAC8 y DAC9: https://kpmg.com/us/en/taxnewsflash/news/2026/02/ec-launches-infringement-procedures-dac9-dac8.html
+- Primera Lectura. Proyectos de ley que han decaído por la disolución de las Cortes: https://primeralecturaediciones.com/?p=20253543
+- MyInvestor. Carteras indexadas: https://myinvestor.es/inversion/carteras-automatizadas/myinvestor/
+- Finect. Indexa Capital anuncia una nueva bajada de comisiones en 2027: https://www.finect.com/usuario/davidcarmona/articulos/indexa-capital-cumple-11-anos-y-anuncia-una-nueva-bajada-de-comisiones-en-2027
+- Ara. La CNMV en 2025 (memoria anual): https://en.ara.cat/economy/the-cnmv-imposes-19-4-million-in-fines-in-2025-58-more_1_5735990.html
 - Fundssociety. Aclaraciones de la CNMV sobre el fin del periodo transitorio MiCA: https://www.fundssociety.com/es/noticias/normativa/las-dos-aclaraciones-de-la-cnmv-sobre-el-fin-del-periodo-transitorio-del-reglamento-mica/
 - Bolsamanía. Propuesta de Sumar sobre la tributación de las criptomonedas: https://www.bolsamania.com/noticias/mercados/economia--sumar-propone-en-el-congreso-subir-impuestos-a-los-beneficios-obtenidos-con-criptomonedas--21052652.html
 - Guía Fiscal. Traspaso de fondos (500 socios y 5 %): https://guiafiscal.es/glosario/traspaso-fondos/

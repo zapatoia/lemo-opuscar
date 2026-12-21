@@ -144,14 +144,14 @@ Ojo con la "reunificación" con hipoteca sobre tu vivienda: conviertes deuda de 
 **Requisitos:**
 - Ser deudor de **buena fe**.
 - No estar en las causas de exclusión: condenas por ciertos delitos económicos, sanciones graves, haber obtenido otra exoneración recientemente, entre otras.
-- Según sentencias del Supremo de febrero de 2026 recogidas por la prensa jurídica, el juez debe revisar la buena fe **de oficio**, aunque ningún acreedor se oponga.
+- Según las sentencias del Supremo de 18 de febrero de 2026 (entre ellas, la STS 260/2026 y la STS 264/2026), recogidas por la prensa jurídica, el juez debe revisar la buena fe **de oficio**, aunque ningún acreedor se oponga.
 
 **Dos vías:**
 1. **Con liquidación de patrimonio.** Se vende lo que tengas, salvo lo inembargable, y se exonera el resto.
 2. **Con plan de pagos y sin liquidación.** Conservas tus bienes, incluida la vivienda, y pagas lo que puedas durante, en general, 3 años (5 si conservas la vivienda habitual). Al final se exonera lo demás.
 
 **Límites:**
-- Las **deudas con Hacienda y la Seguridad Social** solo se exoneran hasta **10.000 €** por deudor: los primeros 5.000 € enteros y el 50 % del exceso, hasta ese tope (art. 489 TRLC).
+- Las **deudas de derecho público** (Hacienda, Seguridad Social y otras administraciones) solo se exoneran hasta **10.000 €**: los primeros 5.000 € enteros y el 50 % del exceso, hasta ese tope (art. 489 TRLC). Según los comentarios jurídicos a las sentencias del Supremo de 18 de febrero de 2026 (STS 260/2026 y 264/2026), ese tope se cuenta **por cada administración acreedora** y solo sobre el **principal**: los recargos y las sanciones se exoneran por completo. Consulta con un abogado cómo se aplica a tu caso.
 - **No se exoneran**, entre otras, las pensiones de alimentos, las responsabilidades civiles derivadas de delito y las multas penales.
 
 **Cifras.** Según el Banco de España, con datos del CGPJ:
@@ -172,7 +172,7 @@ Ojo con la "reunificación" con hipoteca sobre tu vivienda: conviertes deuda de 
 
 **La Autoridad Administrativa Independiente de Defensa del Cliente Financiero no existe todavía.**
 - Iba a sustituir a los tres servicios de reclamaciones y a dictar resoluciones **vinculantes** en reclamaciones de hasta 20.000 €, según el último proyecto de ley.
-- El proyecto ya decayó en 2023 y, según la prensa, ha vuelto a decaer con la **disolución de las Cortes** de 2026. Mientras tanto, siguen los servicios del Banco de España, la CNMV y la DGSFP.
+- El proyecto ya decayó en 2023 y, según la prensa, ha vuelto a decaer con la **disolución de las Cortes** para las elecciones generales del 29 de noviembre de 2026. Mientras tanto, siguen los servicios del Banco de España, la CNMV y la DGSFP.
 
 ### A.9 Derecho de desistimiento en el crédito al consumo
 
@@ -251,7 +251,7 @@ La Ley 5/2019 de crédito inmobiliario (hipotecas firmadas desde el 16 de junio 
 **INCIBE y su línea 017:**
 - Gestionó **122.223 incidentes** de ciberseguridad en 2025.
 - La línea 017 atendió **142.767 consultas** en 2025, un 44,9 % más.
-- El **phishing** encabezó los fraudes: 25.133 casos.
+- Hubo **45.445 fraudes** (un 19 % más), de los que más de 25.000 fueron casos de **phishing** (25.133, según el balance de INCIBE).
 - En el primer semestre de 2026 hubo **95.064 consultas**, y las consultas por fraude bancario se han multiplicado por cuatro desde 2022.
 
 **CNMV:** cada año publica advertencias sobre cientos de entidades no autorizadas ("chiringuitos"). Una reseña de prensa de su informe anual habla de 458 en 2025; no hemos podido contrastarlo.
@@ -259,11 +259,11 @@ La Ley 5/2019 de crédito inmobiliario (hipotecas firmadas desde el 16 de junio 
 ### Los fraudes más comunes (2025-2026)
 
 1. **Smishing y phishing bancario.** Te llega un SMS o un correo "de tu banco" ("acceso bloqueado", "cargo sospechoso") con un enlace a una web clonada donde metes tus claves y el código que te llega al móvil.
-   - Desde el 7 de junio de 2025, las operadoras bloquean las llamadas del extranjero que muestran un número español (Orden TDF/149/2025). En 2026 empezó también el bloqueo de los SMS con remitente alfanumérico no inscrito en el registro oficial. Aun así, **no te fíes del remitente** que ves en pantalla.
+   - Desde el 7 de junio de 2025, las operadoras bloquean las llamadas del extranjero que muestran un número español (Orden TDF/149/2025). Desde el 15 de septiembre de 2026 (Orden TDF/558/2026, que aplazó la fecha inicial de junio) se bloquean también los SMS con remitente alfanumérico ("alias") no inscrito en el Registro de Alias de la CNMC, con un régimen transitorio hasta el 31 de diciembre de 2026. Aun así, **no te fíes del remitente** que ves en pantalla.
 2. **Vishing y spoofing ("llamada del banco").** Te llama alguien con el número real de tu banco en pantalla. Habla de un "fraude en curso" y te pide un código, que instales una app de control remoto o que hagas una transferencia a una "cuenta segura". **El banco nunca hace esto.**
 3. **"Hijo en apuros" / "Hola mamá".** Un WhatsApp desde un número nuevo: "se me ha roto el móvil, necesito pagar una factura urgente". Cada vez es más frecuente que el mensaje llegue desde la cuenta real del familiar, robada. **Llama a tu hijo por la vía de siempre o haz una pregunta que solo él sepa responder.**
 4. **Inversión en cripto con deepfakes de famosos.** Anuncios en redes con vídeos manipulados de presentadores o empresarios que recomiendan una plataforma. Primero te dejan "ganar" y luego te piden más dinero, comisiones o impuestos para retirar.
-   - Según el Ministerio del Interior, una red desarticulada en España que usaba vídeos manipulados con IA estafó unos **19 millones de euros**. Después suele llegar la **"estafa de recuperación"**: falsos abogados o agentes de Europol que cobran por "recuperar" tu dinero.
+   - Según el Ministerio del Interior, la Guardia Civil y la Policía Nacional desarticularon en abril de 2025 una red que, con vídeos de famosos manipulados con IA, estafó más de **19 millones de euros** a 208 víctimas. Después suele llegar la **"estafa de recuperación"**: falsos abogados o agentes de Europol que cobran por "recuperar" tu dinero.
 5. **Falsos brokers y chiringuitos.** Empresas sin autorización que te llaman o contactan por redes. Comprueba **siempre** en cnmv.es (registros oficiales y lista de advertencias de "chiringuitos") y en el Banco de España.
 6. **Estafas de alquiler.** Un piso barato y "un propietario en el extranjero" que te pide una señal por transferencia antes de enseñarlo. **Nunca pagues sin ver la vivienda y comprobar quién es el propietario** (nota simple del Registro, unos 9 €).
 7. **Bizum inverso.** En Wallapop, Vinted o similares, el "comprador" te envía una **solicitud** de dinero en vez de un pago. Si la aceptas, **pagas tú**. Para recibir un Bizum no tienes que aceptar nada ni dar ningún código.
@@ -282,7 +282,7 @@ La Ley 5/2019 de crédito inmobiliario (hipotecas firmadas desde el 16 de junio 
 
 - **Operación no autorizada:** si no la diste tú, el banco debe **devolvértela de inmediato**, a más tardar al final del día hábil siguiente a tu aviso, salvo que sospeche fraude tuyo y lo comunique al Banco de España.
 - **Carga de la prueba:** es del banco. Debe demostrar que la operación se autenticó correctamente y, si quiere que la pagues tú, que actuaste con **fraude o negligencia grave**.
-  - **STS 571/2025, de 9 de abril** (según la OCU): el Supremo condenó a un banco a devolver unos 56.000 € tras un duplicado fraudulento de la SIM, porque no probó la negligencia grave del cliente.
+  - **STS 571/2025, de 9 de abril** (ECLI:ES:TS:2025:1671): el Supremo confirmó la condena a un banco a devolver unos 56.000 € (56.474,63 €) tras un duplicado fraudulento de la SIM, porque no probó la negligencia grave del cliente.
   - **TJUE, asunto C‑70/25, *Tukowiecka*, 15 de octubre de 2026** (según el comunicado de prensa del Tribunal; no hemos podido consultar la sentencia): la sospecha de negligencia grave del cliente **no permite al banco negarse a la devolución inmediata**. Primero devuelve; después, si prueba esa negligencia, puede reclamarte la pérdida. Si tu banco se niega, cita esta sentencia en tu reclamación.
 - **Franquicia:** como máximo pagas **50 €** de las pérdidas anteriores a tu aviso, salvo negligencia grave o fraude. Tras avisar al banco, no respondes de nada salvo que actúes fraudulentamente.
 - **Sin autenticación reforzada:** si el banco no la exigió, no respondes salvo fraude.
@@ -367,6 +367,7 @@ Está cedido a las comunidades autónomas y las diferencias son enormes. Para el
 - Ley 16/2011 de contratos de crédito al consumo: https://www.boe.es/buscar/act.php?id=BOE-A-2011-10970
 - LO 3/2018 (LOPDGDD), art. 20: https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673
 - Texto Refundido de la Ley Concursal: https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859
+- SSTS 260/2026 y 264/2026 (crédito público y buena fe): https://www.economistjurist.es/articulos-juridicos-destacados/mas-exoneracion-del-credito-publico-menos-deudores-capaces-de-conseguirla/ · https://noticias.juridicas.com/conocimiento/articulos-doctrinales/20941-analisis-de-la-doctrina-del-tribunal-supremo-de-18-de-febrero-de-2026-sobre-la-ley-de-segunda-oportunidad-y-la-exoneracion-del-credito-publico/
 
 **Seguros**
 - Ley 50/1980 de Contrato de Seguro: https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501
@@ -382,6 +383,7 @@ Está cedido a las comunidades autónomas y las diferencias son enormes. Para el
 - INCIBE, Bizum inverso: https://www.incibe.es/ciudadania/blog/bizum-inverso-esta-nueva-estafa-puede-costarte-cara
 - Banco de España, estafas por Bizum: https://clientebancario.bde.es/pcb/es/blog/estafas-por-bizum.html
 - Medidas contra la suplantación por llamadas y SMS: https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/servicios/numeracion/Medidas-suplatantacion-identidad-tlf-sms
+- CNMC, Registro de Alias (Circular 1/2026 y aplazamiento al 15-09-2026): https://www.cnmc.es/sites/default/files/editor_contenidos/Notas%20de%20prensa/2026/20260327_NP_CIR%20Registro%20Alias_.pdf
 - Interior, red de estafa con vídeos manipulados con IA (19 M€): https://www.interior.gob.es/opencms/es/detalle/articulo/Desarticulada-una-organizacion-criminal-que-estafo-19-millones-de-euros-empleando-videos-manipulados-con-Inteligencia-Artificial/
 - CNMV, decálogo y advertencias: https://www.cnmv.es/DocPortal/Publicaciones/Guias/DecalogoCNMV.pdf
 - OCU, STS 571/2025 (phishing): https://www.ocu.org/dinero/tarjetas/noticias/sentencia-phishing-supremo

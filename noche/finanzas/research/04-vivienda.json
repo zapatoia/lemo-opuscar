@@ -3,7 +3,7 @@
   "euribor_12m": {
     "value": 3.314,
     "date": "2026-11 (media mensual oficial, publicada por el Banco de España el 2026-12-01)",
-    "december_2026_provisional": 3.32,
+    "december_2026_provisional": 3.315,
     "history_december": {
       "2022": 3.018,
       "2023": 3.679,
@@ -14,7 +14,7 @@
       "value": 4.16,
       "date": "2023-10"
     },
-    "notes": "Medias mensuales intermedias de 2026 (feb 2,221; jun 2,798; sep 3,247) de fuentes secundarias",
+    "notes": "Feb 2,221 y jun 2,798 confirmados (BdE/AHE); sep ~3,24-3,247 de fuentes secundarias. Dic. 2026 provisional ~3,31-3,32 a mediados de mes (euribor.com.es). BCE: tercera subida de 2026 el 17/12/2026, facilidad de depósito 2,75 % desde el 23/12/2026.",
     "oct_2026_oficial": 3.239
   },
   "typical_fixed_tin_range": {
@@ -49,7 +49,7 @@
     "La Rioja": 7,
     "Navarra": 6,
     "Pais Vasco": 4,
-    "_notes": "Tipo general (primer tramo cuando hay escala: Aragón, Asturias, Baleares, Cataluña, Extremadura; CyL 10 % por encima de 250.000 €). C. Valenciana: 9 % desde junio de 2026 (antes 10 %); jóvenes 6 % (vivienda hasta 180.000 €) / 8 % según prensa especializada. Tipos generales contrastados en varias fuentes; tipos reducidos, confirmar con la agencia tributaria autonómica. Revisado 21/12/2026."
+    "_notes": "Tipo general (primer tramo cuando hay escala: Aragón, Asturias, Baleares, Cataluña, Extremadura; CyL 10 % por encima de 250.000 €). C. Valenciana: 9 % desde junio de 2026 (antes 10 %); jóvenes 6 % (vivienda hasta 180.000 €) / 8 % según prensa especializada. Tipos generales contrastados en varias fuentes; tipos reducidos, confirmar con la agencia tributaria autonómica. Revisado 21/12/2026. Verificación online 21/12/2026: tipos generales sin cambios. Cataluña escala 10/11/12/13 % (cortes 600.000/900.000/1,5 M€). Cantabria: vivienda habitual 7 % hasta 300.000 € y 9 % el exceso desde mayo de 2026 (Ley 5/2026, agregadores). Extremadura 8/10/11 % (cortes 360.000/600.000 €). Jóvenes: Asturias 4 %/6 % (150.000 €), Cantabria 4 % <40, CyL 4 % <36, Extremadura 4 % <36, La Rioja 4 % <40."
   },
   "ajd_by_ccaa": {
     "Madrid": 0.75,
