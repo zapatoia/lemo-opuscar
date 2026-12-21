@@ -148,6 +148,18 @@ def main():
            .replace("{{GLOSSARY}}", glos)
            .replace("{{DATA}}", json.dumps(data, ensure_ascii=False))
            .replace("{{JS}}", (SRC / "calc.js").read_text(encoding="utf-8")))
+    figs = json.loads((SRC / "figs.json").read_text(encoding="utf-8"))
+    figs_html = '<div class="figs" aria-label="Cifras clave">' + "".join(
+        f'<div class="fig"><b>{html.escape(f["v"])}</b><span>{html.escape(f["k"])}</span><small>{html.escape(f["d"])}</small></div>' for f in figs) + "</div>"
+    out = out.replace("{{FIGS}}", figs_html)
+    # ids estables en los campos de las calculadoras (los necesita la restauración de campos)
+    def ids(m):
+        sec = m.group(0)
+        cid = m.group(1)
+        return re.sub(r'<(input|select)([^>]*?) name="([a-zA-Z0-9]+)"', lambda mm: f'<{mm.group(1)}{mm.group(2)} id="{cid}-{mm.group(3)}" name="{mm.group(3)}"', sec)
+    out = re.sub(r'<div class="calc" id="(c-[a-z]+)">.*?(?=<div class="calc" id=|</section>)', ids, out, flags=re.S)
+    hot = (SRC / "hot.js").read_text(encoding="utf-8").strip()
+    out = out.replace("</body>", f'<script type="module">{hot}</script>\n</body>')
     target = DIST / "guia-finanzas-espana-2027.html"
     target.write_text(out, encoding="utf-8")
     print(f"OK {target} ({len(out)//1024} KB, {len(chapters)} capítulos)")

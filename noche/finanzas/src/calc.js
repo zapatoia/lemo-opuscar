@@ -550,12 +550,6 @@
     const menu = $("#menuBtn"), toc = $("nav.toc");
     if (menu) menu.onclick = () => toc.classList.toggle("open");
     links.forEach((a) => a.addEventListener("click", () => toc.classList.remove("open")));
-    const theme = $("#themeBtn");
-    if (theme) theme.onclick = () => {
-      const r = document.documentElement;
-      const dark = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-      r.dataset.theme = dark ? "light" : "dark";
-    };
     const gs = $("#glosSearch");
     if (gs) gs.addEventListener("input", () => {
       const q = gs.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
