@@ -1,18 +1,194 @@
 {
   "as_of": "2026-12-21",
-  "euribor_12m": {"value": 3.314, "date": "2026-11 (media mensual oficial, publicada por el Banco de España el 2026-12-01)", "december_2026_provisional": 3.32, "history_december": {"2022": 3.018, "2023": 3.679, "2024": 2.436, "2025": 2.267}, "peak_cycle": {"value": 4.160, "date": "2023-10"}, "notes": "Medias mensuales intermedias de 2026 (feb 2,221; jun 2,798; sep 3,247) de fuentes secundarias"},
-  "typical_fixed_tin_range": {"min": 2.3, "max": 3.3, "best_offers_tin": "2,30-2,75 % bonificado", "ine_avg_fixed_initial_rate_oct_2026": 3.07, "ine_avg_all_oct_2026": 3.03, "date": "2026-12"},
-  "typical_variable_diferencial_range": {"min": 0.55, "max": 1.0, "first_year_fixed_teaser": "1,55-1,85 %", "date": "2026-12"},
-  "itp_by_ccaa": {"Andalucia": 7, "Aragon": 8, "Asturias": 8, "Baleares": 8, "Canarias": 6.5, "Cantabria": 9, "Castilla-La Mancha": 9, "Castilla y Leon": 8, "Cataluna": 10, "Comunitat Valenciana": 9, "Extremadura": 8, "Galicia": 8, "Madrid": 6, "Murcia": 7.75, "La Rioja": 7, "Navarra": 6, "Pais Vasco": 4, "_notes": "Tipo general (primer tramo cuando hay escala: Aragón, Asturias, Baleares, Cataluña, Extremadura, CyL >250k 10 %). C. Valenciana 9 % desde 1/6/2026 según prensa especializada; jóvenes 6 % (≤180k) / 8 %. Fuente: agregadores, verificar con las agencias tributarias autonómicas."},
-  "ajd_by_ccaa": {"Madrid": 0.75, "Andalucia": 1.2, "Asturias": 1.2, "Comunitat Valenciana": 1.4, "Aragon": 1.5, "Baleares": 1.5, "Cantabria": 1.5, "Castilla y Leon": 1.5, "Castilla-La Mancha": 1.5, "Cataluna": 1.5, "Extremadura": 1.5, "Galicia": 1.5, "Murcia": 1.5, "La Rioja": 1.0, "Canarias": 0.75, "Navarra": 0.5, "Pais Vasco": 0.5, "_notes": "Tipo general de la escritura de compraventa de vivienda nueva; fuentes secundarias; Canarias 0,75-1 % según la fuente"},
+  "euribor_12m": {
+    "value": 3.314,
+    "date": "2026-11 (media mensual oficial, publicada por el Banco de España el 2026-12-01)",
+    "december_2026_provisional": 3.32,
+    "history_december": {
+      "2022": 3.018,
+      "2023": 3.679,
+      "2024": 2.436,
+      "2025": 2.267
+    },
+    "peak_cycle": {
+      "value": 4.16,
+      "date": "2023-10"
+    },
+    "notes": "Medias mensuales intermedias de 2026 (feb 2,221; jun 2,798; sep 3,247) de fuentes secundarias",
+    "oct_2026_oficial": 3.239
+  },
+  "typical_fixed_tin_range": {
+    "min": 2.3,
+    "max": 3.3,
+    "best_offers_tin": "2,30-2,75 % bonificado",
+    "ine_avg_fixed_initial_rate_oct_2026": 3.07,
+    "ine_avg_all_oct_2026": 3.03,
+    "date": "2026-12"
+  },
+  "typical_variable_diferencial_range": {
+    "min": 0.55,
+    "max": 1.0,
+    "first_year_fixed_teaser": "1,55-1,85 %",
+    "date": "2026-12"
+  },
+  "itp_by_ccaa": {
+    "Andalucia": 7,
+    "Aragon": 8,
+    "Asturias": 8,
+    "Baleares": 8,
+    "Canarias": 6.5,
+    "Cantabria": 9,
+    "Castilla-La Mancha": 9,
+    "Castilla y Leon": 8,
+    "Cataluna": 10,
+    "Comunitat Valenciana": 9,
+    "Extremadura": 8,
+    "Galicia": 8,
+    "Madrid": 6,
+    "Murcia": 7.75,
+    "La Rioja": 7,
+    "Navarra": 6,
+    "Pais Vasco": 4,
+    "_notes": "Tipo general (primer tramo cuando hay escala: Aragón, Asturias, Baleares, Cataluña, Extremadura; CyL 10 % por encima de 250.000 €). C. Valenciana: 9 % desde junio de 2026 (antes 10 %); jóvenes 6 % (vivienda hasta 180.000 €) / 8 % según prensa especializada. Tipos generales contrastados en varias fuentes; tipos reducidos, confirmar con la agencia tributaria autonómica. Revisado 21/12/2026."
+  },
+  "ajd_by_ccaa": {
+    "Madrid": 0.75,
+    "Andalucia": 1.2,
+    "Asturias": 1.2,
+    "Comunitat Valenciana": 1.4,
+    "Aragon": 1.5,
+    "Baleares": 1.5,
+    "Cantabria": 1.5,
+    "Castilla y Leon": 1.5,
+    "Castilla-La Mancha": 1.5,
+    "Cataluna": 1.5,
+    "Extremadura": 1.5,
+    "Galicia": 1.5,
+    "Murcia": 1.5,
+    "La Rioja": 1.0,
+    "Canarias": 0.75,
+    "Navarra": 0.5,
+    "Pais Vasco": 0.5,
+    "_notes": "Tipo general de la escritura de compraventa de vivienda nueva. C. Valenciana 1,4 % desde junio de 2026 (antes 1,5 %). Canarias 0,75 % según la mayoría de fuentes. Existen tipos reducidos para vivienda habitual, jóvenes o VPO. Revisado 21/12/2026."
+  },
   "iva_vivienda_nueva": 10,
-  "gastos_notaria_registro_estimate": {"notaria_compraventa_eur": "800-1000", "registro_eur": "400-600", "gestoria_eur": "300-400 (opcional en la compraventa)", "tasacion_eur": "250-600", "total_con_hipoteca_eur": "1800-2500", "reference_price_eur": 250000},
-  "avg_price_m2_by_city": {"Espana": {"value": 2981, "date": "2026-11"}, "San Sebastian": {"value": 6645, "date": "2026-11"}, "Madrid": {"value": 6426, "date": "2026-11"}, "Palma": {"value": 5515, "date": "2026-11"}, "Barcelona": {"value": 5441, "date": "2026-11"}, "Bilbao": {"value": 4217, "date": "2026-11"}, "Valencia": {"value": 3485, "date": "2026-07", "unverified": true}, "_source": "idealista, precio de oferta vivienda usada"},
-  "avg_rent_m2_by_city": {"Espana": {"value": 15.2, "date": "2026-11"}, "Madrid": {"value": 23.5, "date": "2026-11"}, "Barcelona": {"value": 20.4, "date": "2026-11"}, "Malaga": {"value": 16.5, "date": "2026-06/08"}, "Valencia": {"value": 14.3, "date": "2026-06", "alt_value_2026_08": 16.3, "unverified": true}, "Sevilla": {"value": 13.5, "date": "2026-06/08"}, "_source": "idealista, precio de oferta (vía prensa)"},
-  "comision_amortizacion_max": {"variable": {"primeros_3_anos": 0.25, "o_primeros_5_anos": 0.15, "despues": 0}, "fijo": {"primeros_10_anos": 2.0, "desde_ano_11": 1.5}, "variable_a_fijo_primeros_3_anos": 0.05, "limit": "nunca superior a la pérdida financiera del banco", "law": "Ley 5/2019, art. 23"},
-  "alquiler": {"irav_nov_2026": 2.32, "tope_actualizacion_pct": 2, "tope_hasta": "2027-12-31", "norma": "RDL 29/2026 (en vigor 2026-10-08, convalidado 2026-11-12)", "fianza_meses": 1, "garantia_adicional_max_meses": 2, "duracion_anos": {"persona_fisica": 5, "persona_juridica": 7}, "zonas_tensionadas_municipios": {"total": 317, "date": "2026-09-30"}},
-  "aval_ico": {"vigente": true, "plazo_firma_hasta": "2027-12-31", "edad_max": 35, "aval_max_pct_prestamo": 20, "norma": "Adenda publicada en el BOE el 2026-07-02 (BOE-A-2026-14404)"},
-  "worked_example": {"price": 250000, "loan": 200000, "years": 30, "gastos_madrid": 17100, "gastos_valencia": 24600, "cuota_fija_3_07": 850.78, "cuota_fija_2_75": 816.48, "cuota_variable_anio2_3_914": 937.92},
+  "gastos_notaria_registro_estimate": {
+    "notaria_compraventa_eur": "600-1000",
+    "registro_eur": "300-600",
+    "gestoria_eur": "300-400 (opcional en la compraventa)",
+    "tasacion_eur": "250-600",
+    "total_con_hipoteca_eur": "1800-2500",
+    "reference_price_eur": 250000
+  },
+  "avg_price_m2_by_city": {
+    "Espana": {
+      "value": 2981,
+      "date": "2026-11"
+    },
+    "San Sebastian": {
+      "value": 6645,
+      "date": "2026-11"
+    },
+    "Madrid": {
+      "value": 6426,
+      "date": "2026-11"
+    },
+    "Palma": {
+      "value": 5515,
+      "date": "2026-11"
+    },
+    "Barcelona": {
+      "value": 5441,
+      "date": "2026-11"
+    },
+    "Bilbao": {
+      "value": 4217,
+      "date": "2026-11"
+    },
+    "Valencia": {
+      "value": 3485,
+      "date": "2026-07",
+      "unverified": true
+    },
+    "_source": "idealista, precio de oferta vivienda usada"
+  },
+  "avg_rent_m2_by_city": {
+    "Espana": {
+      "value": 15.2,
+      "date": "2026-11"
+    },
+    "Madrid": {
+      "value": 23.5,
+      "date": "2026-11"
+    },
+    "Barcelona": {
+      "value": 20.4,
+      "date": "2026-11"
+    },
+    "Malaga": {
+      "value": 16.5,
+      "date": "2026-06/08"
+    },
+    "Valencia": {
+      "value": 14.3,
+      "date": "2026-06",
+      "alt_value_2026_08": 16.3,
+      "unverified": true
+    },
+    "Sevilla": {
+      "value": 13.5,
+      "date": "2026-06/08"
+    },
+    "_source": "idealista, precio de oferta (vía prensa)"
+  },
+  "comision_amortizacion_max": {
+    "variable": {
+      "primeros_3_anos": 0.25,
+      "o_primeros_5_anos": 0.15,
+      "despues": 0
+    },
+    "fijo": {
+      "primeros_10_anos": 2.0,
+      "desde_ano_11": 1.5
+    },
+    "variable_a_fijo_primeros_3_anos": 0.05,
+    "limit": "nunca superior a la pérdida financiera del banco",
+    "law": "Ley 5/2019, art. 23"
+  },
+  "alquiler": {
+    "irav_nov_2026": 2.32,
+    "tope_actualizacion_pct": 2,
+    "tope_hasta": "2027-12-31",
+    "norma": "RDL 29/2026 (en vigor 2026-10-08, convalidado 2026-11-12)",
+    "fianza_meses": 1,
+    "garantia_adicional_max_meses": 2,
+    "duracion_anos": {
+      "persona_fisica": 5,
+      "persona_juridica": 7
+    },
+    "zonas_tensionadas_municipios": {
+      "total": 317,
+      "date": "2026-09-30"
+    },
+    "irav_nov_2026_note": "Dato de prensa especializada (Rankia); octubre 2026 = 2,57 % (varias fuentes). Confirmar en INE."
+  },
+  "aval_ico": {
+    "vigente": true,
+    "plazo_firma_hasta": "2027-12-31",
+    "edad_max": 35,
+    "aval_max_pct_prestamo": 20,
+    "norma": "Adenda publicada en el BOE el 2026-07-02 (BOE-A-2026-14404)"
+  },
+  "worked_example": {
+    "price": 250000,
+    "loan": 200000,
+    "years": 30,
+    "gastos_madrid": 17100,
+    "gastos_valencia": 24600,
+    "cuota_fija_3_07": 850.78,
+    "cuota_fija_2_75": 816.48,
+    "cuota_variable_anio2_3_914": 937.92
+  },
   "sources": [
     "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-euribor-se-situa-en-el-3314-en-noviembre-1097-puntos-mas-que-hace-un-ano.html",
     "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25354.pdf",

@@ -1,6 +1,6 @@
 # 5. Jubilación: pensión pública y ahorro privado
 
-*Datos verificados a 21 de diciembre de 2026. Las cifras de 2027 proceden del Real Decreto-ley 46/2026, de 15 de diciembre (BOE del 16 de diciembre), que estaba pendiente de convalidación en el Congreso cuando se cerró este capítulo. Si no se convalidara, las cifras de 2027 cambiarían.*
+*Datos revisados a 21 de diciembre de 2026. Las cifras de 2027 proceden del Real Decreto-ley 46/2026, de 15 de diciembre (BOE del 16 de diciembre), que estaba pendiente de convalidación cuando se cerró este capítulo. Si no se convalidara, las cifras de 2027 podrían cambiar.*
 
 ## Lo esencial en 30 segundos
 
@@ -10,7 +10,7 @@
 - **Base reguladora**: desde 2026 conviven dos fórmulas. La de siempre (últimos 25 años) y la nueva (últimos 29 años, descartando los 24 peores meses, cuando acabe la transición en 2037). La Seguridad Social aplica la que más te convenga.
 - **Pensión máxima**: 3.359,60 €/mes en 14 pagas en 2026 (47.034,40 €/año). En 2027, 3.481,00 €/mes (48.734 €/año), con una **revalorización general del 3,5 %**.
 - **Pensión mínima de jubilación (65 años o más)**: en 2026, 936,20 €/mes si no tienes cónyuge y 1.256,60 € con cónyuge a cargo. En 2027, unos 1.019 € y 1.434,90 €.
-- **Plan de pensiones**: puedes aportar con desgravación hasta 1.500 €/año al plan individual y hasta 10.000 € si sumas un plan de empleo. Lo que ahorras al aportar lo pagas al rescatar, porque el dinero tributa como salario. **Compensa si al jubilarte tu tipo marginal es más bajo que hoy y si no lo sacas todo de golpe.**
+- **Plan de pensiones**: puedes aportar con desgravación hasta 1.500 €/año al plan individual y hasta 10.000 € si sumas un plan de empleo (5.750 € para un autónomo con un plan simplificado). Lo que ahorras al aportar lo pagas al rescatar, porque el dinero tributa como salario. **Compensa si al jubilarte tu tipo marginal es más bajo que hoy y si no lo sacas todo de golpe.**
 - **Consulta tu informe de vida laboral y simula tu pensión** en Tu Seguridad Social (con Cl@ve, certificado o DNIe), al menos una vez al año.
 
 ---
@@ -42,11 +42,11 @@ La nueva fórmula se introduce poco a poco desde el 1 de enero de 2026:
 
 *(Calendario de la disposición transitoria 40.ª de la LGSS, según el Instituto Santalucía y otras fuentes. Los años intermedios siguen la misma progresión.)*
 
-**La regla clave para ti: hasta el 31 de diciembre de 2040 la Seguridad Social calcula las dos fórmulas y te aplica la más favorable.** Entre 2041 y 2043 la opción de los 25 años se va acercando a la nueva, y desde 2044 solo quedará la de 29 años. *Esta última fase (2041-2044) la recogen fuentes divulgativas como BBVA Mi Jubilación; no he podido comprobarla en el texto consolidado del BOE.*
+**La regla clave para ti: hasta el 31 de diciembre de 2040 la Seguridad Social calcula las dos fórmulas y te aplica la más favorable.** Según fuentes divulgativas (BBVA Mi Jubilación, entre otras), entre 2041 y 2043 la opción de los 25 años se irá acercando a la nueva y desde 2044 solo quedará la de 29 años. *Esta fase final no la hemos podido comprobar en el texto consolidado del BOE: si te jubilas después de 2040, revísala.*
 
 **¿A quién beneficia la nueva fórmula?** A quien tenga lagunas o bases bajas al final de su vida laboral: un ERE a los 58 años, un paro largo, una reducción de jornada por cuidados. Descartar los dos peores años puede borrar ese bache. A quien ha tenido una carrera ascendente y estable le suele ir mejor la de 25 años, y por eso existe la doble opción.
 
-**Lagunas de cotización.** A los asalariados, los meses sin cotizar dentro del periodo se rellenan: los primeros 48 con el 100 % de la base mínima vigente y los siguientes con el 50 %. La reforma de 2023 mejoró esta integración para las mujeres y, durante un tiempo, para los hombres con carreras cortas. Los autónomos no tienen integración de lagunas.
+**Lagunas de cotización.** A los asalariados, los meses sin cotizar dentro del periodo se rellenan: los primeros 48 con el 100 % de la base mínima vigente y los siguientes con el 50 %. La reforma de 2023 mejoró esta integración para las mujeres (los meses 49 a 60 al 100 % y del 61 al 84 al 80 %) y, de forma transitoria y en algunos casos, también para los hombres. Los autónomos no tienen integración de lagunas.
 
 ### 5.1.2 Porcentaje por años cotizados
 
@@ -98,17 +98,17 @@ Dos matices importantes:
 Por cada **año completo** que retrases la jubilación más allá de la edad ordinaria, con al menos 15 años cotizados, ganas un complemento a elegir:
 
 - **un 4 % más de pensión** por cada año, para siempre;
-- **un pago único (el "cheque")**, que depende de los años cotizados y de la pensión inicial: con menos de 44 años y 6 meses cotizados, su máximo es de 12.000 € por año de demora; con 44 años y 6 meses o más, de 14.000 €. *Estos importes vienen de la regulación de 2022-2023 y pueden haberse revisado: compruébalos en la Seguridad Social;*
+- **un pago único (el "cheque")**, que depende de los años cotizados y de la pensión inicial: según las fuentes consultadas, ronda como máximo los 12.000 € por año de demora con menos de 44 años y 6 meses cotizados y los 14.000 € con más. *Estas cifras vienen de la Ley 21/2021, no las hemos podido contrastar con la norma vigente y pueden haberse actualizado: pide el cálculo a la Seguridad Social antes de elegir;*
 - **una combinación de las dos.**
 
-Desde la reforma de abril de 2025, a partir del segundo año de demora se puede cobrar el premio por **periodos de seis meses (2 % cada uno)**. El Real Decreto 416/2026, de 27 de mayo, en vigor desde el **28 de agosto de 2026**, retocó el régimen de la demorada.
+Desde la reforma de abril de 2025, a partir del segundo año de demora se puede cobrar el premio por **periodos de seis meses (2 % cada uno)**. Según el Ministerio de Inclusión, el Real Decreto 416/2026, de 27 de mayo (en vigor desde el **28 de agosto de 2026**), retocó además el régimen de la demorada.
 
-**¿Cuándo sale a cuenta?** Retrasar un año supone renunciar a 14 pagas a cambio de un 4 % más de por vida. Si solo cuentas el dinero, recuperas lo perdido en unos 25 años. Normalmente compensa más si además ese año sigues cotizando y eso te sube la base reguladora o te lleva al 100 %. El cheque puede interesar a quien prefiera tener liquidez ya.
+**¿Cuándo sale a cuenta?** Retrasar un año supone renunciar a 14 pagas a cambio de un 4 % más de por vida. Si solo cuentas el dinero, tardas unos 25 años en recuperar lo que dejaste de cobrar (100 / 4). Normalmente compensa más si además ese año sigues cotizando y eso te sube la base reguladora o te lleva al 100 %. El cheque puede interesar a quien prefiera tener liquidez ya.
 
 ### 5.1.6 Jubilación activa y flexible (trabajar y cobrar a la vez)
 
-- **Jubilación activa** (régimen del Real Decreto-ley 11/2024, en vigor desde el **1 de abril de 2025**). Ya no hace falta tener el 100 % de la pensión. Ahora se exige haber **retrasado al menos un año** la jubilación desde la edad ordinaria. Se cobra un porcentaje de la pensión que crece con los años de demora y, según las fuentes consultadas, con 5 puntos más por cada año que sigas en activa, hasta llegar al **100 % a partir del quinto año**. Antes de la reforma era un 50 % fijo, o el 100 % para los autónomos con un asalariado. *No he podido confirmar en una fuente oficial cada escalón de la escala (45/55/65/80/100 %, según la prensa). Compruébalo antes de decidir.* Desde 2025 la activa se puede combinar con el complemento por demora.
-- **Jubilación flexible**: si ya estás jubilado, puedes volver a trabajar a tiempo parcial y la pensión se reduce en proporción a tu jornada. Con el **Real Decreto 416/2026** (BOE del 28 de mayo, en vigor el 28 de agosto de 2026), la jornada permitida va del **33 % al 80 %**, se abre a algunas actividades por cuenta propia y se crea un **incentivo adicional** para quien entre en la flexible al menos seis meses después de jubilarse. La prensa habla de "hasta un 25 % más". *Ese porcentaje no está comprobado en el BOE.*
+- **Jubilación activa** (régimen del Real Decreto-ley 11/2024, en vigor desde el **1 de abril de 2025**). Ya no hace falta tener el 100 % de la pensión. Ahora se exige haber **retrasado al menos un año** la jubilación desde la edad ordinaria. Cobras un porcentaje de la pensión que, según la prensa especializada, empieza en el **45 %** y sube por escalones (55 %, 65 % y 80 %) hasta el **100 % a partir del quinto año**; cuanto más hayas demorado la jubilación, más alto es el punto de partida. Antes de la reforma era un 50 % fijo, o el 100 % para los autónomos con al menos un asalariado. *No hemos podido confirmar cada escalón en una fuente oficial: compruébalo en la Seguridad Social antes de decidir.* Desde 2025 la activa se puede combinar con el complemento por demora.
+- **Jubilación flexible**: si ya estás jubilado, puedes volver a trabajar a tiempo parcial y la pensión se reduce en proporción a tu jornada. Con el **Real Decreto 416/2026** (BOE del 28 de mayo, en vigor el 28 de agosto de 2026), la jornada permitida va del **33 % al 80 %**, se abre a algunas actividades por cuenta propia y se crea un **incentivo adicional** para quien entre en la flexible al menos seis meses después de jubilarse. *Estos detalles y la cuantía del incentivo (la prensa habla de "hasta un 25 % más") no los hemos podido comprobar en el BOE.*
 - **Jubilación parcial**: es una modalidad distinta, previa a la jubilación y con contrato de relevo. También se ha reformado (RDL 11/2024). No la tratamos en detalle aquí.
 
 ---
@@ -131,11 +131,11 @@ La reforma de 2023 hace que la pensión máxima suba cada año el IPC **más 0,1
 |---|---|---|
 | Con cónyuge a cargo | 1.256,60 €/mes | 1.434,90 €/mes (20.088,60 €/año) |
 | Sin cónyuge (unidad unipersonal) | 936,20 €/mes | ≈1.019 €/mes (14.266 €/año) |
-| Con cónyuge no a cargo | 888,70 €/mes | *pendiente de comprobar* (≈ +8,8 %) |
+| Con cónyuge no a cargo | 888,70 €/mes | *sin confirmar*: ≈967 €/mes si sube el 8,8 % general |
 
 - En **2026** las mínimas subieron un **7 %** con carácter general y un **11,4 %** con cónyuge a cargo, y la pensión no contributiva quedó en **8.803,20 €/año**. En **2027** suben alrededor de un **8,8 %**, y hasta un **14,2 %** con cónyuge a cargo.
 - El complemento a mínimos solo se cobra si tus otros ingresos no superan un límite. Para 2027 son **9.773 €/año** (sin cónyuge) y **11.399 €/año** (con cónyuge a cargo), según el anexo I del RDL 46/2026 recogido por la prensa.
-- **Norma de 2026**: el "decreto ómnibus" (RDL 16/2025) **no se convalidó** el 27 de enero de 2026. La revalorización de 2026 se aprobó después en otra norma. Las fuentes citan el RDL 3/2026 y el RD 241/2026, de 25 de marzo, y no he podido aclarar cuál fija cada parte. Las cuantías son las mismas en todas.
+- **Norma de 2026**: el "decreto ómnibus" (RDL 16/2025) **no se convalidó** el 27 de enero de 2026, y la revalorización de 2026 se aprobó después en una norma propia, convalidada a finales de febrero (las fuentes citan el RDL 3/2026 y el RD 241/2026, de 25 de marzo). Las cuantías son las mismas en todas ellas.
 
 ### Revalorización
 
@@ -148,7 +148,7 @@ Las pensiones contributivas suben cada 1 de enero según el **IPC medio de dicie
 | Concepto | 2026 | 2027 |
 |---|---|---|
 | Base máxima de cotización | **5.101,20 €/mes** (61.214,40 €/año) | **≈5.340,90 €/mes** (64.090,80 €/año), previsión de prensa a falta de la orden de cotización |
-| Base mínima (régimen general, grupos 4-11) | **1.424,40 €/mes** (SMI 1.221 € × 14 / 12; RD 126/2026) *según tablas de mutuas* | depende del SMI de 2027, sin publicar |
+| Base mínima (régimen general, grupos 4-11) | **≈1.424 €/mes** (SMI de 1.221 € × 14 / 12, RD 126/2026; las tablas de mutuas dan 1.424,40 €) | depende del SMI de 2027, sin publicar |
 | MEI (Mecanismo de Equidad Intergeneracional) | **0,90 %**: 0,75 % la empresa, 0,15 % el trabajador | **1,00 %**: 0,83 % la empresa, 0,17 % el trabajador |
 | Cuota de solidaridad (sobre el salario que supera la base máxima) | 1,15 % / 1,25 % / 1,46 % según tramo | 1,38 % / 1,50 % / 1,75 % |
 
@@ -186,13 +186,13 @@ Hay tres matices que conviene no olvidar:
 - **Pensión estimada: 2.500 €/mes × 14 = 35.000 €/año**, es decir, el 100 % del sueldo bruto. El caso ideal.
 
 **Escenario más realista (B)**: durante 10 de los últimos 29 años trabaja a media jornada, por ejemplo para cuidar a alguien. La fórmula nueva descarta los 24 peores meses y quedan 96 meses de media jornada (1.458,33 €) y 228 de jornada completa:
-(96 × 1.458,33 + 228 × 2.916,67) / 378 = **2.130 €/mes**, unos **29.800 €/año (85 %)**. *(La fórmula de 25 años daría algo parecido; la Seguridad Social aplicaría la mejor de las dos.)*
+(96 × 1.458,33 + 228 × 2.916,67) / 378 = **2.130 €/mes**, unos **29.800 €/año (85 %)**. *(Si esos 10 años caen dentro de los últimos 25, la fórmula de 25 años daría menos, unos 2.000 €/mes, así que aquí la Seguridad Social aplicaría la nueva. Desde 2023 los meses a tiempo parcial cuentan como completos para los años cotizados, así que el porcentaje sigue en el 100 %.)*
 
 **Escenario prudente (C)**: a lo anterior le sumamos un recorte del 15 % por reformas futuras, que es una hipótesis y no una previsión oficial. Quedaría en unos **1.810 €/mes**, alrededor de **25.300 €/año (72 %)**.
 
-**El hueco en neto.** Hoy, con 35.000 € brutos, paga a la Seguridad Social cerca de un 6,5 % (contingencias comunes 4,70 %, desempleo 1,55 %, formación profesional 0,10 % y MEI 0,15 %), unos 2.275 €, y tiene una retención de IRPF del orden del 15-17 %. Le quedan **unos 27.000 € netos**. La pensión no paga cotizaciones, solo IRPF. En el escenario B, 29.800 € brutos se quedan en unos **25.000-25.500 € netos**: el hueco es **pequeño (unos 1.500-2.000 €/año)**. En el escenario C se abre a unos **4.500-5.000 €/año**.
+**El hueco en neto.** Hoy, con 35.000 € brutos, paga a la Seguridad Social un 6,5 % (contingencias comunes 4,70 %, desempleo 1,55 %, formación profesional 0,10 % y MEI 0,15 %), unos 2.275 €, y un IRPF de unos 6.300 € (alrededor del 18 % del bruto, con la escala general estatal y autonómica de referencia). Le quedan **unos 26.400 € netos**. La pensión no paga cotizaciones, solo IRPF. En el escenario B, 29.800 € brutos se quedan en unos **24.600 € netos**: el hueco es **pequeño (unos 1.800 €/año)**. En el escenario C, con unos 21.400 € netos, se abre a unos **5.000 €/año**. *(Cálculo aproximado: la cuota exacta depende de tu comunidad y de tu situación familiar.)*
 
-**¿Cuánto ahorrar para cubrirlo?** Para tener **300 €/mes más** durante 25 años de jubilación (unos 90.000 € de hoy, sin contar rentabilidad durante la jubilación), aportando 32 años con una rentabilidad real del 3 % anual: 90.000 / 643 ≈ **140 €/mes**. Para cubrir todo el hueco del escenario C (unos 400 €/mes) harían falta **≈190 €/mes**.
+**¿Cuánto ahorrar para cubrirlo?** Para tener **300 €/mes más** durante 25 años de jubilación (unos 90.000 € de hoy, sin contar rentabilidad durante la jubilación), aportando 32 años con una rentabilidad real del 3 % anual: 90.000 / 639 ≈ **140 €/mes** (639 € es lo que acumula 1 € al mes en esas condiciones). Para cubrir todo el hueco del escenario C (unos 400 €/mes) harían falta **≈190 €/mes**.
 
 *Conclusión del ejemplo*: un asalariado medio con una carrera larga en España no necesita ahorrar el 15-20 % de su sueldo para la jubilación, como se recomienda en otros países. Sí le conviene un **colchón del 5-8 % del sueldo**, sobre todo para protegerse de las lagunas y de posibles reformas.
 
@@ -205,8 +205,8 @@ Hay tres matices que conviene no olvidar:
 | Instrumento | Límite de aportación con reducción en el IRPF |
 |---|---|
 | **Plan individual** (sistema individual) | **1.500 €/año**, o el 30 % de tus rendimientos netos del trabajo y de actividades económicas si es menos |
-| **Plan de empleo** (lo aporta tu empresa o lo aportas tú dentro del plan de empresa) | **8.500 €/año más**, hasta **10.000 €** en total contando el individual |
-| **Plan de empleo simplificado para autónomos (PPES / PEPP sectoriales)** | **4.250 €/año más** dentro del mismo límite de 10.000 € (es decir, 1.500 + 4.250 = **5.750 €** para un autónomo sin plan de empresa). *El límite de 4.250 € lo recogen VidaCaixa y otras entidades; conviene confirmarlo en la AEAT* |
+| **Plan de empleo** (lo aporta tu empresa o lo aportas tú dentro del plan de empresa) | **8.500 €/año más**, hasta **10.000 €** en total contando el individual. Lo que aportas tú solo cuenta en ese límite hasta cierta cantidad, que depende de lo que aporte la empresa |
+| **Plan de empleo simplificado para autónomos (PPES / PEPP sectoriales)** | **4.250 €/año más** dentro del mismo límite de 10.000 € (es decir, 1.500 + 4.250 = **5.750 €** para un autónomo sin plan de empresa). *Límite introducido por la Ley 31/2022 (presupuestos de 2023); confírmalo en el manual de la renta de la AEAT* |
 | Plan a favor del **cónyuge** sin rentas o con rentas bajas (menos de 8.000 €) | 1.000 €/año |
 | Persona con **discapacidad** | 24.250 €/año (sumando sus aportaciones y las de sus familiares) |
 
@@ -231,9 +231,9 @@ Hay tres matices que conviene no olvidar:
 |---|---|---|
 | Renta fija | 0,85 % anual | 0,20 % |
 | Renta fija mixta (menos del 30 % en bolsa) | 1,30 % | 0,20 % |
-| Resto (mixtos de renta variable, renta variable, garantizados) | 1,50 % | 0,20 % |
+| Resto (mixtos de renta variable, renta variable y demás) | 1,50 % | 0,20 % |
 
-Son **topes legales, no lo que pagas de verdad**. Los **planes indexados** que hay hoy en el mercado (de gestoras independientes, roboadvisors y algunas entidades: Indexa Capital, MyInvestor, Finizens, Bankinter y otros) cobran una comisión total de entre el **0,2 % y el 0,5 % anual**. Un plan bancario tradicional de renta variable suele estar entre el **1 % y el 1,7 %**. Sobre 30 años, un punto de comisión cada año se come cerca de una cuarta parte del capital final. *Comprueba las comisiones actuales en la ficha del plan o en el buscador de la DGSFP; varían a menudo.*
+Son **topes legales, no lo que pagas de verdad**. Los **planes indexados** que hay hoy en el mercado (de gestoras independientes, roboadvisors y algunas entidades: Indexa Capital, MyInvestor, Finizens, Bankinter y otros) cobran una comisión total de entre el **0,2 % y el 0,5 % anual**. Un plan bancario tradicional de renta variable suele estar entre el **1 % y el 1,7 %**. A 30 años, un punto más de comisión cada año se come cerca de una cuarta parte del capital si lo inviertes todo de golpe, y alrededor de un 16 % si aportas una cantidad fija cada año. *No hemos podido comprobar si estos topes se han rebajado después de 2018: mira las comisiones reales en la ficha del plan o en el buscador de la DGSFP, porque cambian a menudo.*
 
 ---
 
@@ -245,14 +245,14 @@ Son **topes legales, no lo que pagas de verdad**. Los **planes indexados** que h
 |---|---|---|
 | Aportación anual | 1.500 € | 945 € |
 | Capital a los 30 años (5 % neto en ambos) | **104.641 €** | **65.924 €** |
-| Impuesto al rescatar | 30 % de todo (marginal al jubilarte) | ≈21 % sobre la ganancia (37.574 €), por la escala del ahorro de 19-30 % |
-| **Neto en tu bolsillo** | **73.249 €** | **58.033 €** |
+| Impuesto al rescatar | 30 % de todo (marginal al jubilarte, simplificado) | 7.771 € sobre la ganancia de 37.574 € (19 % hasta 6.000 € y 21 % el resto, un 20,7 % efectivo) |
+| **Neto en tu bolsillo** | **73.249 €** | **58.153 €** |
 
-Con comisiones más realistas (plan al 4,6 % neto y fondo al 4,8 %): plan **68.151 €** y fondo **56.184 €**. **El plan gana por unos 12.000-15.000 €.**
+*(Aportaciones al principio de cada año.)* Con comisiones más realistas (plan al 4,6 % neto y fondo al 4,8 %): plan **68.151 €** y fondo **56.304 €**. **El plan gana por unos 12.000-15.000 €.**
 
 **Qué pasa si cambian las hipótesis:**
-- **Marginal del 37 % también al jubilarte**: el plan da 65.924 € netos. Es exactamente el valor bruto del fondo, y el fondo todavía tiene que pagar impuestos (58.033 €), así que **el plan sigue ganando**: aplazar el impuesto hace que crezca dinero que si no habrías pagado a Hacienda.
-- **Lo rescatas todo de golpe en un año** y la mayor parte tributa al 45 %: el plan da 104.641 × 0,55 = **57.553 €**, ya por **debajo del fondo**.
+- **Marginal del 37 % también al jubilarte**: el plan da 65.924 € netos. Es exactamente el valor bruto del fondo, que todavía tiene que pagar impuestos (58.153 €), así que **el plan sigue ganando**: aplazar el impuesto hace que crezca un dinero que, si no, habrías pagado a Hacienda.
+- **Lo rescatas todo de golpe en un año** y la mayor parte tributa al 45 %: el plan da 104.641 × 0,55 = **57.553 €**, ya por **debajo del fondo** (58.153 €).
 - **Plan con comisiones del 1,5 %** frente a un fondo indexado del 0,2 %: el plan pierde gran parte de su ventaja o toda.
 
 **Regla práctica**:
@@ -266,12 +266,12 @@ Con comisiones más realistas (plan al 4,6 % neto y fondo al 4,8 %): plan **68.1
 
 - **PIAS (Plan Individual de Ahorro Sistemático)**: es un seguro de vida-ahorro. Puedes aportar hasta **8.000 €/año** y **240.000 €** en total. Si tiene al menos 5 años y lo conviertes en una **renta vitalicia**, la ganancia acumulada queda **exenta**. No desgrava al aportar. Interesa a quien ya tiene cubierto el plan de pensiones y quiere una renta de por vida.
 - **SIALP (Seguro Individual de Ahorro a Largo Plazo) y CIALP (Cuenta Individual de Ahorro a Largo Plazo)**: hasta **5.000 €/año**. Si mantienes el dinero **5 años**, los rendimientos están **exentos**. Al vencimiento tienen que garantizar al menos el 85 % de lo aportado, y por eso suelen ser conservadores.
-- **Cuenta de Ahorro e Inversión "Financia Europa" (CAIFE)**: es la gran novedad de 2026. Se creó primero con el RDL 26/2026, que el Congreso **no convalidó** el 2 de octubre de 2026, y se recuperó con el **RDL 29/2026, de 6 de octubre**, que la **Diputación Permanente convalidó el 12 de noviembre de 2026 (35 votos a favor, 34 en contra)**. Según los análisis publicados (Cuatrecasas, Rankia, Economipedia, BBVA):
+- **Cuenta de Ahorro e Inversión "Financia Europa" (CAIFE)**: es la gran novedad de 2026. Se creó primero con el RDL 26/2026, que el Congreso **no convalidó** el 2 de octubre de 2026, y se recuperó con el **RDL 29/2026**, que según varias fuentes convalidó la **Diputación Permanente** en noviembre de 2026 por 35 votos a 34. Según los análisis publicados (Cuatrecasas, Rankia, Economipedia, BBVA):
   - un límite **acumulado** de **150.000 €** aportados, que no es anual;
-  - se invierte en **acciones cotizadas del Espacio Económico Europeo** y en **fondos y ETF inscritos en un registro de la CNMV** (no valen los fondos que solo tienen bonos);
-  - tiene una **exención parcial de la ganancia (unos 10.000 €)** si mantienes las aportaciones **5 años**, y solo puedes tener una cuenta por persona;
+  - se invierte en **acciones cotizadas europeas** y en **fondos y ETF que cumplan ciertos requisitos** y figuren en un registro de la CNMV (los fondos de solo renta fija quedarían fuera, según esas fuentes);
+  - tiene una **exención parcial de la ganancia (las fuentes hablan de un tope de unos 10.000 €)** para las aportaciones que mantengas más de **5 años**, y solo puedes tener una cuenta por persona;
   - **a 21 de diciembre de 2026 todavía no se puede contratar**: falta la orden ministerial de información tributaria y el registro de fondos elegibles de la CNMV.
-  *Las fuentes no coinciden en cómo se calcula exactamente la exención. Revisa el texto del RDL 29/2026 antes de usarla.*
+  *No hemos podido leer el RDL 29/2026 en el BOE y las fuentes no coinciden en cómo se calcula la exención: revisa el texto antes de contar con ella.*
 
 ---
 
@@ -279,7 +279,7 @@ Con comisiones más realistas (plan al 4,6 % neto y fondo al 4,8 %): plan **68.1
 
 1. **Confundir "37 años para el 100 %" con "jubilarse a los 65".** Desde 2027, para jubilarte a los 65 sin reducción necesitas 38 años y 6 meses cotizados.
 2. **No revisar nunca la vida laboral.** Un contrato que no aparece o una jornada parcial mal registrada pueden costarte cientos de euros al año de por vida.
-3. **Rescatar el plan de pensiones entero el año de la jubilación**, sumado al último sueldo o a la indemnización. Saltas al marginal del 45-47 % y pierdes toda la ventaja fiscal.
+3. **Rescatar el plan de pensiones entero el año de la jubilación**, sumado al último sueldo o a la indemnización. Saltas al marginal más alto (45 % o más, según tu comunidad) y pierdes la ventaja fiscal.
 4. **Mantener un plan bancario con un 1,5 % de comisión** pudiendo traspasarlo gratis a uno indexado. El traspaso entre planes no paga impuestos.
 5. **Aportar al plan con un marginal bajo (19-24 %)** y no reinvertir el ahorro fiscal: el plan apenas te aporta nada.
 6. **Anticipar la jubilación sin calcular la reducción permanente.** Un 21 % menos de pensión durante 25 años pesa mucho más que dos años de sueldo.
@@ -291,7 +291,7 @@ Con comisiones más realistas (plan al 4,6 % neto y fondo al 4,8 %): plan **68.1
 
 ## Fuentes
 
-*(Consultadas el 21-12-2026. Por restricciones de red, los textos del BOE no se han podido leer directamente; las cifras se han contrastado con varias fuentes secundarias coincidentes.)*
+*(Consultadas el 21-12-2026. Por restricciones de red, los textos del BOE no se han podido leer directamente; las cifras se han contrastado con fuentes secundarias y, donde no ha sido posible, se indica en el texto.)*
 
 - BOE, Real Decreto-ley 46/2026, de 15 de diciembre, de revalorización de las pensiones públicas para 2027: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373
 - BOE, Real Decreto-ley 2/2023 (reforma de pensiones): https://www.boe.es/eli/es/rdl/2023/03/16/2/con · https://boe.es/buscar/act.php?id=BOE-A-2023-6967

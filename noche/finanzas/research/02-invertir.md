@@ -6,7 +6,7 @@
 
 > ### Lo esencial en 30 segundos
 >
-> - **El dinero parado pierde valor.** Con la inflación media española de 2000 a 2025 (en torno al 2,4 % anual), 10.000 € de 2000 compraban en 2025 lo que hoy comprarían unos 5.400 €. En noviembre de 2026 la inflación armonizada (IPCA) adelantada fue del **4,1 %**.
+> - **El dinero parado pierde valor.** Con la inflación media española de 2000 a 2025 (en torno al 2,4 % anual), 10.000 € guardados en un cajón desde el año 2000 tenían en 2025 el poder de compra de unos 5.440 € de entonces. En noviembre de 2026 el IPC cerró en el **4,0 %** (dato definitivo del INE; el adelantado fue del 4,1 %).
 > - **La bolsa mundial ha batido a la inflación a largo plazo, pero con caídas muy duras**: el MSCI World en euros llegó a perder un **53,6 %** entre 2001 y 2009. Invierte en bolsa solo el dinero que no vayas a necesitar en al menos 10 años.
 > - **Diversifica y abarata.** Un fondo indexado global cuesta entre un 0,1 % y un 0,3 % al año; un fondo activo típico, bastante más. Según SPIVA, en torno al **97 %** de los fondos activos de renta variable europeos quedaron por detrás de su índice a 10 años (cierre de 2025).
 > - **En España, los fondos de inversión tienen una ventaja fiscal enorme:** el **traspaso** entre fondos no tributa (art. 94 LIRPF). Los ETF no tienen traspaso.
@@ -23,9 +23,9 @@ La inflación es la subida general de los precios. Si tu dinero no crece al meno
 
 - Según las medias anuales del IPC del INE, la inflación española de 2000 a 2025 fue de alrededor de un **2,4 % anual** de media. Acumulada, eso supone que los precios subieron cerca de un **84 %** en 26 años. *(Cálculo propio a partir de las medias anuales del INE; las cifras de 2023 [3,5 %], 2024 [2,8 %] y 2025 [2,7 %] están contrastadas, y el resto de la serie conviene revisarlo en INEbase.)*
 - **Ejemplo:** 10.000 € guardados en un cajón en el año 2000 tenían en 2025 el poder de compra de unos **5.440 €** de 2000.
-- **2026 ha sido un año de inflación alta.** En octubre el IPC llegó al 4,9 %. En noviembre el indicador adelantado del INE situó el IPC y el IPCA en el **4,1 %**, y el dato definitivo del IPC quedó en el **4,0 %**. En la zona euro, la estimación de Eurostat fue del **3,7 %**, empujada por la energía (+18,1 %). Si la inflación se mantuviera en el 4,1 % durante 10 años, 10.000 € perderían un tercio de su poder de compra: equivaldrían a unos **6.690 €** de hoy.
+- **2026 ha sido un año de inflación alta.** En octubre el IPC llegó al 4,9 %. En noviembre el indicador adelantado del INE situó el IPC y el IPCA en el **4,1 %**, y el dato definitivo del IPC quedó en el **4,0 %**. En la zona euro, la estimación preliminar de Eurostat fue del **3,7 %**, con la energía como principal motor. Si la inflación se mantuviera en el 4,1 % durante 10 años, 10.000 € perderían un tercio de su poder de compra: equivaldrían a unos **6.690 €** de hoy.
 
-**Moraleja:** el dinero que necesitarás a corto plazo debe estar seguro (colchón, depósitos, letras), pero el dinero a largo plazo necesita crecer por encima de la inflación. Históricamente, eso solo lo han conseguido de forma clara las acciones.
+**Moraleja:** el dinero que necesitarás a corto plazo debe estar seguro (colchón, depósitos, letras), pero el dinero a largo plazo necesita crecer por encima de la inflación. Históricamente, entre los activos financieros, eso lo han conseguido de forma clara sobre todo las acciones.
 
 ### El interés compuesto, con números
 
@@ -40,7 +40,7 @@ El interés compuesto significa que también ganas rentabilidad sobre la rentabi
 | 5 % | 163.000 € |
 | 7 % | 234.000 € |
 
-*(Cálculo propio, con capitalización mensual, antes de impuestos e inflación. Son supuestos ilustrativos, no promesas.)*
+*(Cálculo propio, con capitalización mensual al tipo equivalente a la rentabilidad anual indicada, antes de impuestos e inflación. Son supuestos ilustrativos, no promesas.)*
 
 Con un 7 % anual, más de dos tercios del resultado final son rentabilidad, no dinero aportado. Y de ese 7 % nominal, si la inflación es del 2–2,5 %, la rentabilidad **real** se queda en torno al 4,5–5 %. Por eso conviene hacer los cálculos en términos reales: ¿cuánto poder de compra tendré?
 
@@ -65,8 +65,8 @@ El *UBS Global Investment Returns Yearbook 2026* (Dimson, Marsh y Staunton) cubr
 
 - **Acciones de EE. UU.:** 9,8 % nominal anual y **6,6 % real**. Bonos: 4,6 % nominal y **1,6 % real**. Letras: 3,4 % nominal y 0,5 % real.
 - **Mercados desarrollados en conjunto:** 8,5 % nominal anual desde 1900 (en dólares).
-- **Últimos 25 años:** según Cambridge Judge Business School, que resume el Yearbook, la renta variable global dio en torno a un **3,5 % real anual** (2000–2024). Fue un periodo que arrancó con la burbuja puntocom.
-- **MSCI World en euros:** según la ficha oficial de MSCI, la rentabilidad neta anualizada desde el 29 de diciembre de 2000 rondaba el **6,7 %** anual. Curvo calcula en torno a un **8,4 %** anual para los últimos 40 años en euros.
+- **Últimos 25 años:** según el resumen del Yearbook que publica Cambridge Judge Business School, la renta variable global dio en torno a un **3,5 % real anual** en 2000–2024, un periodo que arrancó con la burbuja puntocom.
+- **MSCI World en euros:** según la ficha de MSCI, la rentabilidad neta anualizada desde el 29 de diciembre de 2000 rondaba el **6,7 %** (la cifra varía con la fecha de corte de la ficha). El simulador de Curvo calcula en torno a un **8,4 %** anual para los últimos 40 años en euros.
 
 **Expectativa prudente para tus cálculos:** para una cartera 100 % de acciones globales, un **4–5 % real anual** (en torno al 6–7 % nominal) a 20–30 años, sabiendo que puede salir bastante peor o mejor. Para bonos de calidad, un 0,5–2 % real. Desconfía de cualquiera que prometa más de forma "segura".
 
@@ -93,9 +93,8 @@ El *UBS Global Investment Returns Yearbook 2026* (Dimson, Marsh y Staunton) cubr
 
 **Lo que dicen los datos (SPIVA Europe, cierre de 2025, S&P Dow Jones Indices):**
 
-- En 2025, el **71 %** de los fondos activos de renta variable global denominados en euros quedaron por detrás del S&P World.
+- Según el informe, en 2025 el **71 %** de los fondos activos de renta variable global denominados en euros quedaron por detrás del S&P World.
 - Para el conjunto de fondos activos de renta variable europeos, el **81,8 %** quedó por detrás de su índice en un año y el **97,0 %** a 10 años.
-- Una fuente secundaria cifra en torno al 98 % los fondos de renta variable global en euros que quedan por detrás a 10 años. *No he podido confirmar esta cifra en el informe original.*
 
 Es decir: a largo plazo, muy pocos fondos activos baten al índice después de comisiones, y es casi imposible saber de antemano cuáles lo harán. Esto no significa que ninguno lo consiga, pero la apuesta por defecto más sensata para la mayoría es indexarse.
 
@@ -110,8 +109,8 @@ En un fondo, la comisión se cobra todos los años sobre todo tu patrimonio, aun
 | Tipo de producto | TER habitual |
 |---|---|
 | Fondos indexados globales (MSCI World y similares) | 0,10–0,30 % (p. ej., Fidelity MSCI World Index P Acc 0,12 %; Vanguard Global Stock Index EUR Acc 0,18 %; Amundi Index MSCI World AE-C ≈ 0,29–0,30 %) |
-| ETF globales UCITS | 0,07–0,25 % |
-| Fondos activos de renta variable | por lo general 1,2–2 % o más *(rango orientativo; no he podido verificar una media oficial en esta revisión)* |
+| ETF globales UCITS | ≈ 0,05–0,25 % |
+| Fondos activos de renta variable | por lo general 1,2–2 % o más *(rango orientativo; no hay una media oficial contrastada)* |
 | Carteras de roboadvisor (todo incluido) | ≈ 0,40–0,75 % |
 
 **Ejemplo a 30 años:** 10.000 € iniciales más 200 € al mes (82.000 € aportados), con una rentabilidad bruta del mercado del 7 % anual:
@@ -144,7 +143,7 @@ En España, si pasas tu dinero **de un fondo de inversión a otro** mediante un 
 
 ### Los ETF no tienen traspaso
 
-El art. 94 excluye expresamente los **fondos cotizados (ETF)**, sean españoles o extranjeros: desde la reforma de la Ley 11/2021, la exclusión se aplica también a los ETF que cotizan en bolsas extranjeras. Cada vez que vendes un ETF, tributas por la ganancia. Los ETF suelen ser algo más baratos y flexibles, pero en España esta desventaja fiscal pesa mucho para quien quiera reequilibrar o cambiar de producto a lo largo de los años.
+El art. 94 excluye expresamente los **fondos cotizados (ETF)**, sean españoles o extranjeros: desde la reforma de la Ley 11/2021, la exclusión se aplica también a los ETF que cotizan en bolsas extranjeras (hay un régimen transitorio para los comprados antes de 2022; consúltalo si es tu caso). Cada vez que vendes un ETF, tributas por la ganancia. Los ETF suelen ser algo más baratos y flexibles, pero en España esta desventaja fiscal pesa mucho para quien quiera reequilibrar o cambiar de producto a lo largo de los años.
 
 ### Fondos extranjeros: la regla de los 500 partícipes y el 5 %
 
@@ -153,7 +152,7 @@ Muchos fondos indexados que se venden en España están domiciliados en Irlanda 
 - deben ser IIC armonizadas (UCITS) de la UE, **comercializadas en España** (inscritas en la CNMV) y el traspaso debe hacerse a través de una entidad comercializadora en España;
 - si el fondo extranjero tiene **forma de sociedad** (por ejemplo, una SICAV luxemburguesa), además debe tener **más de 500 socios o partícipes**, y tú no debes haber tenido **más del 5 % de su capital** en ningún momento de los 12 meses anteriores.
 
-Para un pequeño inversor en un fondo indexado grande, estos requisitos se cumplen de sobra. *(Requisitos según comentarios técnicos del art. 94.2.a LIRPF y la guía fiscal de la CNMV; conviene leer el texto consolidado en el BOE si tu caso es particular.)*
+Para un pequeño inversor en un fondo indexado grande, estos requisitos se cumplen de sobra. *(Requisitos del art. 94.1 LIRPF, según la guía fiscal de la CNMV y comentarios técnicos; si tu caso es particular, lee el texto consolidado en el BOE.)*
 
 ### Novedad 2026: la Cuenta de Ahorro e Inversión "Financia Europa"
 
@@ -162,13 +161,13 @@ El Gobierno creó en 2026 esta cuenta para invertir en acciones, ETF y fondos **
 - un máximo de **150.000 €** de aportaciones pendientes de recuperar;
 - aportaciones solo en efectivo;
 - compraventas dentro de la cuenta sin tributar hasta que retires el dinero;
-- una exención parcial de la ganancia para las aportaciones con **más de 5 años**. Las fuentes coinciden en un tope de 10.000 € exentos por contribuyente, pero no en el detalle del resto.
+- según la prensa, una exención parcial de la ganancia para las aportaciones con **más de 5 años**, con un tope de unos 10.000 € exentos por contribuyente. El detalle no está claro en las fuentes consultadas.
 
 **Situación a diciembre de 2026:**
 
 - El Real Decreto-ley 26/2026, que la creaba, **no fue convalidado** el 2 de octubre y quedó derogado.
-- El Gobierno la reintrodujo en el **Real Decreto-ley 29/2026**, que según varias fuentes convalidó la Diputación Permanente por 35 votos a 34, con las Cortes disueltas por las elecciones del 29 de noviembre.
-- **Todavía no se puede contratar**: falta la orden ministerial y el registro de fondos elegibles de la CNMV.
+- Según la prensa especializada, el Gobierno la reintrodujo en el **Real Decreto-ley 29/2026**, que convalidó por un margen mínimo la Diputación Permanente, con las Cortes disueltas por las elecciones del 29 de noviembre. No hemos podido contrastarlo en el BOE en esta revisión.
+- **Todavía no se puede contratar**: según las mismas fuentes, faltan la orden ministerial y el registro de fondos elegibles de la CNMV.
 
 Sigue la novedad en el BOE antes de contar con ella.
 
@@ -218,7 +217,7 @@ Si tienes acciones o ETF de reparto con empresas de otros países, el país de o
 
 **Ejemplo:** 1.000 € de dividendo bruto de EE. UU., con 150 € retenidos allí. En España tributa al 19 %: 190 €. Restas los 150 € ya pagados y pagas unos 40 € más. Lo que se retenga por encima del convenio no se recupera en España, sino reclamándolo al país de origen.
 
-*En 2026, una sentencia del TSJ de Madrid admitió deducir el impuesto efectivamente pagado en el extranjero, más allá del límite del convenio. No consta que la AEAT haya cambiado su criterio.* Los fondos de acumulación evitan que tú tengas que gestionar todo esto.
+Es el criterio de la AEAT; si lees noticias de sentencias que lo discuten, consulta a un asesor antes de aplicarlas. Los fondos de acumulación evitan que tengas que gestionar todo esto.
 
 ---
 
@@ -226,7 +225,7 @@ Si tienes acciones o ETF de reparto con empresas de otros países, el país de o
 
 ### Roboadvisors y carteras indexadas habituales en España
 
-Las cifras son orientativas, consultadas en diciembre de 2026 en comparadores (Finect, Rankia, HelpMyCash). **Compruébalas en la web oficial de cada entidad**, y ten en cuenta que no se trata de una recomendación.
+Las cifras son orientativas, consultadas en diciembre de 2026 en comparadores (Finect, Rankia, HelpMyCash), y no se han podido contrastar con las webs oficiales. **Compruébalas en la web de cada entidad**. La tabla no es una recomendación ni una clasificación.
 
 | Entidad | Coste total aproximado (gestión + custodia + fondos) | Notas |
 |---|---|---|
@@ -241,7 +240,7 @@ Un roboadvisor te diversifica, reequilibra con traspasos y te protege de tus pro
 
 - **Bróker o banco español:** retiene el 19 % y envía la información a Hacienda. Tu borrador de la renta suele venir más completo.
 - **Bróker extranjero** (Trading 212, Interactive Brokers, Trade Republic y otros): **no retiene IRPF español** ni suele informar a la AEAT. Tú debes **declarar todo**: ventas, dividendos e intereses. Guarda los informes anuales.
-- **Modelo 720:** declaración informativa de bienes y derechos en el extranjero (cuentas, valores, fondos e inmuebles) cuando **una categoría supera los 50.000 €** a 31 de diciembre. Se presenta del 1 de enero al 31 de marzo; los datos de 2026 se presentan de enero a marzo de 2027. Tras la sentencia del TJUE de 27 de enero de 2022 (C-788/19), la Ley 5/2022 eliminó las sanciones desproporcionadas, pero sigue siendo obligatorio. Las acciones españolas custodiadas en un bróker extranjero también cuentan.
+- **Modelo 720:** declaración informativa de bienes y derechos en el extranjero (cuentas, valores, fondos e inmuebles) cuando **una categoría supera los 50.000 €** a 31 de diciembre. Se presenta del 1 de enero al 31 de marzo; los datos de 2026 se presentan de enero a marzo de 2027. Tras la sentencia del TJUE de 27 de enero de 2022 (C-788/19), la Ley 5/2022 eliminó las sanciones desproporcionadas, pero sigue siendo obligatorio. Si tienes acciones españolas custodiadas en un bróker extranjero, confirma con la AEAT o un asesor si debes incluirlas.
 - **Modelo 721:** lo mismo para **criptomonedas custodiadas en el extranjero** por encima de 50.000 €.
 - **Modelo D-6:** desde la reforma de finales de 2021, la mayoría de pequeños inversores ya **no** tienen que presentarlo por tener valores en un bróker extranjero. Sigue siendo exigible en casos de participaciones significativas (en torno al 10 % o más de una sociedad). *Conviene confirmarlo en la normativa del Ministerio de Economía si tienes dudas.*
 
@@ -302,10 +301,10 @@ Si inviertes, hazlo con una parte pequeña que puedas perder entera.
 **DAC8:**
 
 - La directiva europea de intercambio automático de información sobre criptoactivos se aplica desde el **1 de enero de 2026**. Los primeros intercambios, con datos de 2026, se esperan en 2027.
-- En España, la ley que la transponía **decayó con la disolución de las Cortes** (octubre de 2026), y la Comisión Europea abrió en noviembre de 2026 un procedimiento de infracción contra España (INFR(2026)0060).
-- La AEAT ha tramitado nuevos modelos informativos (como el 175).
+- En España, según la prensa especializada, la ley que la transponía **decayó con la disolución de las Cortes** (octubre de 2026), y la Comisión Europea ha abierto un procedimiento de infracción contra España por no transponerla a tiempo. No hemos podido confirmarlo en fuentes oficiales en esta revisión.
+- Hacienda ha tramitado nuevas declaraciones informativas para los proveedores de criptoactivos.
 
-**Propuesta pendiente:** Sumar propuso llevar las ganancias en cripto a la base general (hasta el 47 %). **No hay constancia de que se haya aprobado.** Hoy siguen en la base del ahorro.
+**Propuesta pendiente:** en 2025 Sumar propuso en el Congreso llevar las ganancias en cripto a la base general (hasta el 47 %). **No hay constancia de que se haya aprobado.** Hoy siguen en la base del ahorro.
 
 *El estado legislativo tras las elecciones del 29 de noviembre de 2026 puede cambiar: revísalo antes de presentar la renta.*
 
@@ -314,10 +313,10 @@ Si inviertes, hazlo con una parte pequeña que puedas perder entera.
 ## 11. Qué evitar
 
 - **Productos complejos que no entiendes:** derivados, estructurados con nombres atractivos, productos "garantizados" con letra pequeña. Si la entidad tiene que advertirte de que es complejo, tómalo en serio.
-- **CFD y forex apalancado:** ESMA constató que entre el **74 % y el 89 % de las cuentas minoristas pierden dinero**, con pérdidas medias por cliente de 1.600 a 29.000 €. Los brókers están obligados a mostrar su propio porcentaje de clientes que pierden, normalmente del 70–80 %. No es inversión a largo plazo.
+- **CFD y forex apalancado:** ESMA constató que entre el **74 % y el 89 % de las cuentas minoristas pierden dinero**, con pérdidas medias por cliente de 1.600 a 29.000 €. Los brókers están obligados a mostrar su propio porcentaje de clientes que pierden, que suele rondar el 70–80 %. No es inversión a largo plazo.
 - **Unit-linked y seguros de ahorro con comisiones altas:** algunos superan el 2 % anual sumando la gestión, el seguro y los fondos internos. Pide el coste total por escrito y compáralo con el 0,1–0,5 % de un indexado.
 - **Fondos activos caros vendidos en la oficina bancaria** sin explicarte la alternativa indexada.
-- **"Chiringuitos financieros":** entidades sin autorización que prometen rentabilidades altas y seguras. La CNMV detectó **458** en 2025. Antes de dar un euro, búscala en los **registros oficiales y en la lista de advertencias de la CNMV**. Desconfía de las llamadas en frío, de la publicidad en redes sociales con famosos, de la presión para decidir rápido y de que te pidan instalar software de control remoto.
+- **"Chiringuitos financieros":** entidades sin autorización que prometen rentabilidades altas y seguras. La CNMV publica cada año cientos de advertencias sobre ellos. Antes de dar un euro, búscala en los **registros oficiales y en la lista de advertencias de la CNMV**. Desconfía de las llamadas en frío, de la publicidad en redes sociales con famosos, de la presión para decidir rápido y de que te pidan instalar software de control remoto.
 - **Concentrarte en tu empresa, tu país o una moda** (una acción, un sector, una cripto).
 
 ---
@@ -358,7 +357,7 @@ Si inviertes, hazlo con una parte pequeña que puedas perder entera.
 
 ## Fuentes
 
-Consultadas en diciembre de 2026. Algunas cifras proceden de resúmenes de búsqueda y se señalan como pendientes de verificar en el texto.
+Consultadas en diciembre de 2026. Algunas cifras proceden de resúmenes de búsqueda y se señalan en el texto como aproximadas o pendientes de verificar. Revisión independiente de datos: 21 de diciembre de 2026.
 
 **Organismos oficiales**
 

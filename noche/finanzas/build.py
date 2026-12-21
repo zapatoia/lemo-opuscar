@@ -47,6 +47,7 @@ def chapter_html(key, cid, title, sub, calcs, n):
     # Quita la entradilla que repite el nombre de la guía, conservando el resto
     text = re.sub(r"^\s*([*_])Gu[ií]a pr[aá]ctica de finanzas personales[^.]*\.\s*", r"\1", text, count=1, flags=re.I)
     body = md_to_html(text)
+    body = re.sub(r"\(?⚠\uFE0F?\)?", '<span class="pend" title="Dato pendiente de confirmar en la fuente oficial">⚠</span>', body)
     # Tablas con scroll horizontal
     body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
     # Enlaces externos en pestaña nueva

@@ -2,20 +2,21 @@
 
 *Guía práctica de finanzas personales en España, edición 2027. Datos revisados a 21 de diciembre de 2026.*
 
-> **Aviso de vigencia.** El Real Decreto-ley 44/2026 (tope transitorio del 22 % TAE al crédito al consumo) estaba pendiente de convalidación por la Diputación Permanente del Congreso, prevista para el 22 de diciembre de 2026. Si no se convalida, decae. Compruébalo en el BOE antes de imprimir.
+> **Aviso de vigencia.** A 21 de diciembre de 2026, el Real Decreto-ley 44/2026 (tope transitorio del 22 % TAE al crédito al consumo y del 6 % mensual a los microcréditos) **no es todavía una norma consolidada**: la Diputación Permanente del Congreso tiene prevista su votación de convalidación el 22 de diciembre. Si se convalida, sus medidas se aplicarán en las fechas que fija el propio decreto. Si no se convalida en el plazo de 30 días que marca el art. 86 de la Constitución, queda derogado y **nada de lo que prevé llega a aplicarse**: seguirían vigentes la Ley 16/2011 y la jurisprudencia del Supremo sobre usura. Antes de usar este capítulo, comprueba en el BOE si se publicó la resolución de convalidación o de derogación.
 
 ---
 
 ## Lo esencial en 30 segundos
 
 - **Compara siempre por TAE, no por TIN.** La TAE incluye comisiones y la frecuencia de pago. Un préstamo al 7 % TIN con un 3 % de comisión de apertura sale a casi un 9 % TAE.
-- **Las tarjetas revolving son la deuda más cara de uso común.** El tipo medio que publica el Banco de España ronda el 18,3 % (TEDR, 2025-2026). Con 3.000 € al 24 % TAE y 60 € al mes, tardas casi 11 años y pagas unos 7.860 €.
+- **Las tarjetas revolving son la deuda más cara de uso común.** El tipo medio que publica el Banco de España ronda el 18 % (TEDR, 2025-2026). Con 3.000 € al 24 % TAE y 60 € al mes, tardas casi 11 años y pagas unos 7.860 €.
 - **La regla de los 6 puntos.** Según el Tribunal Supremo (STS 258/2023), una revolving es usuraria si su TAE supera en más de 6 puntos el tipo medio del mercado del mes de la firma.
+- **Topes al coste del crédito: todavía no.** El RDL 44/2026 prevé un máximo del 22 % TAE para los nuevos créditos al consumo, pero a 21 de diciembre de 2026 está pendiente de convalidación. Si decae, no habrá un tope fijo: solo el límite de la usura (ver A.2).
 - **Para salir de deudas**, paga primero la más cara (método avalancha) o la más pequeña (bola de nieve). Las dos funcionan si no vuelves a endeudarte.
-- **Si no puedes pagar**, la Ley de Segunda Oportunidad permite cancelar deudas por vía judicial si actúas de buena fe. En 2025 se presentaron 66.571 concursos de personas físicas sin actividad empresarial.
+- **Si no puedes pagar**, la Ley de Segunda Oportunidad permite cancelar deudas por vía judicial si actúas de buena fe. Según el CGPJ, en 2025 se presentaron 66.571 concursos de personas físicas sin actividad empresarial.
 - **Seguros que sí suelen compensar:** responsabilidad civil, hogar, coche (obligatorio), vida si alguien depende de tu sueldo, y salud según tu caso. **Los que suelen sobrar:** el del móvil, la garantía extendida y los de protección de pagos vinculados a un préstamo.
 - **Estafas.** En 2025 se registraron 429.677 fraudes informáticos, casi 9 de cada 10 ciberdelitos. Tu banco **nunca** te pedirá un código OTP ni que "muevas el dinero a una cuenta segura".
-- **Si te estafan:** llama a tu banco ya, denuncia, y llama al **017** (INCIBE, gratuito). Si el pago no lo autorizaste tú, el banco debe devolvértelo de inmediato y es él quien tiene que probar tu negligencia grave (STS 571/2025; TJUE C‑70/25, 15 de octubre de 2026).
+- **Si te estafan:** llama a tu banco ya, denuncia y llama al **017** (INCIBE, gratuito). Si el pago no lo autorizaste tú, el banco debe devolvértelo de inmediato, salvo sospecha fundada de fraude por tu parte, y es él quien tiene que probar tu negligencia grave (RDL 19/2018).
 - **Haz testamento.** Un testamento abierto sencillo ante notario cuesta unos 40-80 €. Ahorra a tu familia tiempo, dinero y conflictos.
 
 ---
@@ -41,23 +42,27 @@
 Una tarjeta revolving no te cobra la compra a fin de mes. Pagas una cuota fija o un porcentaje de lo que debes, y el resto genera intereses que se suman a la deuda. Si la cuota apenas cubre los intereses, la deuda casi no baja.
 
 **Tipos de referencia (Banco de España):**
-- El tipo medio de las "tarjetas de crédito de pago aplazado" (TEDR, sin comisiones) fue de **18,3-18,4 % en 2025**, y de **18,26 % en julio de 2026** y **18,27 % en septiembre de 2026** (provisional), según webs que recogen la tabla 19.4 del Boletín Estadístico. Contrástalo en bde.es.
+- El tipo medio de las "tarjetas de crédito de pago aplazado" (TEDR, sin comisiones) rondó el **18,3-18,4 % en 2025** y el **18,3 % a mediados de 2026** (dato de septiembre, provisional), según webs que recogen la tabla 19.4 del Boletín Estadístico. No hemos podido contrastarlo en bde.es: consulta allí el dato exacto del mes de tu contrato.
+- El Banco de España publica esta serie desde junio de 2010. Para contratos anteriores, los tribunales suelen comparar con el tipo medio del crédito al consumo.
 - La TAE de un contrato concreto suele ser más alta, porque incluye comisiones.
 
 **La jurisprudencia del Supremo sobre usura**, aplicando la Ley de Represión de la Usura de 1908:
 - **STS 149/2020 (4 de marzo de 2020).** Una revolving al 26,82 % TAE es usuraria. Hay que compararla con el tipo medio de las tarjetas revolving, no con el del crédito al consumo en general.
 - **STS 258/2023 (15 de febrero de 2023, Pleno).** Fija una regla práctica: el interés es "notablemente superior" al normal del dinero, y por tanto usurario, cuando supera en **más de 6 puntos porcentuales** el tipo medio del mercado del momento de la firma. En el caso concreto, un 23,9 % TAE no se consideró usurario.
-- **2026.** El Supremo ha extendido ese criterio a los préstamos personales (STS 366/2026, 9 de marzo). También ha admitido la "usura sobrevenida" cuando el banco sube el tipo después de la firma: en la STS 482/2026, de 26 de marzo, un tipo pasó del 18,9 % al 26,89 %.
+- **2026.** Según los comentarios jurídicos consultados, el Supremo ha extendido ese criterio a los préstamos personales (STS 366/2026, de 9 de marzo) y ha admitido la "usura sobrevenida" cuando el banco sube el tipo después de la firma (STS 482/2026, de 26 de marzo: del 18,9 % al 26,89 %). No hemos podido consultar el texto de estas sentencias.
 - **Si se declara la usura**, el contrato es nulo. Solo devuelves el capital que gastaste, y te deben reintegrar todos los intereses y comisiones pagados de más.
 - **Si no hay usura**, aún cabe reclamar por **falta de transparencia**.
 
-**Novedad normativa (pendiente de confirmar).** El Real Decreto-ley 44/2026, de 24 de noviembre (BOE 25-11-2026), transpone la Directiva (UE) 2023/2225 y prevé:
+**Novedad normativa: pendiente de convalidación, todavía no aplicable.** El Real Decreto-ley 44/2026, de 24 de noviembre (BOE 25-11-2026), transpone la Directiva (UE) 2023/2225. Según su texto y los análisis consultados, prevé:
 - Una TAE máxima transitoria del **22 %** para los nuevos créditos al consumo, hasta que un reglamento fije límites por segmento. El Banco de España los publicará periódicamente.
 - Un tope del **6 % mensual** para los microcréditos de alto coste.
 - Que la modalidad revolving no se pueda activar por defecto y exija tu aceptación expresa.
 - Que solo puedan prestar profesionalmente las entidades autorizadas.
 
-Entra en vigor con carácter general el 25 de enero de 2027, si el Congreso lo convalida (votación prevista el 22 de diciembre de 2026). Según las fuentes consultadas, los topes **no son retroactivos**: no rebajan contratos ya firmados.
+**Qué pasa ahora:**
+- **Si la Diputación Permanente lo convalida** (votación prevista el 22 de diciembre de 2026), entraría en vigor con carácter general el 25 de enero de 2027. Según las fuentes consultadas, los topes **no serían retroactivos**: no rebajan contratos ya firmados.
+- **Si no lo convalida**, el decreto queda derogado y no habría un tope fijo al coste del crédito. Tu protección seguiría siendo la de hoy: la Ley 16/2011 y la doctrina del Supremo sobre usura descrita arriba.
+- En ambos casos, para un contrato que ya tienes nada cambia: lo que cuenta es la TAE frente al tipo medio del mes de la firma.
 
 #### Ejemplo: 3.000 € en una revolving al 24 % TAE
 
@@ -73,7 +78,7 @@ El tipo mensual equivalente es del 1,81 %. El primer mes, los intereses ya son 5
 *Cálculo propio: saldo constante sin nuevas compras ni comisiones, con interés mensual equivalente a la TAE.*
 
 - Con 60 €/mes pagas **más de 2,6 veces** lo que compraste.
-- Si refinancias esos 3.000 € con un préstamo personal al 8,5 % TAE y mantienes los 60 €, terminas en 62 meses y pagas unos 3.680 €. **Te ahorras más de 4.000 €.**
+- Si refinancias esos 3.000 € con un préstamo personal al 8,5 % TAE y mantienes los 60 €, terminas en 62 meses y pagas unos 3.682 €. **Te ahorras más de 4.000 €.**
 
 **Cómo salir de una revolving:**
 1. Deja de usarla (también en tiendas online y en el móvil) y pide la modalidad "fin de mes" o una cuota mayor.
@@ -122,7 +127,7 @@ Ojo con la "reunificación" con hipoteca sobre tu vivienda: conviertes deuda de 
 - La deuda debe ser **cierta, vencida y exigible**, y no estar discutida en un procedimiento judicial, arbitral o administrativo.
 - El acreedor debe haberte **avisado antes**, al firmar o al reclamarte el pago, de que podía incluirte en el fichero.
 - Solo puede figurar **mientras la deuda siga impagada y como máximo 5 años** desde su vencimiento.
-- La disposición adicional sexta de la LOPDGDD excluye las deudas de principal **inferior a 50 €**. No he podido verificar su redacción vigente.
+- La disposición adicional sexta de la LOPDGDD excluye las deudas de principal **inferior a 50 €** (el Gobierno puede actualizar esa cifra).
 - El fichero debe notificarte la inclusión.
 
 **Cómo salir:**
@@ -139,7 +144,7 @@ Ojo con la "reunificación" con hipoteca sobre tu vivienda: conviertes deuda de 
 **Requisitos:**
 - Ser deudor de **buena fe**.
 - No estar en las causas de exclusión: condenas por ciertos delitos económicos, sanciones graves, haber obtenido otra exoneración recientemente, entre otras.
-- Desde las sentencias del Supremo de 18 de febrero de 2026, el juez debe revisarlo **de oficio**, aunque ningún acreedor se oponga.
+- Según sentencias del Supremo de febrero de 2026 recogidas por la prensa jurídica, el juez debe revisar la buena fe **de oficio**, aunque ningún acreedor se oponga.
 
 **Dos vías:**
 1. **Con liquidación de patrimonio.** Se vende lo que tengas, salvo lo inembargable, y se exonera el resto.
@@ -147,12 +152,12 @@ Ojo con la "reunificación" con hipoteca sobre tu vivienda: conviertes deuda de 
 
 **Límites:**
 - Las **deudas con Hacienda y la Seguridad Social** solo se exoneran hasta **10.000 €** por deudor: los primeros 5.000 € enteros y el 50 % del exceso, hasta ese tope (art. 489 TRLC).
-- **No se exoneran** las pensiones de alimentos ni las responsabilidades civiles derivadas de delito.
+- **No se exoneran**, entre otras, las pensiones de alimentos, las responsabilidades civiles derivadas de delito y las multas penales.
 
 **Cifras.** Según el Banco de España, con datos del CGPJ:
 - En 2025 se presentaron **74.739 concursos**, un 30 % más que en 2024.
 - De ellos, **66.571 (el 89 %)** fueron de personas físicas sin actividad empresarial, en buena parte por el uso de la Segunda Oportunidad.
-- El procedimiento suele durar entre 6 y 12 meses en los casos sin bienes.
+- La duración depende mucho del juzgado: en los casos sin bienes, muchos despachos hablan de varios meses a un año.
 
 **Cuidado:** pide presupuesto cerrado por escrito a un abogado especializado y desconfía de quien te asegura el "100 % de deuda cancelada" sin estudiar tu caso.
 
@@ -166,20 +171,21 @@ Ojo con la "reunificación" con hipoteca sobre tu vivienda: conviertes deuda de 
 **Memoria de Reclamaciones 2025:** el Banco de España recibió **30.970 reclamaciones** y tramitó **10.856 expedientes**. En el **35 %** la entidad rectificó a favor del cliente, se devolvieron **6,8 millones de euros** y el plazo medio fue de **39 días**.
 
 **La Autoridad Administrativa Independiente de Defensa del Cliente Financiero no existe todavía.**
-- Iba a sustituir a los tres servicios de reclamaciones y a dictar resoluciones **vinculantes** hasta 20.000 € (proyecto de 2024).
-- Su proyecto ya decayó en 2023 y ha vuelto a decaer con la **disolución de las Cortes** (Real Decreto 806/2026; elecciones el 29 de noviembre de 2026). Mientras tanto, siguen los servicios del Banco de España, la CNMV y la DGSFP.
+- Iba a sustituir a los tres servicios de reclamaciones y a dictar resoluciones **vinculantes** en reclamaciones de hasta 20.000 €, según el último proyecto de ley.
+- El proyecto ya decayó en 2023 y, según la prensa, ha vuelto a decaer con la **disolución de las Cortes** de 2026. Mientras tanto, siguen los servicios del Banco de España, la CNMV y la DGSFP.
 
 ### A.9 Derecho de desistimiento en el crédito al consumo
 
 - Puedes **desistir en 14 días naturales** desde la firma (o desde que recibes las condiciones, si es más tarde), sin explicaciones ni penalización (art. 28 de la Ley 16/2011). Devuelves el capital y los intereses de esos días.
 - Si el préstamo financiaba una compra concreta (un crédito vinculado), desistir de la compra deja sin efecto también el crédito.
-- El RDL 44/2026 refuerza que en los canales online desistir sea tan sencillo como contratar.
+- Si se convalida, el RDL 44/2026 exigirá además que en los canales online desistir sea tan sencillo como contratar.
 
 ### A.10 Directiva europea de crédito al consumo (CCD2)
 
-- La Directiva (UE) 2023/2225 debía transponerse antes del **20 de noviembre de 2025** y aplicarse desde el **20 de noviembre de 2026**. Bruselas abrió procedimiento contra España por el retraso.
-- El anteproyecto de ley (7 de enero de 2026) no llegó a ser ley. El Gobierno recurrió al **RDL 44/2026** (24 de noviembre de 2026).
-- **Qué cambia:** entran los microcréditos y el "compra ahora, paga después" (BNPL), la evaluación de solvencia es más estricta, se exige autorización para prestar, hay topes al coste y se regula la venta de deudas a fondos y recobradores.
+- La Directiva (UE) 2023/2225 debía transponerse antes del **20 de noviembre de 2025** y aplicarse desde el **20 de noviembre de 2026**. España llegó tarde, y la Comisión Europea inició el procedimiento habitual por falta de transposición.
+- El anteproyecto de ley de 2026 no llegó a aprobarse. El Gobierno recurrió al **RDL 44/2026** (24 de noviembre de 2026), **pendiente de convalidación** (ver A.2).
+- **Qué cambiaría:** quedan cubiertos los microcréditos y el "compra ahora, paga después" (BNPL), la evaluación de solvencia es más estricta, se exige autorización para prestar y, en la versión española, hay topes al coste.
+- Si el decreto decae, la directiva sigue sin transponer. En ese caso, algunas de sus reglas podrían invocarse ante los tribunales, pero con muchos límites frente a un banco: no cuentes con ello sin un abogado.
 
 ---
 
@@ -226,7 +232,7 @@ La Ley 5/2019 de crédito inmobiliario (hipotecas firmadas desde el 16 de junio 
 - **Permite las ventas combinadas** como **bonificación** del diferencial: contratar su seguro de vida u hogar a cambio de un tipo más bajo.
   - Puedes cambiar de aseguradora, pero normalmente **pierdes la bonificación** pactada.
   - Haz números: si la prima del banco es 300 € más cara al año y la bonificación solo te ahorra 150 €, compensa cambiar.
-- **El seguro de vida no es obligatorio** para la hipoteca.
+- **El seguro de vida no es obligatorio por ley.** El banco puede pedirte un seguro que garantice el préstamo (y bonificarlo), pero no puede obligarte a contratar el suyo.
 - **Evita las primas únicas** financiadas con la hipoteca: la OCU las ha denunciado como abusivas.
 
 ---
@@ -248,16 +254,16 @@ La Ley 5/2019 de crédito inmobiliario (hipotecas firmadas desde el 16 de junio 
 - El **phishing** encabezó los fraudes: 25.133 casos.
 - En el primer semestre de 2026 hubo **95.064 consultas**, y las consultas por fraude bancario se han multiplicado por cuatro desde 2022.
 
-**CNMV:** detectó **458 chiringuitos financieros** en 2025, según una reseña de su informe anual.
+**CNMV:** cada año publica advertencias sobre cientos de entidades no autorizadas ("chiringuitos"). Una reseña de prensa de su informe anual habla de 458 en 2025; no hemos podido contrastarlo.
 
 ### Los fraudes más comunes (2025-2026)
 
 1. **Smishing y phishing bancario.** Te llega un SMS o un correo "de tu banco" ("acceso bloqueado", "cargo sospechoso") con un enlace a una web clonada donde metes tus claves y el código que te llega al móvil.
-   - Las operadoras bloquean desde el 7 de junio de 2025 las llamadas del extranjero que muestran un número español (Orden TDF/149/2025), y desde el **15 de septiembre de 2026** los SMS con remitente alfanumérico no registrado (Orden TDF/558/2026). Aun así, **no te fíes del remitente** en pantalla.
+   - Desde el 7 de junio de 2025, las operadoras bloquean las llamadas del extranjero que muestran un número español (Orden TDF/149/2025). En 2026 empezó también el bloqueo de los SMS con remitente alfanumérico no inscrito en el registro oficial. Aun así, **no te fíes del remitente** que ves en pantalla.
 2. **Vishing y spoofing ("llamada del banco").** Te llama alguien con el número real de tu banco en pantalla. Habla de un "fraude en curso" y te pide un código, que instales una app de control remoto o que hagas una transferencia a una "cuenta segura". **El banco nunca hace esto.**
-3. **"Hijo en apuros" / "Hola mamá".** Un WhatsApp desde un número nuevo: "se me ha roto el móvil, necesito pagar una factura urgente". Variante de 2026: usan la cuenta real del hijo, robada. **Llama a tu hijo por la vía de siempre o haz una pregunta que solo él sepa responder.**
+3. **"Hijo en apuros" / "Hola mamá".** Un WhatsApp desde un número nuevo: "se me ha roto el móvil, necesito pagar una factura urgente". Cada vez es más frecuente que el mensaje llegue desde la cuenta real del familiar, robada. **Llama a tu hijo por la vía de siempre o haz una pregunta que solo él sepa responder.**
 4. **Inversión en cripto con deepfakes de famosos.** Anuncios en redes con vídeos manipulados de presentadores o empresarios que recomiendan una plataforma. Primero te dejan "ganar" y luego te piden más dinero, comisiones o impuestos para retirar.
-   - Una red desarticulada por la Policía Nacional y la Guardia Civil con vídeos manipulados con IA estafó más de **19 millones de euros**. Después suele llegar la **"estafa de recuperación"**: falsos abogados o agentes de Europol que cobran por "recuperar" tu dinero.
+   - Según el Ministerio del Interior, una red desarticulada en España que usaba vídeos manipulados con IA estafó unos **19 millones de euros**. Después suele llegar la **"estafa de recuperación"**: falsos abogados o agentes de Europol que cobran por "recuperar" tu dinero.
 5. **Falsos brokers y chiringuitos.** Empresas sin autorización que te llaman o contactan por redes. Comprueba **siempre** en cnmv.es (registros oficiales y lista de advertencias de "chiringuitos") y en el Banco de España.
 6. **Estafas de alquiler.** Un piso barato y "un propietario en el extranjero" que te pide una señal por transferencia antes de enseñarlo. **Nunca pagues sin ver la vivienda y comprobar quién es el propietario** (nota simple del Registro, unos 9 €).
 7. **Bizum inverso.** En Wallapop, Vinted o similares, el "comprador" te envía una **solicitud** de dinero en vez de un pago. Si la aceptas, **pagas tú**. Para recibir un Bizum no tienes que aceptar nada ni dar ningún código.
@@ -276,8 +282,8 @@ La Ley 5/2019 de crédito inmobiliario (hipotecas firmadas desde el 16 de junio 
 
 - **Operación no autorizada:** si no la diste tú, el banco debe **devolvértela de inmediato**, a más tardar al final del día hábil siguiente a tu aviso, salvo que sospeche fraude tuyo y lo comunique al Banco de España.
 - **Carga de la prueba:** es del banco. Debe demostrar que la operación se autenticó correctamente y, si quiere que la pagues tú, que actuaste con **fraude o negligencia grave**.
-  - **STS 571/2025, de 9 de abril:** el Supremo condenó a un banco a devolver unos 56.000 € de un "SIM swapping" porque no probó la negligencia grave del cliente.
-  - **TJUE, asunto C‑70/25, *Tukowiecka*, 15 de octubre de 2026:** la negligencia grave del cliente **no permite al banco negarse a la devolución inmediata**. Primero devuelve; después, si puede probar esa negligencia, puede reclamarte la pérdida.
+  - **STS 571/2025, de 9 de abril** (según la OCU): el Supremo condenó a un banco a devolver unos 56.000 € tras un duplicado fraudulento de la SIM, porque no probó la negligencia grave del cliente.
+  - **TJUE, asunto C‑70/25, *Tukowiecka*, 15 de octubre de 2026** (según el comunicado de prensa del Tribunal; no hemos podido consultar la sentencia): la sospecha de negligencia grave del cliente **no permite al banco negarse a la devolución inmediata**. Primero devuelve; después, si prueba esa negligencia, puede reclamarte la pérdida. Si tu banco se niega, cita esta sentencia en tu reclamación.
 - **Franquicia:** como máximo pagas **50 €** de las pérdidas anteriores a tu aviso, salvo negligencia grave o fraude. Tras avisar al banco, no respondes de nada salvo que actúes fraudulentamente.
 - **Sin autenticación reforzada:** si el banco no la exigió, no respondes salvo fraude.
 - **Plazo:** avisa **sin demora** y, como máximo, **13 meses** desde el cargo.
@@ -328,9 +334,9 @@ Está cedido a las comunidades autónomas y las diferencias son enormes. Para el
 
 1. **Comparar préstamos por la cuota** en vez de por la TAE y el importe total adeudado.
 2. **Pagar el mínimo de la revolving** creyendo que la deuda baja.
-3. **Encadenar préstamos rápidos**, o consolidar a 10 años para pagar menos al mes y acabar pagando el doble.
+3. **Encadenar préstamos rápidos**, o consolidar a 10 años para pagar menos al mes y acabar pagando mucho más en total.
 4. **Ignorar las cartas** del acreedor y descubrir que estás en ASNEF al pedir una hipoteca.
-5. **Contratar el seguro del banco "porque es obligatorio"**: casi nunca lo es.
+5. **Contratar el seguro del banco "porque es obligatorio"**: puedes contratarlo con otra aseguradora.
 6. **Infraasegurar el contenido** y sufrir la regla proporcional, o pagar seguros de móvil y de protección de pagos que no usarás.
 7. **Dictar un código OTP** a quien "llama del banco", o invertir porque lo "recomienda" un famoso en redes.
 8. **Esperar días para avisar al banco** tras una estafa.
@@ -349,7 +355,8 @@ Está cedido a las comunidades autónomas y las diferencias son enormes. Para el
 - Banco de España, Boletín Estadístico, tabla 19.4: https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a1903.pdf
 - Orden ETD/699/2020 (revolving): https://www.boe.es/eli/es/o/2020/07/24/etd699
 - Orden ECM/531/2026 (publicidad de revolving), BOE 29-05-2026: https://www.boe.es/boe/dias/2026/05/29/pdfs/BOE-A-2026-11586.pdf
-- Real Decreto-ley 44/2026, BOE 25-11-2026: https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24702.pdf
+- Real Decreto-ley 44/2026, BOE 25-11-2026 (pendiente de convalidación a 21-12-2026): https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24702.pdf
+- Constitución Española, art. 86 (convalidación de decretos-leyes): https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229
 - Garrigues, nuevo marco del crédito al consumo (noviembre de 2026): https://www.garrigues.com/sites/default/files/noticias/files/nuevo-marco-del-credito-al-consumo-en-espana-noviembre-de-2026.pdf
 - Convalidación pendiente: https://www.idealista.com/news/finanzas/economia/2026/12/02/927247-el-congreso-preve-votar-los-ultimos-decretos-del-gobierno-la-vispera-de-la-constitucion · https://www.que.es/2026/12/07/limites-credito-consumo/
 - Banco de España, Portal del Cliente Bancario (reclamaciones y CCD2): https://clientebancario.bde.es/pcb/es/blog/servicio-de-reclamaciones-del-banco-de-espana-que-es-y-que-datos-deja-la-memoria-de-2025.html · https://clientebancario.bde.es/pcb/es/blog/proyecto-de-nueva-regulacion-de-los-creditos-al-consumo.html

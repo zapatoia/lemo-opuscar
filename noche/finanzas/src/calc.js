@@ -145,7 +145,6 @@
       tipoMedio: bruto ? (cuota / bruto) * 100 : 0,
       marginal: marginal(base, I.estatal) + marginal(base, auto.escala), auto };
   }
-  window.GUIA_irpf = irpfTrabajo; // para pruebas
 
   function initNeto() {
     const root = $("#c-neto"); if (!root) return;
@@ -568,6 +567,8 @@
       });
     });
   }
+  window.GUIA_test = { irpfTrabajo, escala, cuotaFrancesa, simDeudas, interp }; // para las pruebas automáticas
+  window.GUIA_irpf = irpfTrabajo;
   const inits = [initNeto, initInteres, initHipoteca, initAmort, initAlquiler, initPlan, initPension, initDeudas, initPresupuesto, initAutonomo];
   document.addEventListener("DOMContentLoaded", () => {
     inits.forEach((f) => { try { f(); } catch (e) { console.error(f.name, e); } });

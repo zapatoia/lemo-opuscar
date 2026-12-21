@@ -319,7 +319,7 @@
    "cataluna": {
     "nombre": "Cataluña",
     "pct": 10,
-    "nota": "Cataluña aplica una escala: 10 % hasta 1 millón y 11 % por encima."
+    "nota": "En Cataluña el 10 % es el tipo general; las viviendas más caras pagan más y hay un 5 % para jóvenes que cumplan requisitos de edad y renta."
    },
    "valenciana": {
     "nombre": "Comunitat Valenciana",
@@ -338,7 +338,7 @@
    "baleares": {
     "nombre": "Illes Balears",
     "pct": 8,
-    "nota": "Baleares aplica una escala progresiva; el 8 % es el primer tramo."
+    "nota": "En Baleares el 8 % se aplica hasta 400.000 €, con una escala que sube hasta el 13 %; hay rebajas para primera vivienda y jóvenes."
    },
    "larioja": {
     "nombre": "La Rioja",

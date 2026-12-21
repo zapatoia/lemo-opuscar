@@ -201,3 +201,5 @@ footer { padding: 30px 0; font-size: 14px; color: var(--ink-3); }
   section.chapter { break-before: page; }
   details.sources-box { display: block; } details.sources-box > * { display: block; }
 }
+.pend { color: #b26b00; font-size: .85em; cursor: help; }
+:root[data-theme="dark"] .pend { color: #f2a600; }

@@ -1,11 +1,11 @@
 # Capítulo 4. Vivienda: comprar, hipotecar o alquilar
 
-*Guía práctica de finanzas personales en España, edición 2027. Datos revisados a 21 de diciembre de 2026. Las cifras de mercado cambian cada mes: cada dato lleva su fecha y su fuente. Los datos marcados con (⚠) proceden de fuentes secundarias y conviene confirmarlos en la fuente oficial antes de decidir.*
+*Guía práctica de finanzas personales en España, edición 2027. Datos revisados a 21 de diciembre de 2026. Las cifras de mercado cambian cada mes: cada dato lleva su fecha y su fuente. Cuando un dato procede de prensa especializada o de agregadores, y no de la fuente oficial, se indica con «según…» o «aprox.»: confírmalo en la fuente oficial antes de decidir.*
 
 > **Lo esencial en 30 segundos**
 >
-> - **El Euríbor a 12 meses ha vuelto a subir**: media de noviembre de 2026, **3,314 %** (Banco de España, publicado el 1/12/2026), frente al 2,217 % de un año antes. Diciembre va por el mismo camino (~3,3 %).
-> - **Para comprar necesitas ahorrado alrededor del 30 % del precio**: el 20 % que el banco no financia (la mayoría presta como máximo el 80 % del valor de tasación) más un 7–12 % de impuestos y gastos, según comunidad.
+> - **El Euríbor a 12 meses ha vuelto a subir**: media de noviembre de 2026, **3,314 %** (Banco de España, publicado el 1/12/2026), frente al 2,217 % de un año antes. La media provisional de diciembre se mueve en niveles parecidos.
+> - **Para comprar necesitas ahorrado alrededor del 30 % del precio**: el 20 % que el banco no financia (la mayoría presta como máximo el 80 % del valor de tasación) más entre un 5 y un 12 % de impuestos y gastos, según la comunidad.
 > - **Regla de la cuota**: que todas tus deudas no pasen del **30–35 % de tus ingresos netos**.
 > - **Desde la Ley 5/2019 el banco paga** notaría de la hipoteca, registro, gestoría y AJD de la hipoteca; **tú pagas la tasación** y todos los impuestos y gastos de la **compraventa**.
 > - **Amortizar anticipadamente**: comisión máxima legal en variable 0,25 % (3 primeros años) o 0,15 % (5 primeros años) y 0 después; en fijo, 2 % (10 primeros años) y 1,5 % después. **Reducir plazo ahorra más intereses; reducir cuota da más margen mensual.**
@@ -26,14 +26,16 @@ El Euríbor a 12 meses es el índice al que están referenciadas casi todas las 
 | Octubre 2023 | 4,160 % | Máximo del ciclo |
 | Diciembre 2023 | 3,679 % | |
 | Diciembre 2024 | 2,436 % | El BCE baja tipos |
-| Diciembre 2025 | 2,267 % | Suelo del ciclo de bajadas |
-| Febrero 2026 | 2,221 % | Mínimo mensual de 2026 (⚠) |
-| Junio 2026 | 2,798 % | El BCE vuelve a subir tipos (⚠) |
-| Septiembre 2026 | 3,247 % | Supera el 3 % por primera vez en dos años (⚠) |
+| Noviembre 2025 | 2,217 % | Base de comparación interanual |
+| Diciembre 2025 | 2,267 % | Fin del ciclo de bajadas |
+| Febrero 2026 | aprox. 2,22 % | Mínimo mensual de 2026, según la prensa especializada |
+| Junio 2026 | aprox. 2,80 % | Repunte, según la prensa especializada |
+| Septiembre 2026 | aprox. 3,24 % | Primera media por encima del 3 % desde agosto de 2024 |
+| Octubre 2026 | 3,239 % | Dato oficial BdE |
 | **Noviembre 2026** | **3,314 %** | Dato oficial BdE / BOE, 1/12/2026 |
-| Diciembre 2026 (provisional) | ~3,32 % | Media provisional a mediados de mes (⚠) |
+| Diciembre 2026 (provisional) | aprox. 3,3 % | Media provisional a mediados de mes, según la prensa especializada |
 
-Los valores de 2022–2025 y noviembre de 2026 son oficiales; los meses intermedios de 2026 proceden de recopilaciones de prensa especializada (Rankia, iAhorro). Según esas mismas fuentes, el BCE subió el tipo de depósito en junio y septiembre de 2026 y de nuevo en diciembre (⚠, comprobar en el BCE).
+Los valores de 2022–2025 y los de octubre y noviembre de 2026 son oficiales. Febrero, junio y septiembre de 2026 proceden de recopilaciones de prensa especializada (Rankia, iAhorro, euribor.com.es), que difieren en milésimas. Esas mismas fuentes atribuyen la subida a un endurecimiento de la política del BCE en 2026; comprueba las fechas exactas de cada decisión en la web del BCE.
 
 **Qué significa para ti**: una hipoteca variable de 200.000 € a 30 años con diferencial de 0,60 puntos pasa de unos 830 €/mes con el Euríbor al 2,27 % (finales de 2025) a unos 945 €/mes con el Euríbor al 3,31 %. Cada punto de Euríbor son, aproximadamente, 110–120 € al mes en ese préstamo.
 
@@ -47,9 +49,9 @@ Los valores de 2022–2025 y noviembre de 2026 son oficiales; los meses intermed
 
 **Precios a diciembre de 2026** (ofertas comerciales con todas las bonificaciones; sin vinculación suelen ser 0,5–1 punto más caras):
 
-- **Tipo medio real firmado (INE, octubre 2026)**: 3,03 % de media en hipotecas sobre vivienda; el 64,2 % se firmaron a tipo fijo, con un tipo medio inicial del 3,07 %.
-- **Fijas**: las mejores ofertas de los comparadores van de un **2,30 % a un 2,75 % TIN** bonificado (TAE en torno al 3,6–3,8 % al incluir el coste de los productos vinculados). Los brókers hablan de tipos por debajo del 2 % solo para rentas muy altas (⚠). Rango razonable para un perfil medio: **2,3 %–3,3 % TIN**.
-- **Variables**: primer año alrededor del 1,55–1,85 % y después **Euríbor + 0,55 a 0,60** en las mejores ofertas; lo habitual en el mercado está entre **Euríbor + 0,5 y + 1,0**. Con el Euríbor actual, la TAE de una variable competitiva ronda el 3,7–4,3 %.
+- **Tipo medio real firmado (INE, estadística de hipotecas de octubre de 2026)**: 3,03 % de media en hipotecas sobre vivienda; el 64,2 % se firmaron a tipo fijo, con un tipo medio inicial del 3,07 %.
+- **Fijas**: según los comparadores (Rankia, Finect, Rastreator), las mejores ofertas van de un **2,30 % a un 2,75 % TIN** bonificado, con una TAE bastante más alta (en torno al 3,6–3,8 %) al incluir el coste de los productos vinculados. Algunos brókers anuncian tipos aún más bajos, pero solo para perfiles de renta muy alta. Rango razonable para un perfil medio: **2,3 %–3,3 % TIN**.
+- **Variables**: según los mismos comparadores, primer año alrededor del 1,55–1,85 % y después **Euríbor + 0,55 a 0,60** en las mejores ofertas; lo habitual está entre **Euríbor + 0,5 y + 1,0**. Con el Euríbor actual, la TAE de una variable competitiva ronda el 3,7–4,3 %.
 
 Con el Euríbor por encima del 3 %, la fija vuelve a ser más barata en cuota que la variable para casi todos los perfiles. La variable solo compensa si crees que el Euríbor bajará con claridad en los próximos años, y eso nadie lo sabe.
 
@@ -63,18 +65,18 @@ Tres límites mandan:
 2. **Préstamo ≤ 80 % del menor valor entre tasación y precio de compra** para vivienda habitual (60–70 % para segunda residencia). Si tasan por debajo del precio, la diferencia sale de tu bolsillo.
 3. **Edad**: la mayoría de bancos quiere el préstamo pagado antes de los 70–75 años.
 
-**Ejemplo**: una pareja con 3.200 € netos al mes puede asumir una cuota de unos 1.000–1.100 €. Al 3,07 % fijo a 30 años, eso permite unos 235.000–260.000 € de préstamo, es decir, viviendas de hasta unos 300.000–320.000 € si aportan el 20 % de entrada.
+**Ejemplo**: una pareja con 3.200 € netos al mes puede asumir una cuota de unos 1.000–1.100 €. Al 3,07 % fijo a 30 años, eso permite unos 235.000–260.000 € de préstamo, es decir, viviendas de unos 295.000–320.000 € como máximo si aportan el 20 % de entrada.
 
 **Ahorro necesario**: el 20 % de entrada más los impuestos y gastos (sección 4). En un piso de segunda mano de 250.000 €, son 50.000 € de entrada más entre 17.000 € (Madrid) y 25.000 € (Comunitat Valenciana). En total, **entre 67.000 y 75.000 €**.
 
 ### El aval ICO para jóvenes y familias
 
-La Línea de Avales del ICO para la primera vivienda sigue activa: una adenda al convenio entre el Ministerio de Vivienda y el ICO (firmada el 27/5/2026, BOE de 2/7/2026) **amplía el plazo para firmar préstamos hasta el 31 de diciembre de 2027**.
+La Línea de Avales del ICO para la primera vivienda sigue activa. Según la adenda al convenio entre el Ministerio de Vivienda y el ICO publicada en el BOE el 2/7/2026, el plazo para firmar préstamos **se amplía hasta el 31 de diciembre de 2027**.
 
 - **Para quién**: menores de 36 años en la fecha de firma (todos los titulares) y familias con menores a cargo, con límites de ingresos y de patrimonio.
-- **Qué hace**: el Estado avala hasta el 20 % del préstamo, de modo que el banco puede financiar **hasta el 100 % del precio**. Los impuestos y gastos siguen corriendo de tu cuenta.
+- **Qué hace**: el Estado avala hasta el 20 % del préstamo, de modo que el banco puede financiar **hasta el 100 % del precio**. Los impuestos y gastos siguen corriendo de tu cuenta, así que necesitas ahorrado al menos ese 5–12 %.
 - **Límites**: vivienda habitual, con un precio máximo que fija cada comunidad autónoma, y solo en los bancos adheridos.
-- **Uso real**: se han firmado unos 10.453 avales, por un importe muy inferior a la dotación de 2.500 millones (⚠). A principios de 2026 hubo una pausa en la contratación hasta que se firmó la adenda.
+- **Uso real**: según la prensa, el número de avales firmados (unos diez mil) queda muy por debajo de lo que permitiría la dotación de 2.500 millones. A principios de 2026 hubo una pausa en la contratación hasta que se firmó la adenda.
 
 Comprueba en tu comunidad el precio máximo y los límites de renta, y pregunta a dos o tres bancos adheridos: no todas las oficinas lo tramitan con la misma soltura.
 
@@ -84,27 +86,27 @@ Comprueba en tu comunidad el precio máximo y los límites de renta, y pregunta 
 
 El Impuesto de Transmisiones Patrimoniales lo paga el comprador y lo fija cada comunidad. Se aplica sobre el precio escriturado o el **valor de referencia de Catastro**, el que sea mayor.
 
-**Tipo general (régimen común y forales), a diciembre de 2026** (⚠ tablas de agregadores contrastadas entre sí; verificar en la agencia tributaria autonómica):
+**Tipo general (régimen común y forales), a diciembre de 2026.** Tipos generales contrastados en varias fuentes; los tipos reducidos cambian casi cada año y sus requisitos (edad, renta, valor máximo) son muy concretos, así que tómalos como orientación y confírmalos en la agencia tributaria de tu comunidad:
 
 | Comunidad | Tipo general | Tipos reducidos destacados (jóvenes / vivienda habitual) |
 |---|---|---|
-| Andalucía | 7 % | 3,5 % menores de 35 con requisitos (vivienda ≤150.000 €) (⚠) |
-| Aragón | 8 % hasta 400.000 € (escala hasta 10 %) | Reducciones para jóvenes según valor (⚠) |
-| Asturias | 8 % hasta 300.000 € (9 %–10 % por encima) | 5 % para jóvenes con requisitos (⚠) |
-| Illes Balears | 8 % hasta 400.000 € (escala hasta 13 %) | 4–5 % primera vivienda o jóvenes (⚠) |
-| Canarias | 6,5 % | 5 % vivienda habitual con requisitos; 1 % para colectivos concretos (⚠) |
-| Cantabria | 9 % | 5 % menores de 36 con requisitos (⚠) |
-| Castilla-La Mancha | 9 % | Reducciones para jóvenes y zonas rurales (⚠) |
-| Castilla y León | 8 % (10 % por encima de 250.000 €) | 4 % menores de 36, vivienda ≤250.000 € (⚠) |
-| Cataluña | 10 % hasta 600.000 € (escala 11–13 %) | 5 % jóvenes con requisitos de edad y renta (⚠) |
-| Comunitat Valenciana | 9 % (11 % por encima de 1 M€), desde el 1/6/2026 según la prensa especializada | 6 % menores de 35 si la vivienda vale ≤180.000 €; 8 % si vale más (⚠) |
-| Extremadura | 8 % hasta 360.000 € (10–11 % por encima) | 4 % jóvenes, vivienda ≤122.000 € (⚠) |
-| Galicia | 8 % | 3–5 % jóvenes con requisitos (⚠) |
+| Andalucía | 7 % | 3,5 % menores de 35 con requisitos (vivienda de hasta unos 150.000 €) |
+| Aragón | 8 % hasta 400.000 € (escala hasta 10 %) | Reducciones para jóvenes según el valor de la vivienda |
+| Asturias | 8 % hasta 300.000 € (9–10 % por encima) | Tipo reducido para jóvenes con requisitos |
+| Illes Balears | 8 % hasta 400.000 € (escala hasta 13 %) | Rebajas para primera vivienda; para jóvenes, bonificaciones que pueden llegar a la exención con requisitos de precio |
+| Canarias | 6,5 % | 5 % vivienda habitual con requisitos; 1 % para colectivos concretos (jóvenes, familias numerosas, discapacidad) |
+| Cantabria | 9 % | Tipos reducidos para jóvenes y vivienda habitual con requisitos |
+| Castilla-La Mancha | 9 % | Reducciones para jóvenes y zonas rurales |
+| Castilla y León | 8 % (10 % por encima de 250.000 €) | 4 % menores de 36 con requisitos de valor; menos aún en zonas rurales |
+| Cataluña | 10 % (más alto en las viviendas más caras) | 5 % jóvenes con requisitos de edad y renta |
+| Comunitat Valenciana | 9 % (antes 10 %; 11 % por encima de 1 M€), desde junio de 2026 | Según la prensa especializada, 6 % menores de 35 si la vivienda vale hasta 180.000 € y 8 % si vale más |
+| Extremadura | 8 % hasta 360.000 € (10–11 % por encima) | 4 % jóvenes con requisitos de valor |
+| Galicia | 8 % | 3–6 % jóvenes y vivienda habitual con requisitos |
 | Madrid | 6 % | Sin tipo reducido general para jóvenes; 4 % familias numerosas; bonificación del 100 % para menores de 35 en municipios de menos de 2.500 habitantes |
-| Región de Murcia | 7,75 % | 3 % jóvenes con requisitos (⚠) |
-| La Rioja | 7 % | 3–5 % jóvenes con requisitos (⚠) |
-| Navarra (foral) | 6 % | 5 % vivienda habitual con requisitos (⚠) |
-| País Vasco (foral) | 4 % | 2,5 % para vivienda ≤120 m² o familia numerosa (⚠) |
+| Región de Murcia | 7,75 % | 3 % jóvenes con requisitos |
+| La Rioja | 7 % | Tipo reducido para jóvenes con requisitos |
+| Navarra (foral) | 6 % | 5 % vivienda habitual con requisitos |
+| País Vasco (foral) | 4 % | 2,5 % para vivienda de hasta 120 m² o familia numerosa |
 
 Los tipos reducidos casi siempre exigen a la vez **edad** (35, 36 o 40 años según la comunidad), **renta máxima**, **precio o valor máximo** y **vivienda habitual**. Si compras con tu pareja y solo uno cumple, el tipo reducido se aplica únicamente a su parte.
 
@@ -113,25 +115,25 @@ Los tipos reducidos casi siempre exigen a la vez **edad** (35, 36 o 40 años seg
 - **IVA: 10 %** del precio (4 % solo para viviendas de protección oficial de régimen especial). En Canarias se aplica IGIC en lugar de IVA.
 - **AJD (Actos Jurídicos Documentados)** de la escritura de compraventa, que paga el comprador:
 
-| Comunidad | AJD general (⚠) |
+| Comunidad | AJD general |
 |---|---|
 | Madrid | 0,75 % |
 | Andalucía, Asturias | 1,2 % |
-| Comunitat Valenciana | 1,4 % (desde el 1/6/2026; antes 1,5 %) |
+| Comunitat Valenciana | 1,4 % (desde junio de 2026; antes 1,5 %) |
 | Aragón, Baleares, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Extremadura, Galicia, Murcia | 1,5 % |
 | La Rioja | 1 % |
-| Canarias | 0,75 % (1 % según algunas fuentes) |
+| Canarias | 0,75 % según la mayoría de fuentes (confírmalo en la Agencia Tributaria Canaria) |
 | Navarra, País Vasco | 0,5 % |
 
-El **AJD de la escritura de hipoteca** lo paga el banco desde el Real Decreto-ley 17/2018.
+Muchas comunidades tienen tipos reducidos de AJD para vivienda habitual, jóvenes o VPO: pregunta por ellos. El **AJD de la escritura de hipoteca** lo paga el banco desde el Real Decreto-ley 17/2018.
 
 ### Quién paga qué (Ley 5/2019, hipotecas firmadas desde el 16/6/2019)
 
 | Concepto | Paga | Importe orientativo (piso de 250.000 €) |
 |---|---|---|
 | Tasación | **Comprador** (puedes aportar una tasación propia válida) | 250–600 € |
-| Notaría de la compraventa | **Comprador** (salvo pacto) | 800–1.000 € |
-| Registro de la compraventa | **Comprador** | 400–600 € |
+| Notaría de la compraventa | **Comprador** (salvo pacto) | 600–1.000 € |
+| Registro de la compraventa | **Comprador** | 300–600 € |
 | Gestoría | El banco la de la hipoteca; la de la compraventa es opcional | 300–400 € si la contratas |
 | Notaría, registro y gestoría de la hipoteca | **Banco** | — |
 | Copias de la escritura de hipoteca | Comprador, si las pide | Poco importe |
@@ -149,7 +151,7 @@ Estimación conservadora de **notaría, registro, gestoría y tasación de una c
 | **Impuestos y gastos** | **~17.100 € (6,8 %)** | **~24.600 € (9,8 %)** |
 | Entrada (20 %) | 50.000 € | 50.000 € |
 | **Ahorro necesario** | **~67.100 €** | **~74.600 €** |
-| Comprador de 33 años con requisitos | Sin rebaja general (6 %) | 8 % (la vivienda supera 180.000 €) → 20.000 € de ITP, ahorro de 2.500 € |
+| Comprador de 33 años con requisitos | Sin rebaja general (6 %) | 8 % según la prensa especializada (la vivienda supera 180.000 €) → 20.000 € de ITP, ahorro de 2.500 € |
 
 **Si fuera obra nueva por el mismo precio**: IVA de 25.000 € más AJD de 1.875 € en Madrid o de 3.500 € en Valencia. En total, unos 29.000 € en Madrid y 30.600 € en Valencia con los gastos. Comprar obra nueva sale más caro en impuestos casi en toda España.
 
@@ -161,11 +163,11 @@ Estimación conservadora de **notaría, registro, gestoría y tasación de una c
 | Fija, tipo medio del mercado (INE, oct. 2026) | 3,07 % | 851 € | 106.300 € |
 | Fija, sin bonificar | 3,50 % | 898 € | 123.300 € |
 | Variable, primer año | 1,85 % | 724 € | — |
-| Variable, desde el 2.º año (Euríbor 3,314 + 0,60) | 3,914 % | 938 € | ~140.000 € si el Euríbor no cambiara |
+| Variable, desde el 2.º año (Euríbor 3,314 + 0,60) | 3,914 % | 938 € | ~135.000 € (incluido el primer año) si el Euríbor no cambiara |
 | Variable si el Euríbor sube 1 punto | 4,914 % | 1.052 € | — |
 | Variable si el Euríbor baja 1 punto | 2,914 % | 831 € | — |
 
-La cuota es la misma en Madrid y en Valencia: lo que cambia es lo que tienes que ahorrar antes de firmar. Con el Euríbor actual, la variable solo empata con una fija al 3,07 % si el Euríbor baja a la zona del 2,5 % de media durante toda la vida del préstamo.
+La cuota es la misma en Madrid y en Valencia: lo que cambia es lo que tienes que ahorrar antes de firmar. Las cuotas variables desde el 2.º año se calculan sobre el capital pendiente tras el primer año. La variable solo empata con una fija al 3,07 % si el Euríbor baja a la zona del 2,5 % de media durante toda la vida del préstamo.
 
 ## 5. Vinculaciones: ¿compensan?
 
@@ -174,10 +176,10 @@ Los bancos rebajan el tipo, normalmente entre 0,1 y 1 punto, si contratas produc
 **Cómo hacer la cuenta:**
 
 1. Calcula cuánto ahorras de intereses al año con la bonificación. Un 0,5 % sobre 200.000 € son unos 1.000 € el primer año, y menos cada año porque el capital baja.
-2. Resta lo que cuestan los productos **por encima** de lo que pagarías fuera. Un seguro de vida de banco puede costar 300–600 €/año más que uno contratado por tu cuenta, y la prima sube con la edad.
+2. Resta lo que cuestan los productos **por encima** de lo que pagarías fuera. Un seguro de vida del banco puede costar varios cientos de euros al año más que uno contratado por tu cuenta, y la prima sube con la edad.
 3. Si la diferencia es positiva, compensa. **La nómina y las tarjetas sin cuota casi siempre compensan; los seguros de prima única o los planes de pensiones casi nunca.**
 
-**Tus derechos**: el banco solo puede **exigir** seguro de daños (incendio) sobre la vivienda; los demás productos son voluntarios y solo pueden rebajar el tipo. Puedes cambiar el seguro de hogar a otra aseguradora con las mismas coberturas, aunque perderás la bonificación de ese producto si el contrato lo prevé. Pide siempre la **FEIN** con y sin vinculaciones y compara las dos TAE.
+**Tus derechos**: el banco puede **exigir** un seguro de daños sobre la vivienda y, si lo pide, un seguro que garantice el préstamo (normalmente de vida), pero debe aceptar una póliza equivalente de cualquier aseguradora (art. 17 de la Ley 5/2019). Los demás productos son voluntarios y solo pueden rebajar el tipo. Puedes cambiar el seguro de hogar a otra aseguradora con las mismas coberturas, aunque perderás la bonificación de ese producto si el contrato lo prevé. Pide siempre la **FEIN** con y sin vinculaciones y compara las dos TAE.
 
 ## 6. Amortización anticipada, subrogación y novación
 
@@ -189,9 +191,9 @@ Los bancos rebajan el tipo, normalmente entre 0,1 y 1 punto, si contratas produc
 | Variable | Después | 0 % |
 | Fija | Primeros 10 años | 2 % |
 | Fija | Desde el año 11 | 1,5 % |
-| Cambio de variable a fijo (novación o subrogación) | Primeros 3 años | 0,05 %; después, 0 % (⚠ algunas fuentes citan 0,15 %) |
+| Cambio de variable a fijo (novación o subrogación) | Primeros 3 años | 0,05 %; después, 0 % |
 
-En todos los casos la comisión **no puede superar la pérdida financiera real** del banco. Muchos bancos cobran menos o nada: mira tu escritura.
+En todos los casos la comisión **no puede superar la pérdida financiera real** del banco (en las fijas, la pérdida solo existe si los tipos han bajado desde la firma). Muchos bancos cobran menos o nada: mira tu escritura.
 
 ### Reducir cuota o reducir plazo: un ejemplo
 
@@ -206,8 +208,8 @@ Reducir plazo ahorra más del doble de intereses. Reducir cuota tiene sentido si
 
 ### Subrogación y novación
 
-- **Novación**: renegocias con **tu mismo banco** (rebajar el diferencial, pasar de variable a fijo, ampliar el plazo). Hay escritura notarial; los gastos de notaría y registro de la novación los suele pagar el cliente.
-- **Subrogación de acreedor**: llevas la hipoteca **a otro banco** que mejora las condiciones. Tu banco tiene 15 días para igualar la oferta. Se paga la comisión legal (arriba), más notaría y registro.
+- **Novación**: renegocias con **tu mismo banco** (rebajar el diferencial, pasar de variable a fijo, ampliar el plazo). Hay escritura notarial; los gastos de notaría y registro de la novación (con aranceles reducidos) los suele pagar el cliente.
+- **Subrogación de acreedor**: llevas la hipoteca **a otro banco** que mejora las condiciones. Tu banco tiene 15 días naturales para igualar la oferta. Se paga la comisión legal (arriba), más notaría y registro.
 - **Subrogación de deudor**: cuando compras una vivienda y te quedas con la hipoteca del vendedor. Rara vez compensa salvo que esa hipoteca tenga mejores condiciones que las de hoy, algo posible con fijas firmadas en 2020–2021.
 
 Con el Euríbor en el 3,3 %, quien tenga una variable con diferencial alto (más de 1 punto) debería pedir presupuesto de cambio a fija en otros bancos y usarlo para negociar con el suyo.
@@ -220,13 +222,13 @@ La Ley de Arrendamientos Urbanos (LAU), modificada por la **Ley 12/2023, de Vivi
 - **Fianza**: **1 mes** de renta en vivienda, depositada en el organismo autonómico. Garantías adicionales: máximo **2 meses** más.
 - **Gastos de agencia y formalización del contrato**: a cargo del **propietario**.
 - **Desistimiento**: el inquilino puede irse a partir del **sexto mes** avisando con 30 días. El contrato puede fijar una indemnización de un mes por año que falte.
-- **Actualización anual de la renta**: desde 2025 se usa el **IRAV**, índice del INE que sustituye al IPC en los contratos firmados desde el 26/5/2023 cuando no se pacta otro índice. El último dato publicado es **2,32 % (noviembre 2026)**, frente al 2,57 % de octubre (⚠). Además, el **Real Decreto-ley 29/2026**, en vigor desde el 8/10/2026 y convalidado por la Diputación Permanente el 12/11/2026, **limita la subida anual al 2 % hasta el 31/12/2027**. Antes, el RDL 8/2026 había sido rechazado por el Congreso el 28/4/2026. Con tanto cambio, confirma el texto vigente en el BOE antes de aplicar una subida.
-- **Zonas tensionadas e índice de referencia**: a 30/9/2026 hay **317 municipios** declarados: 271 en Cataluña, 21 en Navarra, 18 en País Vasco, 5 concejos en Asturias y 2 en Galicia (A Coruña y Santiago). En ellos, la renta de un nuevo contrato está limitada por la del contrato anterior y, para grandes tenedores (y viviendas sin alquilar en los últimos 5 años), por el **índice de referencia del Ministerio de Vivienda**. Madrid, Valencia, Andalucía y otras comunidades no han declarado zonas.
+- **Actualización anual de la renta**: desde 2025 se usa el **IRAV**, índice del INE que sustituye al IPC en los contratos firmados desde el 26/5/2023 cuando no se pacta otro índice. El IRAV de octubre de 2026 fue del 2,57 %, su máximo desde que existe; para noviembre, la prensa especializada da un 2,32 % (consulta el dato en la web del INE). Además, según la prensa, el **Real Decreto-ley 29/2026**, en vigor desde el 8/10/2026 y convalidado por la Diputación Permanente el 12/11/2026, **limita la subida anual al 2 % hasta el 31/12/2027**, después de que el Congreso rechazara el RDL 8/2026 en abril. Con tanto cambio, confirma el texto vigente en el BOE antes de aplicar una subida.
+- **Zonas tensionadas e índice de referencia**: según el recuento de la OCU a 30/9/2026, hay unos **317 municipios** declarados: 271 en Cataluña, 21 en Navarra, 18 en el País Vasco, 5 concejos en Asturias y 2 en Galicia (A Coruña y Santiago). En ellos, la renta de un nuevo contrato está limitada por la del contrato anterior y, para grandes tenedores (y viviendas sin alquilar en los últimos 5 años), por el **índice de referencia del Ministerio de Vivienda**. Madrid, Valencia, Andalucía y otras comunidades no han declarado zonas.
 
 **Deducciones por alquiler**: la estatal solo se mantiene para contratos anteriores al 1/1/2015 (10,05 %). Las autonómicas varían mucho:
 
 - **Madrid**: 30 % con un máximo de 1.237,20 € para jóvenes y otros colectivos.
-- **Cataluña**: 10 % con un máximo de 1.000 € según la AEAT, con requisitos.
+- **Cataluña**: 10 % con requisitos de edad o situación familiar y de renta; el máximo depende del caso (consulta el manual de la AEAT).
 - **Andalucía**: 15 % con un máximo de 1.200 € (1.500 € con discapacidad).
 - **Comunitat Valenciana** y el resto: consulta el manual de deducciones autonómicas de la AEAT de tu comunidad.
 
@@ -244,7 +246,7 @@ La Ley de Arrendamientos Urbanos (LAU), modificada por la **Ley 12/2023, de Vivi
 | Palma | 5.515 | — |
 | Barcelona | 5.441 | — |
 | Bilbao | 4.217 | — |
-| Valencia | 3.485 (julio 2026, ⚠) | +8 % |
+| Valencia | aprox. 3.485 (julio de 2026) | aprox. +8 % |
 
 **Alquiler (idealista, €/m² al mes):**
 
@@ -254,7 +256,7 @@ La Ley de Arrendamientos Urbanos (LAU), modificada por la **Ley 12/2023, de Vivi
 | Madrid | 23,5 | Noviembre 2026 |
 | Barcelona | 20,4 | Noviembre 2026 |
 | Málaga | 16,5 | Junio–agosto 2026 |
-| Valencia | 14,3 (junio) / 16,3 (agosto) ⚠ | 2026 |
+| Valencia | aprox. 14–16, según el mes | Junio–agosto 2026 |
 | Sevilla | 13,5 | Junio–agosto 2026 |
 
 Son precios **de oferta**. Las compraventas reales que publican Notariado y Registradores suelen estar entre un 10 y un 25 % por debajo, según la zona.
@@ -288,7 +290,7 @@ Comparar la cuota de la hipoteca con el alquiler es engañoso, porque la cuota i
 | ITP y gastos repartidos en 10 años | ~2.460 |
 | **Total** | **~15.300 €/año (≈1.275 €/mes)** |
 
-Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.150–1.300 €/mes**: prácticamente un empate.
+Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.120–1.280 €/mes**: prácticamente un empate.
 
 **Conclusión práctica**:
 
@@ -324,7 +326,7 @@ Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.150–1.300 €/m
 - [ ] **Último recibo del IBI** pagado (la deuda de IBI pasa a la vivienda).
 - [ ] **ITE/IEE** (inspección técnica o informe de evaluación del edificio) y **derramas** aprobadas o previstas (actas de las juntas).
 - [ ] **Certificado de eficiencia energética** (obligatorio para vender o alquilar).
-- [ ] **Cédula de habitabilidad o licencia de primera ocupación**, según la comunidad (en Cataluña, Valencia, Asturias, Baleares y otras es obligatoria la cédula).
+- [ ] **Cédula de habitabilidad o licencia de primera ocupación**, según la comunidad (en Cataluña, Asturias, Baleares y otras es obligatoria la cédula; en la Comunitat Valenciana, la licencia o declaración responsable de segunda ocupación).
 - [ ] En obra nueva: licencia, seguro decenal y aval o seguro de las cantidades entregadas a cuenta.
 - [ ] Entrega libre de inquilinos u ocupantes, por escrito en el contrato.
 
@@ -348,6 +350,8 @@ Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.150–1.300 €/m
 
 - Banco de España, nota de prensa "El euríbor se sitúa en el 3,314 % en noviembre" (1/12/2026): https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-euribor-se-situa-en-el-3314-en-noviembre-1097-puntos-mas-que-hace-un-ano.html
 - BOE, Resolución del Banco de España con los índices oficiales de noviembre de 2026: https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25354.pdf
+- Banco de España, Euríbor de octubre de 2026 (3,239 %): https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/notas-banco-espana/euribor-octubre-2026.html
+- Euríbor de septiembre de 2026: https://www.iahorro.com/mediateca/informes/euribor-septiembre-2026/ · https://euribor.com.es/euribor-septiembre-2026/
 - Euríbor diciembre 2025 (2,267 %): https://www.idealista.com/news/euribor/monthly/12/2025 · https://euribor.com.es/euribor-diciembre-2025/
 - Evolución del Euríbor en 2026: https://www.rankia.com/blog/mejores-hipotecas/7212931-evolucion-euribor-2026 · https://www.rankia.com/blog/mejores-hipotecas/7593412-euribor-hoy-18-diciembre-2026 · https://euribor.com.es/euribor-diciembre-2026/
 - INE, Hipotecas, octubre 2026: https://www.ine.es/dyngs/Prensa/H1026.pdf
@@ -358,13 +362,13 @@ Alquilar ese mismo piso, a 14–16 €/m², costaría unos **1.150–1.300 €/m
 - Ley 5/2019, reguladora de los contratos de crédito inmobiliario: https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814
 - Ley 12/2023, por el derecho a la vivienda: https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203
 - ITP por comunidades, 2026 (agregadores): https://bm.consulting/es/insights/tipos-itp-comunidad-autonoma-2026/ · https://impuestometro.es/itp/ · https://www.acfinan.com/actualidad/itp-comunidades-autonomas-2026 · https://diarioeconomico.net/itp-reducido-jovenes-menores-35-anos-vivienda-habitual-ccaa-2026/
-- ITP en la Comunitat Valenciana: https://www.rankia.com/blog/mejores-hipotecas/7372680-itp-comunitat-valenciana · https://guiafiscal.es/patrimonio/itp/valencia/
+- ITP en la Comunitat Valenciana: https://www.rankia.com/blog/mejores-hipotecas/7372680-itp-comunitat-valenciana · https://taxdown.es/informacion-impuestos/itp-comunidad-valenciana · https://guiafiscal.es/patrimonio/itp/valencia/
 - AJD por comunidades: https://www.rankia.com/blog/mejores-hipotecas/2574021-impuesto-actos-juridicos-documentados-ajd-segun-comunidad-autonoma · https://guiafiscal.es/patrimonio/ajd-por-ccaa-2026/
 - Gastos de notaría y registro: https://www.ocu.org/dinero/hipotecas/informe/entender-minuta-notario-registrador · https://www.rankia.com/blog/mejores-hipotecas/5281142-gastos-impuestos-comprar-vivienda
 - Idealista, precio de la vivienda usada, noviembre 2026: https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927063-el-precio-de-la-vivienda-usada-sube-a-doble-digito-10-4-en-noviembre-pese-a-la
 - Precio en Valencia, julio 2026: https://www.que.es/2026/08/06/precio-vivienda-valencia-julio-2026/
 - Alquiler, noviembre 2026: https://www.que.es/2026/12/02/precio-alquiler-noviembre-espana/ · https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/report/
-- IRAV, noviembre 2026: https://www.rankia.com/blog/mejores-hipotecas/7589927-irav-noviembre-2026
+- IRAV, octubre y noviembre de 2026: https://www.raisin.com/es-es/noticias/irav-octubre-2026-subida-alquiler-record/ · https://www.rankia.com/blog/mejores-hipotecas/7589927-irav-noviembre-2026
 - RDL 29/2026, tope del 2 %: https://www.idealista.com/news/inmobiliario/vivienda/2026/12/15/929087-la-renovacion-de-alquileres-sigue-limitada-al-2-a-la-espera-de-la-formacion-de · https://inmorenta.es/real-decreto-ley-29-2026/
 - Zonas tensionadas, 2026: https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/2026/08/novedades-en-zonas-tensionadas · https://taxdown.es/propietario/zonas-tensionadas
 - AEAT, deducciones autonómicas por alquiler (IRPF 2025): https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/10-cumplimentacion-irpf-deducciones-autonomicas/10_9-cataluna/10_9_4-alquiler-vivienda-habitual.html · https://www.rankia.com/blog/irpf-declaracion-renta/6784750-deduccion-alquiler-vivienda
